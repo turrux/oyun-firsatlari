@@ -14,12 +14,22 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      - run: npm install web-push@3.6.7 --no-save --no-audit --no-fund
       - run: node fetch-deals.mjs
         env:
           DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+          ADMIN_PASS: ${{ secrets.ADMIN_PASS }}
       - run: |
           git config user.name "deals-bot"
           git config user.email "deals-bot@users.noreply.github.com"
-          git add games.json history.json details.json
+          for f in games.json history.json details.json upcoming.json push.json tx; do [ -e "$f" ] && git add "$f"; done; true
           git commit -m "Fırsatlar güncellendi" || exit 0
           git push
+      - name: Hata bildirimi
+        if: failure()
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+        run: |
+          [ -n "$DISCORD_WEBHOOK" ] && curl -s -H "Content-Type: application/json" -d "{\"content\":\"❌ Fırsat botu çöktü: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}\"}" "$DISCORD_WEBHOOK" || true
+          
