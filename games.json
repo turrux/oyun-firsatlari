@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:53:02.315Z",
+ "updated": "2026-12-07T19:51:21.532Z",
  "games": [
   {
    "n": "Strange Antiquities",
@@ -30,58 +30,22 @@
    "u": "https://store.epicgames.com/tr/p/terrascape-2b12b1"
   },
   {
-   "n": "Red Dead Redemption 2",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1174180/header.jpg",
-   "o": 3059.01,
-   "p": 764.37,
-   "cur": "TRY",
-   "pu": 14.99,
-   "c": [
-    "coop",
-    "hayatta kalma",
-    "aksiyon",
-    "macera"
-   ],
-   "d": "Arthur Morgan ve Van der Linde çetesi kaçıyor. Federal ajanlar ve ödül avcılarının amansız takibi altında çete üyeleri hayatta kalabilmek için soyguna, yağmaya…",
-   "x": 1796666400000,
-   "e": "Bitiş: 07.12.2026",
-   "u": "https://store.steampowered.com/app/1174180"
-  },
-  {
    "n": "Grand Theft Auto V Enhanced",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/3240220/header.jpg",
-   "o": 2294.13,
-   "p": 1009.13,
+   "o": 1529.25,
+   "p": 764.37,
    "cur": "TRY",
-   "pu": 19.79,
+   "pu": 14.99,
    "c": [
     "coop",
     "aksiyon",
     "macera"
    ],
    "d": "Eğlence dünyasının gişe rekortmenleri Grand Theft Auto V ve Grand Theft Auto Online'ı deneyimleyin. Şimdi yeni nesil için geliştirildi: Çarpıcı görseller, daha hızlı yükleme...",
-   "x": 1796666400000,
-   "e": "Bitiş: 07.12.2026",
+   "x": 1797530400000,
+   "e": "Bitiş: 17.12.2026",
    "u": "https://store.steampowered.com/app/3240220"
-  },
-  {
-   "n": "007 First Light",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3768760/header.jpg",
-   "o": 2039.17,
-   "p": 1019.33,
-   "cur": "TRY",
-   "pu": 19.99,
-   "c": [
-    "aksiyon",
-    "macera"
-   ],
-   "d": "Kod adını kazan. 007 First Light, IO Interactive tarafından geliştirilmiş heyecan dolu bir casusluk aksiyon-macera oyunudur. MI6 eğitim programına yeni…",
-   "x": 1796666400000,
-   "e": "Bitiş: 07.12.2026",
-   "u": "https://store.steampowered.com/app/3768760"
   },
   {
    "n": "Cyberpunk 2077",
@@ -101,6 +65,23 @@
    "u": "https://store.steampowered.com/app/1091500"
   },
   {
+   "n": "Dirt Town",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/5275590/header.jpg",
+   "o": 713.38,
+   "p": 570.6,
+   "cur": "TRY",
+   "pu": 11.19,
+   "c": [
+    "coop",
+    "simülasyon"
+   ],
+   "d": "Toprağı iterek, ağaçları keserek, kayaları taşıyarak, çakıl taşıyarak yol oluşturmak için inanılmaz fiziği kullanın. Kaynaklar için bir çukur kazın, toprak için bir yarış pisti inşa edin…",
+   "x": 1797616835000,
+   "e": "Bitiş: 18.12.2026",
+   "u": "https://store.steampowered.com/app/5275590"
+  },
+  {
    "n": "Resident Evil Requiem",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/3764200/header.jpg",
@@ -118,36 +99,57 @@
    "u": "https://store.steampowered.com/app/3764200"
   },
   {
-   "n": "SILENT HILL 2 & SILENT HILL f Standard Dual Pack",
+   "n": "Project Zomboid",
    "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1412913/header.jpg",
-   "o": 2600.09,
-   "p": 909.7,
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/108600/header.jpg",
+   "o": 636.89,
+   "p": 381.93,
    "cur": "TRY",
-   "pu": 17.84,
-   "c": [],
-   "d": "",
-   "x": 1796839200000,
-   "e": "Bitiş: 09.12.2026",
-   "u": "https://store.steampowered.com/app/1412913"
+   "pu": 7.49,
+   "c": [
+    "coop",
+    "hayatta kalma",
+    "rpg",
+    "simülasyon"
+   ],
+   "d": "Project Zomboid, zombi dünyasında hayatta kalmanın zirvesidir. Tek başınıza veya çok oyunculu modda: Hayatta kalma mücadelesinde yağmalayın, inşa edin, üretim yapın, savaşın, çiftçilik yapın ve balık…",
+   "x": 1797271200000,
+   "e": "Bitiş: 14.12.2026",
+   "u": "https://store.steampowered.com/app/108600"
   },
   {
-   "n": "Queen's Domain",
+   "n": "Red Dead Redemption",
    "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1799840/header.jpg",
-   "o": 636.89,
-   "p": 509.41,
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2668510/header.jpg",
+   "o": 2549.09,
+   "p": 1019.33,
    "cur": "TRY",
-   "pu": 9.99,
+   "pu": 19.99,
    "c": [
-    "aksiyon",
-    "rpg",
-    "macera"
+    "aksiyon"
    ],
-   "d": "Acımasız savaşlar ve geçiş odaklı keşifler içeren bir retro-fantezi aksiyon RPG oyunu. Gizemli Adada kaybolan babanızı bulmak için bir maceraya atılın…",
-   "x": 1797444000000,
-   "e": "Bitiş: 16.12.2026",
-   "u": "https://store.steampowered.com/app/1799840"
+   "d": "Red Dead Redemption 2’nin öncülü olan ve büyük beğeni toplayan bu oyunun ilk PC sürümünde eski kanun kaçağı John Martson meşhur Van der Linde çetesinin son…",
+   "x": 1797530400000,
+   "e": "Bitiş: 17.12.2026",
+   "u": "https://store.steampowered.com/app/2668510"
+  },
+  {
+   "n": "HUNGER",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1752080/header.jpg",
+   "o": 915.31,
+   "p": 823.52,
+   "cur": "TRY",
+   "pu": 16.15,
+   "c": [
+    "coop",
+    "aksiyon",
+    "korku"
+   ],
+   "d": "HUNGER, RYO ögeleri barındıran, PvPvE birinci şahıs korku extraction shooter ve slasher oyunudur. Bacterium sonrasını yaşayan Napolyon dönemi Avrupası'nda…",
+   "x": 1797530440000,
+   "e": "Bitiş: 17.12.2026",
+   "u": "https://store.steampowered.com/app/1752080"
   },
   {
    "n": "Cyberpunk 2077: Phantom Liberty",
@@ -167,39 +169,38 @@
    "u": "https://store.steampowered.com/app/2138330"
   },
   {
-   "n": "Dirt Town",
+   "n": "SILENT HILL f",
    "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/5275590/header.jpg",
-   "o": 713.38,
-   "p": 570.6,
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2947440/header.jpg",
+   "o": 1886.2,
+   "p": 527.77,
    "cur": "TRY",
-   "pu": 11.19,
+   "pu": 10.35,
    "c": [
-    "coop",
-    "simülasyon"
+    "aksiyon",
+    "macera",
+    "bulmaca"
    ],
-   "d": "Toprağı iterek, ağaçları keserek, kayaları taşıyarak, çakıl taşıyarak yol oluşturmak için inanılmaz fiziği kullanın. Kaynaklar için bir çukur kazın, toprak için bir yarış pisti inşa edin…",
-   "x": 1797616835000,
-   "e": "Bitiş: 18.12.2026",
-   "u": "https://store.steampowered.com/app/5275590"
+   "d": "Hinako'nun yaşadığı kasaba sisе bulanıyor ve onun şimdi iğrenç canavarlarla savaşması ve tuhaf bulmacalar çözmesi gerekiyor. Dehşetin içinde gizli rahatsız…",
+   "x": 1796839200000,
+   "e": "Bitiş: 09.12.2026",
+   "u": "https://store.steampowered.com/app/2947440"
   },
   {
-   "n": "Split Fiction",
+   "n": "Unharvest",
    "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2001120/header.jpg",
-   "o": 2549.09,
-   "p": 1529.25,
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/5138990/header.jpg",
+   "o": 254.45,
+   "p": 203.46,
    "cur": "TRY",
-   "pu": 29.99,
+   "pu": 3.99,
    "c": [
-    "coop",
-    "aksiyon",
-    "macera"
+    "simülasyon"
    ],
-   "d": "Sınırları zorlayan heyecan dolu eşli aksiyon macera oyunu Split Fiction'ın birçok dünyasının derinliklerine inerken akıllara durgunluk veren anları benimseyin.",
-   "x": 1796666400000,
-   "e": "Bitiş: 07.12.2026",
-   "u": "https://store.steampowered.com/app/2001120"
+   "d": "Bu tersine çiftçilik temalı artımlı oyunda etrafındaki her şeyin hayatını em. Büyüyen her şeye bulaş, vebalarını geliştir ve dünyayı canlı hiçbir şey kalmayana…",
+   "x": 1797876029000,
+   "e": "Bitiş: 21.12.2026",
+   "u": "https://store.steampowered.com/app/5138990"
   },
   {
    "n": "Dressmaker",
@@ -260,22 +261,6 @@
    "d": "Saint Angraecum Akademisi'ne yaz erken geldi ve beraberinde değişim getirdi. Flowers serisinin ikinci oyununda Erika'nın hikâyesini takip edin.",
    "e": "",
    "u": "https://store.steampowered.com/app/858940"
-  },
-  {
-   "n": "Tall Trails",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2393760/header.jpg",
-   "o": 295.03,
-   "p": 206.52,
-   "cur": "TRY",
-   "pu": 4.05,
-   "c": [
-    "aksiyon",
-    "macera"
-   ],
-   "d": "HER ŞEYİN bagaja atıldığı rahat bir keşif oyunu! Sen Alp'sin, amacını bulmak için maceraya atılan küçük bir golemsin. Koş, tırman ve eşyaları şu şeyde yakıt olarak kullan…",
-   "e": "",
-   "u": "https://store.steampowered.com/app/2393760"
   },
   {
    "n": "LOK Digital",
@@ -401,6 +386,22 @@
    "u": "https://store.steampowered.com/app/1969080"
   },
   {
+   "n": "Denshattack!",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2524850/header.jpg",
+   "o": 662.22,
+   "p": 496.66,
+   "cur": "TRY",
+   "pu": 9.74,
+   "c": [
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Renkli ve yüksek tempolu bir Japon distopyasında treninle taklalar at, hünerlerini sergile ve rayların tozunu attır. Rakip çetelerin hakkından gel, karanlık…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/2524850"
+  },
+  {
    "n": "The Artisan of Glimmith",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/4160210/header.jpg",
@@ -432,21 +433,24 @@
    "u": "https://store.steampowered.com/app/3224600"
   },
   {
-   "n": "CATO: Buttered Cat",
+   "n": "Monster Prom 3: Monster Roadtrip",
    "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1999520/header.jpg",
-   "o": 320.4,
-   "p": 192.24,
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1665190/header.jpg",
+   "o": 335.56,
+   "p": 104.02,
    "cur": "TRY",
-   "pu": 3.77,
+   "pu": 2.04,
    "c": [
     "coop",
+    "hayatta kalma",
+    "hikaye",
     "macera",
-    "bulmaca"
+    "simülasyon",
+    "strateji"
    ],
-   "d": "Ünlü \"Tereyağlı Kedi Paradoksu\"na dayanan, hem kediyi hem de tost dilimini kontrol ettiğiniz bulmaca platform oyunu. Oyunda 200'den fazla seviye, 70'ten fazla skin,…",
+   "d": "Bu iş birliğine dayalı hikâyeli hayatta kalma macerasında benzeri olmayan bir yolculuğa çıkın. Eğlenceli yerleri ziyaret edin, çılgın karakterlerle tanışın ve kaynaklarınızı akıllıca yönetin.…",
    "e": "",
-   "u": "https://store.steampowered.com/app/1999520"
+   "u": "https://store.steampowered.com/app/1665190"
   },
   {
    "n": "Flock Around",
@@ -462,6 +466,23 @@
    "d": "Flock Around, çok oyunculu bir kuş gözlem oyunudur. Arkadaşlarınızla bir doğa koruma alanını keşfedin, kuşların fotoğraflarını çekin ve rehber kitabını doldurun!",
    "e": "",
    "u": "https://store.steampowered.com/app/3618030"
+  },
+  {
+   "n": "Monster Prom 4: Monster Con",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2869860/header.jpg",
+   "o": 407.21,
+   "p": 285.05,
+   "cur": "TRY",
+   "pu": 5.59,
+   "c": [
+    "coop",
+    "simülasyon",
+    "strateji"
+   ],
+   "d": "Şimdiye kadarki en nerd kongresinde aşkı bulabilir misin? \"Monster Con\", çok oyunculu flört simülasyonu formülüne geri dönüyor: Saçma ve komik...",
+   "e": "",
+   "u": "https://store.steampowered.com/app/2869860"
   },
   {
    "n": "Pronoun Palace",
@@ -567,6 +588,22 @@
    "u": "https://store.steampowered.com/app/2059670"
   },
   {
+   "n": "Cleo - a pirate's tale",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1361230/header.jpg",
+   "o": 759.78,
+   "p": 75.98,
+   "cur": "TRY",
+   "pu": 1.49,
+   "c": [
+    "hikaye",
+    "macera"
+   ],
+   "d": "Cleo, eski Zelda oyunlarından esinlenilmiş, nostaljik bir havası, mizahı ve doğrusal bir hikâyesi olan, tek başına geliştirilmiş, yukarıdan aşağıya bakış açısıyla oynanan, piksel sanat tarzında,…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1361230"
+  },
+  {
    "n": "Flowers -Le volume sur automne-",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1238730/header.jpg",
@@ -580,21 +617,6 @@
    "d": "Yaz sıcağı azalırken Suoh Shirahane, sevgili Amitie partnerinin baharda neden ayrıldığının gizemini çözmeye sadece bir adım uzaktadır.",
    "e": "",
    "u": "https://store.steampowered.com/app/1238730"
-  },
-  {
-   "n": "毛绒天使疗愈人生",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2910460/header.jpg",
-   "o": 101.26,
-   "p": 70.88,
-   "cur": "TRY",
-   "pu": 1.39,
-   "c": [
-    "macera"
-   ],
-   "d": "一款疗愈心灵的恋爱模拟文字冒险视觉小说——因为童年创伤而浑浑噩噩，早已放弃了人生的“我”，在与“从天而降”的女孩相处的甜蜜时光中，感受她不求回报的爱，收获心灵的成长，疗愈内心的创伤。与她一起探索生命的意义、爱的真谛，与灵魂的重量。",
-   "e": "",
-   "u": "https://store.steampowered.com/app/2910460"
   },
   {
    "n": "KILLDOZER SIMULATOR",
@@ -613,6 +635,37 @@
    "u": "https://store.steampowered.com/app/2849750"
   },
   {
+   "n": "毛绒天使疗愈人生",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2910460/header.jpg",
+   "o": 101.26,
+   "p": 70.88,
+   "cur": "TRY",
+   "pu": 1.39,
+   "c": [
+    "macera"
+   ],
+   "d": "一款疗愈心灵的恋爱模拟文字冒险视觉小说——因为童年创伤而浑浑噩噩，早已放弃了人生的“我”，在与“从天而降”的女孩相处的甜蜜时光中，感受她不求回报的爱，收获心灵的成长，疗愈内心的创伤。与她一起探索生命的意义、爱的真谛，与灵魂的重量。",
+   "e": "",
+   "u": "https://store.steampowered.com/app/2910460"
+  },
+  {
+   "n": "Dread Fields",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/4258770/header.jpg",
+   "o": 85.96,
+   "p": 60.17,
+   "cur": "TRY",
+   "pu": 1.18,
+   "c": [
+    "macera",
+    "korku"
+   ],
+   "d": "Yavaş yavaş alevlenen bir halk tarımı korku oyunu. Yeni bir hayata başlamak için tenha bir çiftlik satın aldınız. Eski sahibinin korkunç sırları ortaya çıktığında huzurlu rutininiz altüst olur…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/4258770"
+  },
+  {
    "n": "Mushroom Nook",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/4211860/header.jpg",
@@ -626,22 +679,6 @@
    "d": "Bilgisayarınız sevimli, tuhaf ve hatta benzersiz yeteneklere sahip mantarlarla dolmaya başladı! Onları toplayın, büyütün, çeşitli nesnelerle süsleyin ve…",
    "e": "",
    "u": "https://store.steampowered.com/app/4211860"
-  },
-  {
-   "n": "Bloons TD 6",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/960090/header.jpg",
-   "o": 395.19,
-   "p": 79.04,
-   "cur": "TRY",
-   "pu": 1.55,
-   "c": [
-    "coop",
-    "strateji"
-   ],
-   "d": "Müthiş Başarılı Atıcı Savunması Oyunu",
-   "e": "",
-   "u": "https://store.steampowered.com/app/960090"
   },
   {
    "n": "Deep Rock Galactic",
@@ -759,22 +796,6 @@
    "u": "https://store.steampowered.com/app/588650"
   },
   {
-   "n": "Celeste",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/504230/header.jpg",
-   "o": 483.4,
-   "p": 120.85,
-   "cur": "TRY",
-   "pu": 2.37,
-   "c": [
-    "aksiyon",
-    "macera"
-   ],
-   "d": "TowerFall’un yaratıcıları tarafından üretilmiş bu süper ötesi platform oyununda Madeline’in Celeste Dağı’nın zirvesine yaptığı yolculuğunda içindeki…",
-   "e": "",
-   "u": "https://store.steampowered.com/app/504230"
-  },
-  {
    "n": "MiSide",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/2527500/header.jpg",
@@ -805,6 +826,38 @@
    "d": "Uzay simülasyonu strateji oyunu Dyson Sphere Program'da en verimli galaksiler arası fabrikayı kurun! Yıldızların gücünden yararlanın, kaynak toplayın, plan yapın ve…",
    "e": "",
    "u": "https://store.steampowered.com/app/1366540"
+  },
+  {
+   "n": "INSIDE",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/304430/header.jpg",
+   "o": 657.8,
+   "p": 65.78,
+   "cur": "TRY",
+   "pu": 1.29,
+   "c": [
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Terk edilmiş ve yalnız, bir çocuk kendini karanlık bir projenin merkezine çekilmiş bir halde buluyor",
+   "e": "",
+   "u": "https://store.steampowered.com/app/304430"
+  },
+  {
+   "n": "The Walking Dead",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/207610/header.jpg",
+   "o": 402.84,
+   "p": 40.28,
+   "cur": "TRY",
+   "pu": 0.79,
+   "c": [
+    "macera",
+    "korku"
+   ],
+   "d": "Robert Kirkman'ın ödüllü çizgi roman serisiyle aynı evrende geçen beş bölümlük bir macera-korku dizisi.",
+   "e": "",
+   "u": "https://store.steampowered.com/app/207610"
   },
   {
    "n": "Phoenix Wright: Ace Attorney Trilogy",
@@ -854,6 +907,37 @@
    "u": "https://store.steampowered.com/app/450540"
   },
   {
+   "n": "DUSK",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/519860/header.jpg",
+   "o": 457.38,
+   "p": 150.94,
+   "cur": "TRY",
+   "pu": 2.96,
+   "c": [
+    "aksiyon"
+   ],
+   "d": "Neyin gizlendiğini keşfetmeye çalışırken mistik kırsal kesimdeki tarikat üyelerinin, ele geçirilmiş militanların ve hatta daha karanlık güçlerin saldırısına karşı savaşın…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/519860"
+  },
+  {
+   "n": "Before Your Eyes",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1082430/header.jpg",
+   "o": 290.65,
+   "p": 29.07,
+   "cur": "TRY",
+   "pu": 0.57,
+   "c": [
+    "hikaye",
+    "macera"
+   ],
+   "d": "Hikâyeyi kontrol ettiğiniz ve gerçek hayattaki göz kırpmalarınızla sonuçlarını etkilediğiniz duygusal bir birinci şahıs anlatı macerasına atılın. Bu yenilikçi…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1082430"
+  },
+  {
    "n": "Placid Plastic Duck Simulator",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1999360/header.jpg",
@@ -884,196 +968,134 @@
    "d": "Çok satan Stronghold’dan sonra merakla beklenen Stronghold Crusader HD zorlu yapay zeka rakiplerle, yeni birimlerle, 4 tarihi seferle ve 100’den fazla çarpışma…",
    "e": "",
    "u": "https://store.steampowered.com/app/40970"
-  },
-  {
-   "n": "Dead as Disco",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3404260/header.jpg",
-   "o": 636.76,
-   "p": 509.41,
-   "cur": "TRY",
-   "pu": 9.99,
-   "c": [
-    "aksiyon"
-   ],
-   "d": "Dead as Disco'da dövüş sanatları müzik klibiyle buluşuyor. Bu neon ışıklarıyla dolu Beat 'Em Up oyununda her yumruk, tekme ve kombo müzikle senkronize oluyor. Charlie Disco'ya katılın ve…",
-   "e": "",
-   "u": "https://store.steampowered.com/app/3404260"
-  },
-  {
-   "n": "shapez 2 - Factory",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2162800/header.jpg",
-   "o": 559.89,
-   "p": 279.95,
-   "cur": "TRY",
-   "pu": 5.49,
-   "c": [
-    "simülasyon",
-    "strateji"
-   ],
-   "d": "Yalnızca devasa uzay fabrikaları üretmeye odaklanan, bir fabrika inşa etme oyununa dal! Büyüyen çok katlı fabrikalar inşa et ve üretim hatlarına istediğin…",
-   "e": "",
-   "u": "https://store.steampowered.com/app/2162800"
-  },
-  {
-   "n": "Webbed",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1390350/header.jpg",
-   "o": 294.9,
-   "p": 176.94,
-   "cur": "TRY",
-   "pu": 3.47,
-   "c": [
-    "aksiyon",
-    "macera"
-   ],
-   "d": "Ağaçların arasında sallanın, yapışkan ağlar örün ve böceklerle arkadaş olun! Her zaman olmak istediğin o sevimli örümcek ol.",
-   "e": "",
-   "u": "https://store.steampowered.com/app/1390350"
-  },
-  {
-   "n": "Post Void",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1285670/header.jpg",
-   "o": 152.34,
-   "p": 121.87,
-   "cur": "TRY",
-   "pu": 2.39,
-   "c": [
-    "aksiyon"
-   ],
-   "d": "Post Void, hızın her şeyden önce geldiği, ilk dönem birinci şahıs nişancı oyunlarının hipnotik bir karışımıdır. Dikkatinizi dağıtmayın ve sonuna kadar gidin; Gördüğünüz her şeyi öldürün...",
-   "e": "",
-   "u": "https://store.steampowered.com/app/1285670"
   }
  ],
  "news": [
   {
-   "t": "Bethesda, kanser hastası bir Elder Scrolls hayranını Sentinel'in erken sürümünü oynaması için uçakla getirdi: \"Ne istediğimle ilgili sorduğum her soru, zaten oyunda olacak şekilde planlanmıştı\"",
-   "u": "https://www.pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it/",
-   "s": "PC Gamer",
-   "d": "2026-12-06T23:17:36.000Z",
-   "o": "Bethesda flew an Elder Scrolls fan with cancer out to play an early Sentinel build: 'Every question I asked about what I wanted, was already planned to be in it or in it'"
-  },
-  {
-   "t": "Skarven, milenyumun başlarında ve Half-Life döneminde ortaya çıkan, kabus gibi bitkiler ve anahtar taşıyan dev atlı adamlarla dolu bir Danimarka folkloru eseridir.",
-   "u": "https://www.rockpapershotgun.com/skarven-is-a-danish-folkloric-take-on-the-turn-of-the-millenium-and-half-life-filled-with-nightmarish-plant-and-giant-key-wielding-horse-men",
-   "s": "Rock Paper Shotgun",
-   "d": "2026-12-06T22:58:30.000Z",
-   "o": "Skarven is a Danish folkloric take on the turn of the millenium and Half-Life filled with nightmarish plant and giant, key-wielding horse men"
-  },
-  {
-   "t": "Who's Aller, Pokemon'un sıra tabanlı dövüş sistemine Into the Breach tarzı bir darbe indirerek yaratık koleksiyonculuğuna kürklerle kaplı bir Y2K yorumu getiriyor.",
-   "u": "https://www.rockpapershotgun.com/whos-aller-is-a-y2k-furry-take-on-the-creature-collector-that-takes-an-into-the-breach-shaped-hammer-to-pokemons-turn-based-combat",
-   "s": "Rock Paper Shotgun",
-   "d": "2026-12-06T21:27:00.000Z",
-   "o": "Who's Aller is a Y2K, furry take on the creature collector that takes an Into the Breach shaped hammer to Pokemon's turn-based combat"
-  },
-  {
-   "t": "GTA 6, Steam'in Kasım ayını ilk kez bir önceki yıla göre daha zayıf geçirmesine neden oldu ve yeni Steam oyunlarının %83'ü eş zamanlı 10 oyuncu barajını aşamadı. Yine de 2026'da rekor kırması bekleniyor.",
-   "u": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026/",
-   "s": "PC Gamer",
-   "d": "2026-12-06T19:39:10.000Z",
-   "o": "GTA 6 gave Steam a weaker November than the previous year for the first time ever and 83% of new Steam games failed to crack 10 concurrent players, but it's still on track for a record-breaking 2026"
-  },
-  {
-   "t": "PlayerUnknown Productions, Prologue: Go Wayback'in geliştirilmesini sonlandırmasından yalnızca birkaç ay sonra iflas başvurusunda bulunarak görünüşe göre artık varlığını sürdürmüyor.",
-   "u": "https://www.rockpapershotgun.com/playerunknown-productions-are-seemingly-no-more-having-filed-for-bankruptcy-mere-months-after-ending-development-on-prologue-go-wayback",
-   "s": "Rock Paper Shotgun",
-   "d": "2026-12-06T18:53:00.000Z",
-   "o": "PlayerUnknown Productions are seemingly no more, having filed for bankruptcy mere months after ending development on Prologue: Go Wayback"
-  },
-  {
-   "t": "Mod yapımcısı, GTA 6'nın zombi mini oyununa Jason ve Lucia olarak girerek şaşırtıcı derecede ayrıntılı bir şehir keşfetti",
-   "u": "https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city/",
-   "s": "PC Gamer",
-   "d": "2026-12-06T18:27:58.000Z",
-   "o": "Modder breaks into GTA 6's zombie minigame as Jason & Lucia to discover shockingly detailed city"
-  },
-  {
-   "t": "Forager: Kingdoms, tüm oyunlar arasında Farmville'i andıran, hayatta kalma temalı orijinal boşta oyunun şehir kurma konulu artımlı bir versiyonudur.",
-   "u": "https://www.rockpapershotgun.com/forager-kingdoms-is-an-incremental-city-building-take-on-the-survival-idle-original-that-has-echoes-of-farmville-of-all-games",
-   "s": "Rock Paper Shotgun",
-   "d": "2026-12-06T18:10:30.000Z",
-   "o": "Forager: Kingdoms is an incremental city-building take on the survival idle original that has echoes of Farmville, of all games"
-  },
-  {
-   "t": "Kış aylarında oyun oynarken dinlemeyi en çok sevdiğiniz müzik hangisi?",
-   "u": "https://www.pcgamer.com/games/whats-your-go-to-cosy-gaming-soundtrack-for-the-winter-months/",
-   "s": "PC Gamer",
-   "d": "2026-12-06T18:00:00.000Z",
-   "o": "What's your go-to cosy gaming soundtrack for the winter months?"
-  },
-  {
-   "t": "Crusader Kings 3'ün yönetmeni, en son DLC'sini yazmaya yardımcı olmak için yapay zekâ kullandığını itiraf ediyor ve asıl sorunun yazının kötü olması olduğunu, nasıl yazıldığıyla ilgili olmadığını söylüyor.",
-   "u": "https://www.rockpapershotgun.com/crusader-kings-3s-director-admits-to-using-ai-to-help-write-its-latest-dlc-and-concludes-that-the-main-problem-is-the-writing-was-bad-not-how-it-was-written",
-   "s": "Rock Paper Shotgun",
-   "d": "2026-12-06T17:00:20.000Z",
-   "o": "Crusader Kings 3's director admits to using AI to help write its latest DLC and concludes that the main problem is the writing was bad, not how it was written"
-  },
-  {
-   "t": "Amid Evil, Dusk ve Doom'un bestecisi Andrew Hulshult'ın Hunt: Showdown'da neredeyse 5.000 saati var: \"New Blood geliştiricilerinin çoğunu bozmuşum gibi hissediyorum.\"",
-   "u": "https://www.pcgamer.com/gaming-industry/andrew-hulshult-composer-for-amid-evil-dusk-and-doom-has-almost-5-000-hours-in-hunt-showdown-i-feel-like-ive-corrupted-most-of-the-new-blood-developers/",
-   "s": "PC Gamer",
-   "d": "2026-12-06T17:00:00.000Z",
-   "o": "Andrew Hulshult, composer for Amid Evil, Dusk, and Doom, has almost 5,000 hours in Hunt: Showdown: 'I feel like I've corrupted most of the New Blood developers'"
-  },
-  {
-   "t": "Tar Trek, Subnautica 2'nin şu ana kadarki en korkutucu bölümü, ama aynı zamanda en zekicesi de.",
-   "u": "https://www.pcgamer.com/games/rpg/tar-trek-is-subnautica-2s-scariest-chapter-so-far-but-also-its-smartest/",
-   "s": "PC Gamer",
-   "d": "2026-12-06T16:00:00.000Z",
-   "o": "Tar Trek is Subnautica 2's scariest chapter so far, but also its smartest"
-  },
-  {
-   "t": "Rockstar'ın geçmişi, GTA 6'nın bugününe dair anlayışın anahtarıdır: Amerika hakkındaki mesajı her zamankinden daha nettir.",
-   "u": "https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america",
+   "t": "Halo'nun ortak yaratıcısı ve \"Master Chief'in Babası\" Marcus Lehto, Activision'ın yeni stüdyosuyla görüşmek istiyor",
+   "u": "https://www.eurogamer.net/halo-creator-master-chief-activision-new-studio",
    "s": "Eurogamer",
-   "d": "2026-12-06T12:14:50.000Z",
-   "o": "Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever"
+   "d": "2026-12-07T19:31:30.000Z",
+   "o": "Halo co-creator and 'Father of Master Chief' Marcus Lehto is interested in talking to Activision's new studio"
   },
   {
-   "t": "Veri tabanlarını incelemek, Inkle'ın akılda kalıcı şifre çözme bulmacası TR-49'da olduğu kadar hiç bu kadar büyüleyici olmamıştı.",
-   "u": "https://www.rockpapershotgun.com/delving-through-databases-has-never-been-as-fascinating-as-in-tr-49-inkles-evocative-codebreaking-puzzler",
+   "t": "EA, Iron Man oyununda \"muhtemelen\" üretken yapay zekâ kullanıldığını söylüyor ve bunun kesinlikle kullanıldığı anlamına geldiğinden oldukça eminim.",
+   "u": "https://www.pcgamer.com/software/ai/ea-says-its-iron-man-game-may-have-used-generative-ai-and-im-pretty-sure-that-means-it-did/",
+   "s": "PC Gamer",
+   "d": "2026-12-07T19:04:57.000Z",
+   "o": "EA says its Iron Man game 'may have' used generative AI, and I'm pretty sure that means it did"
+  },
+  {
+   "t": "\"NewDark'ın bile zorlandığı haritaları sergilemek istiyorsunuz\": Thief: The Tarnished Mirror neredeyse eski usul oluyordu, ancak geliştiriciler yeniden düzenlemenin neler yapabileceğini göstermek istedi",
+   "u": "https://www.pcgamer.com/games/sim/you-want-to-show-off-maps-that-even-newdark-struggles-with-thief-the-tarnished-mirror-almost-went-old-school-but-the-devs-wanted-to-show-what-the-remaster-could-do/",
+   "s": "PC Gamer",
+   "d": "2026-12-07T19:01:15.000Z",
+   "o": "'You want to show off maps that even NewDark struggles with': Thief: The Tarnished Mirror almost went old-school, but the devs wanted to show what the remaster could do"
+  },
+  {
+   "t": "Aksesuarın iç yüzü: Donanım üreticilerinin \"masaya hâkim olma\" hayalleri nasıl bir sürü tuhaf PC ekipmanı ortaya çıkardı?",
+   "u": "https://www.rockpapershotgun.com/inside-accessory-creep-how-hardware-makers-dreams-of-owning-the-desk-produced-heaps-of-peculiar-pc-kit",
    "s": "Rock Paper Shotgun",
-   "d": "2026-12-06T12:00:00.000Z",
-   "o": "Delving through databases has never been as fascinating as in TR-49, Inkle's evocative codebreaking puzzler"
+   "d": "2026-12-07T18:30:00.000Z",
+   "o": "Inside accessory creep: How hardware makers' dreams of \"owning the desk\" produced heaps of peculiar PC kit"
   },
   {
-   "t": "Umurangi Generation'dan Penguin Colony'ye: Dünyanın en büyük sorunlarıyla mücadele eden küçük yerli geliştirici",
-   "u": "https://www.eurogamer.net/umurangi-generation-penguin-colony-origame-digital-interview",
+   "t": "Blizzard, 2027'de BlizzCon olmayacağını açıkladı. Bunun nedeni muhtemelen Diablo 5, StarCraft ve diğer tüm oyunları bu yıl duyurmuş olması.",
+   "u": "https://www.eurogamer.net/no-blizzcon-in-2027-but-2028-dates-announced-blizzard",
    "s": "Eurogamer",
-   "d": "2026-12-05T11:40:40.000Z",
-   "o": "From Umurangi Generation to Penguin Colony: the small indigenous developer tackling the world's biggest issues"
+   "d": "2026-12-07T18:00:00.000Z",
+   "o": "No BlizzCon in 2027, Blizzard reveals, presumably because it announced Diablo 5 and StarCraft and everything else this year"
   },
   {
-   "t": "Oynadığımız şey - \"Bana 24 dizisini fazlasıyla hatırlatan bir şekilde son derece saçmaydı\"",
-   "u": "https://www.eurogamer.net/what-weve-been-playing-reminded-me-of-24",
+   "t": "EA'in Iron Man oyununda \"yapay zekâ kullanılmış olabilir\", oyunun Steam'deki kafa karıştırıcı açıklamasında belirtiliyor",
+   "u": "https://www.eurogamer.net/gen-ai-may-have-been-used-ea-iron-man",
    "s": "Eurogamer",
-   "d": "2026-12-05T08:00:00.000Z",
-   "o": "What we've been playing - \"it was deliriously ridiculous in a way that reminded me sharply of TV series 24\""
+   "d": "2026-12-07T17:57:40.000Z",
+   "o": "Gen-AI \"may have been used\" in EA's Iron Man, the game's confusing Steam disclosure says"
   },
   {
-   "t": "Crusader Kings 3 oyun yönetmeni, \"kalite standartlarımızı karşılamayan\" yeni sahneleri yazmaya yardımcı olması için yapay zekâ kullandığını itiraf etti",
-   "u": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
-   "s": "Eurogamer",
-   "d": "2026-12-04T20:08:50.000Z",
-   "o": "Crusader Kings 3 game director admits he used AI to help write new scenes that \"did not meet our quality standards\""
+   "t": "Windows sonunda hangi uygulamanın boş klasörleri silme çılgınlığınıza engel olduğunu gösterecek",
+   "u": "https://www.pcgamer.com/hardware/windows-will-finally-point-the-finger-at-which-apps-getting-in-the-way-of-your-dead-folder-deleting-frenzy/",
+   "s": "PC Gamer",
+   "d": "2026-12-07T17:31:37.000Z",
+   "o": "Windows will finally point the finger at which app's getting in the way of your dead folder deleting frenzy"
   },
   {
-   "t": "GTA 6 oyuncuları zombi mini oyununda sınırları aşmayı başarıyor ve bazı hayranlar bunun Liberty City'ye çok benzediğini düşünüyor.",
-   "u": "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame",
-   "s": "Eurogamer",
-   "d": "2026-12-04T19:12:30.000Z",
-   "o": "GTA 6 players manage to boundary break into the zombie minigame, and some fans reckon it looks a lot like Liberty City"
+   "t": "Birleşik Krallık hükümeti, yeni başlatılan bir soruşturma kapsamında \"küçük ve bağımsız stüdyolar da dâhil olmak üzere\" oyun geliştiricilerini \"en iyi şekilde nasıl destekleyebileceğine\" dair görüş istemektedir.",
+   "u": "https://www.rockpapershotgun.com/uk-government-ask-for-input-on-how-they-can-best-support-game-devs-including-small-and-independent-studios-as-part-of-freshly-launched-inquiry",
+   "s": "Rock Paper Shotgun",
+   "d": "2026-12-07T17:30:00.000Z",
+   "o": "UK government ask for input on how they \"can best support\" game devs, \"including small and independent studios\", as part of freshly launched inquiry"
   },
   {
-   "t": "Marvel's Wolverine güncellemesi oyunun dövüş sistemini genişletiyor, kalıcı ölümü ekliyor, zorlu bir patron akını denemesini ve çok daha fazlasını getiriyor",
-   "u": "https://www.eurogamer.net/marvels-wolverine-update-combat-permadeath-boss-rush",
+   "t": "Intel 13. Nesil ve 14. Nesil CPU'ların daha da fazla sorun yaşadığı doğrulandı; neyse ki bu sefer sorunlar çipi öldüren türden değil.",
+   "u": "https://www.pcgamer.com/hardware/processors/intel-13th-gen-and-14th-gen-cpus-confirmed-to-have-yet-more-issues-this-time-thankfully-not-of-the-chip-killing-variety/",
+   "s": "PC Gamer",
+   "d": "2026-12-07T17:16:56.000Z",
+   "o": "Intel 13th Gen and 14th Gen CPUs confirmed to have yet more issues, this time thankfully not of the chip-killing variety"
+  },
+  {
+   "t": "Guns Of Eschaton incelemesi: Sistemleri üst üste eklenen ve entrikaları giderek büyüyen bir oyun dünyası",
+   "u": "https://www.pcgamer.com/games/fps/guns-of-eschaton-review/",
+   "s": "PC Gamer",
+   "d": "2026-12-07T16:49:29.000Z",
+   "o": "Guns Of Eschaton review: A game world whose systems keep stacking, and whose intrigue keeps growing"
+  },
+  {
+   "t": "Hell Let Loose: Vietnam, büyük ölçekli savaşları her zamankinden daha zor hâle getirecek yeni silahlar, yeni bir harita ve yeni hava koşulları içeren 2.0 güncellemesini aldı",
+   "u": "https://www.pcgamer.com/games/fps/hell-let-loose-vietnam-gets-a-2-0-update-with-new-guns-a-new-map-and-new-weather-to-make-its-large-scale-warfare-harder-than-ever-before/",
+   "s": "PC Gamer",
+   "d": "2026-12-07T16:08:29.000Z",
+   "o": "Hell Let Loose: Vietnam gets a 2.0 update with new guns, a new map and new weather to make its large-scale warfare harder than ever before"
+  },
+  {
+   "t": "Skyrim modu Sjolthryn, Solstheim'e Morrowind tarzı yeni bir ada ekliyor ve size kayıp bir House Redoran keşif gezisinin gizemli kaderini çözme görevini veriyor",
+   "u": "https://www.rockpapershotgun.com/skyrim-mod-sjolthryn-adds-a-morrowindy-new-island-to-solstheim-and-tasks-you-with-unpicking-the-mysterious-fate-of-a-missing-house-redoran-expedition",
+   "s": "Rock Paper Shotgun",
+   "d": "2026-12-07T13:30:00.000Z",
+   "o": "Skyrim mod Sjolthryn adds a Morrowindy new island to Solstheim and tasks you with unpicking the mysterious fate of a missing House Redoran expedition"
+  },
+  {
+   "t": "Bu hafta PC oyunlarında: Silksong'un Keder Denizi'nde yelken açın, Caves of Qud: Diaspora'da bir bitkiyi oynayın ve Guns of Eschaton'da altı elle keskin nişancılık yapın",
+   "u": "https://www.rockpapershotgun.com/this-week-in-pc-games-sail-silksongs-sea-of-sorrow-play-a-plant-in-caves-of-qud-diaspora-and-sharpshoot-with-six-hands-in-guns-of-eschaton",
+   "s": "Rock Paper Shotgun",
+   "d": "2026-12-07T13:05:00.000Z",
+   "o": "This week in PC games: sail Silksong's Sea of Sorrow, play a plant in Caves of Qud: Diaspora, and sharpshoot with six hands in Guns of Eschaton"
+  },
+  {
+   "t": "Virtue ve Sledgehammer'ın distopyasını yıkmak ne büyük ne de akıllıca bir iş ama kesinlikle kendimi daha iyi hissetmemi sağlıyor.",
+   "u": "https://www.rockpapershotgun.com/tearing-down-virtue-and-a-sledgehammers-dystopia-is-neither-big-nor-clever-but-it-sure-makes-me-feel-better",
+   "s": "Rock Paper Shotgun",
+   "d": "2026-12-07T12:01:00.000Z",
+   "o": "Tearing down Virtue and a Sledgehammer's dystopia is neither big nor clever, but it sure makes me feel better"
+  },
+  {
+   "t": "PlayStation 5 konsolunun stokları o kadar az gibi görünüyor ki Sony şu anda yenilenmiş konsollar için ön sipariş alıyor.",
+   "u": "https://www.eurogamer.net/playstation-5-refurbished-pre-orders-sony-direct-store",
    "s": "Eurogamer",
-   "d": "2026-12-04T17:58:20.000Z",
-   "o": "A Marvel's Wolverine update expands the game's combat, adds permadeath, introduces a beefy boss rush trial, and much more"
+   "d": "2026-12-07T11:38:50.000Z",
+   "o": "PlayStation 5 console stock is seemingly so low that Sony is currently taking pre-orders on refurbished consoles"
+  },
+  {
+   "t": "Bethesda, ölümcül hastalığı olan bir Elder Scrolls hayranını The Elder Scrolls 6: Sentinel'in geliştirilme aşamasındaki sürümünü oynaması için uçakla getiriyor",
+   "u": "https://www.eurogamer.net/bethesda-terminally-ill-fan-tes-6-elder-scrolls-sentinel",
+   "s": "Eurogamer",
+   "d": "2026-12-07T11:24:50.000Z",
+   "o": "Bethesda flies terminally ill Elder Scrolls fan to play in-development version of The Elder Scrolls 6: Sentinel"
+  },
+  {
+   "t": "Hayır, bir sonraki Mortal Kombat oyunu başka bir yeniden başlatma değil, NetherRealm patronu Ed Boon doğruladı",
+   "u": "https://www.eurogamer.net/next-mortal-kombat-game-netherrealm-ed-boon-not-a-reboot",
+   "s": "Eurogamer",
+   "d": "2026-12-07T11:23:30.000Z",
+   "o": "No, the next Mortal Kombat game isn't another reboot, confirms NetherRealm boss Ed Boon"
+  },
+  {
+   "t": "Star Wars Galactic Racer'ın ilk büyük güncellemesi Speed Legends, birinci bölümde Sebulba'yı öldüren iki yeni podracer ve özel çok oyunculu lobiler ekliyor.",
+   "u": "https://www.rockpapershotgun.com/star-wars-galactic-racers-first-major-update-speed-legends-adds-two-new-podracers-sebulba-merked-in-episode-one-and-private-multiplayer-lobbies",
+   "s": "Rock Paper Shotgun",
+   "d": "2026-12-07T10:08:30.000Z",
+   "o": "Star Wars Galactic Racer's first major update, Speed Legends, adds two new podracers Sebulba merked in episode one and private multiplayer lobbies"
   }
  ]
 }
