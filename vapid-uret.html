@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bildirim anahtarı üretici</title>
+<style>body{margin:0;background:#0f1115;color:#e8eaf0;font:16px/1.5 system-ui,sans-serif;padding:20px;max-width:640px;margin:auto}
+button{background:#4f8cff;color:#fff;border:0;border-radius:10px;padding:12px 18px;font:inherit;cursor:pointer;margin:6px 6px 6px 0}
+textarea{width:100%;height:90px;background:#181b22;color:#e8eaf0;border:1px solid #262b36;border-radius:10px;padding:10px;font:14px monospace;box-sizing:border-box}
+.w{background:#3a2412;border-radius:10px;padding:10px 12px;color:#ffb27a;margin:14px 0}</style></head>
+<body><h2>🔑 Bildirim anahtarı üretici</h2>
+<p>Telefon bildirimleri için bir gizli anahtar gerekiyor. Bu sayfa anahtarı <b>sadece senin tarayıcında</b> üretir, hiçbir yere göndermez.</p>
+<button id="g">Anahtar üret</button><button id="c">Kopyala</button>
+<textarea id="k" readonly placeholder="Anahtar burada görünecek"></textarea>
+<div class="w">⚠️ Bu anahtar bir şifre gibidir. Kimseyle paylaşma, ekran görüntüsü atma. Sadece GitHub'da <b>VAPID_PRIVATE_KEY</b> adlı gizli kasaya yapıştır.</div>
+<script>
+document.getElementById("g").onclick=function(){var b=new Uint8Array(32);crypto.getRandomValues(b);
+var s=btoa(String.fromCharCode.apply(null,b)).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");document.getElementById("k").value=s};
+document.getElementById("c").onclick=function(){var k=document.getElementById("k");k.select();try{document.execCommand("copy")}catch(e){}};
+</script></body></html>
