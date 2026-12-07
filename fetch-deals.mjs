@@ -1,5 +1,6 @@
 // Steam + Epic fırsatlarını çeker, TL fiyatlarıyla games.json yazar. Node 18+ gerekir.
 import { writeFileSync, readFileSync, mkdirSync } from "node:fs";
+import { createECDH } from "node:crypto";
 
 const H = { headers: { "User-Agent": "Mozilla/5.0" } };
 const getJson = async (u) => { const r = await fetch(u, H); if (!r.ok) throw new Error(r.status + " " + u); return r.json(); };
@@ -142,6 +143,20 @@ async function steamMore() {
 }
 
 const isEn = (t) => t && !/[çğıöşüÇĞİÖŞÜ]/.test(t) && /\b(the|and|of|to|with|your|you|is|are|in|for)\b/i.test(t);
+const SB_URL = "https://nmahcemfzmsyueyzhpzb.supabase.co", SB_KEY = "sb_publishable_tsAkNt-guB6z5Xb1aoP9iA_tOroJXVg";
+const problems = [];
+const runUrl = process.env.GITHUB_RUN_ID ? `${process.env.GITHUB_SERVER_URL}/${process.env.GITHUB_REPOSITORY}/actions/runs/${process.env.GITHUB_RUN_ID}` : "";
+async function discord(content) {
+  const hook = process.env.DISCORD_WEBHOOK;
+  if (!hook) return;
+  try { await fetch(hook, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ content: content.slice(0, 1900), allowed_mentions: { parse: [] } }) }); } catch {}
+}
+async function sbRpc(name, args) {
+  try {
+    const r = await fetch(`${SB_URL}/rest/v1/rpc/${name}`, { method: "POST", headers: { apikey: SB_KEY, "Content-Type": "application/json" }, body: JSON.stringify(args) });
+    return JSON.parse(await r.text());
+  } catch { return null; }
+}
 const SITE = "https://turrux.github.io/oyun-firsatlari/";
 
 // Epic indirimleri (resmi olmayan GraphQL; engellenirse atlanır)
@@ -207,17 +222,141 @@ async function notify(games, newsList, prev) {
   console.log("Discord yanıtı:", r.status);
 }
 
+// ---- Yaklaşan oyunlar (upcoming.json) ----
+async function upcoming() {
+  const r = await fetch("https://store.steampowered.com/search/results/?query&start=0&count=40&filter=popularcomingsoon&category1=998&cc=tr&l=english&infinite=1", H);
+  if (!r.ok) throw new Error(r.status + " steam upcoming");
+  const html = (await r.json()).results_html || "";
+  let old = {};
+  try { old = Object.fromEntries((JSON.parse(readFileSync("upcoming.json", "utf8")).items || []).map((i) => [i.id, i])); } catch {}
+  const items = [];
+  for (const b of html.split('<a href="').slice(1)) {
+    const id = b.match(/data-ds-appid="(\d+)"/)?.[1], n = dec(b.match(/<span class="title">([^<]*)/)?.[1] || "");
+    if (!id || !n) continue;
+    const rt = strip(b.match(/search_released[^>]*>([\s\S]*?)<\/div>/)?.[1] || "");
+    const ok = /[A-Za-z]{3,9}\.? \d{1,2},? \d{4}|\d{1,2} [A-Za-z]{3,9}\.?,? \d{4}/.test(rt), ts = ok ? Date.parse(rt) : NaN, o = old[id] || {};
+    items.push({ id, n, rt, rel: Number.isFinite(ts) ? ts : null, img: o.img || steamImg(id), d: o.d || "", u: `https://store.steampowered.com/app/${id}` });
+  }
+  let fetched = 0;
+  for (const it of items) {
+    if (it.d || fetched >= 25) continue;
+    fetched++;
+    try {
+      const a = await getJson(`https://store.steampowered.com/api/appdetails?appids=${it.id}&cc=tr&l=turkish`);
+      const i = a[it.id]?.data;
+      if (i) { it.d = short(strip(i.short_description || ""), 200); it.img = i.header_image || it.img; }
+    } catch {}
+    await sleep(1200);
+  }
+  items.sort((a, b) => (a.rel ?? 9e15) - (b.rel ?? 9e15));
+  writeFileSync("upcoming.json", JSON.stringify({ updated: new Date().toISOString(), items }));
+  console.log(items.length + " yaklaşan oyun yazıldı.");
+}
+
+// ---- Telefon bildirimleri ----
+const LOCB = { tr: "tr-TR", en: "en-US", de: "de-DE", es: "es-ES", fr: "fr-FR", ru: "ru-RU", pt: "pt-BR", ar: "ar-u-nu-latn" };
+const MSG = {
+  tr: { end: (h) => `⏰ İndirim yaklaşık ${h} saat içinde bitiyor`, hit: (p, d) => `🎯 Hedef fiyatına düştü: ${p}${d ? ` (-%${d})` : ""}`, rel: () => "🚀 Çıktı! Artık oynanabilir" },
+  en: { end: (h) => `⏰ The deal ends in about ${h} h`, hit: (p, d) => `🎯 Hit your target price: ${p}${d ? ` (-${d}%)` : ""}`, rel: () => "🚀 Out now! You can play it" },
+  de: { end: (h) => `⏰ Das Angebot endet in etwa ${h} Std.`, hit: (p, d) => `🎯 Zielpreis erreicht: ${p}${d ? ` (-${d} %)` : ""}`, rel: () => "🚀 Jetzt erhältlich!" },
+  es: { end: (h) => `⏰ La oferta termina en unas ${h} h`, hit: (p, d) => `🎯 Alcanzó tu precio objetivo: ${p}${d ? ` (-${d}%)` : ""}`, rel: () => "🚀 ¡Ya disponible!" },
+  fr: { end: (h) => `⏰ L'offre se termine dans environ ${h} h`, hit: (p, d) => `🎯 Prix cible atteint : ${p}${d ? ` (-${d} %)` : ""}`, rel: () => "🚀 Disponible maintenant !" },
+  ru: { end: (h) => `⏰ Скидка закончится примерно через ${h} ч`, hit: (p, d) => `🎯 Достигнута целевая цена: ${p}${d ? ` (-${d}%)` : ""}`, rel: () => "🚀 Игра вышла!" },
+  pt: { end: (h) => `⏰ A oferta termina em cerca de ${h} h`, hit: (p, d) => `🎯 Atingiu seu preço-alvo: ${p}${d ? ` (-${d}%)` : ""}`, rel: () => "🚀 Já disponível!" },
+  ar: { end: (h) => `⏰ ينتهي العرض خلال حوالي ${h} ساعة`, hit: (p, d) => `🎯 وصل إلى سعرك المستهدف: ${p}${d ? ` (-${d}%)` : ""}`, rel: () => "🚀 صدرت اللعبة!" },
+};
+const fmtTL = (p, L) => p.toLocaleString(LOCB[L] || "tr-TR", { style: "currency", currency: "TRY", currencyDisplay: "narrowSymbol", maximumFractionDigits: p < 100 ? 2 : 0 });
+async function wishPrice(id, RATE) {
+  try {
+    const a = await getJson(`https://store.steampowered.com/api/appdetails?appids=${id}&cc=tr&l=english&filters=price_overview,basic`);
+    const d = a[id]?.data, po = d?.price_overview;
+    if (!po) return null;
+    let p = po.final / 100;
+    if (po.currency === "USD") { if (!RATE) return null; p *= RATE; }
+    return { p: Math.round(p * 100) / 100, d: po.discount_percent, n: d.name };
+  } catch { return null; }
+}
+async function relInfo(id) {
+  try {
+    const a = await getJson(`https://store.steampowered.com/api/appdetails?appids=${id}&cc=tr&l=english&filters=release_date,basic`);
+    const d = a[id]?.data;
+    return d ? { out: d.release_date?.coming_soon === false, n: d.name } : null;
+  } catch { return null; }
+}
+async function pushStep(games) {
+  const priv = process.env.VAPID_PRIVATE_KEY, pass = process.env.ADMIN_PASS;
+  if (!priv || !pass) return console.log("VAPID_PRIVATE_KEY / ADMIN_PASS yok, bildirim adımı atlandı.");
+  const ecdh = createECDH("prime256v1");
+  ecdh.setPrivateKey(Buffer.from(priv, "base64url"));
+  const pub = ecdh.getPublicKey().toString("base64url");
+  writeFileSync("push.json", JSON.stringify({ pub }));
+  let webpush;
+  try { webpush = (await import("web-push")).default; } catch { problems.push("web-push paketi yüklenemedi, bildirimler gönderilmedi"); return; }
+  webpush.setVapidDetails(SITE, pub, priv);
+  const subs = await sbRpc("bot_get_subs", { p: pass });
+  if (!Array.isArray(subs)) { problems.push("Bildirim aboneleri okunamadı (ADMIN_PASS ya da chat-v3.sql kontrol et)"); return; }
+  const gmap = new Map(games.map((g) => [g.s + "|" + g.n, g]));
+  const ids = { wish: new Set(), rel: new Set() };
+  for (const s of subs) for (const a of s.alerts || []) if ((a.k === "wish" || a.k === "rel") && /^\d{1,10}$/.test(String(a.id))) ids[a.k].add(String(a.id));
+  const RATE = await usdTry(), wp = {}, rp = {};
+  for (const id of [...ids.wish].slice(0, 150)) { wp[id] = await wishPrice(id, RATE); await sleep(1000); }
+  for (const id of [...ids.rel].slice(0, 150)) { rp[id] = await relInfo(id); await sleep(1000); }
+  let sent = 0;
+  for (const s of subs) {
+    const L = MSG[s.lang] ? s.lang : "tr", m = MSG[L], mem = { ...(s.sent || {}) }, out = [], now = Date.now();
+    for (const a of s.alerts || []) {
+      if (a.k === "fav") {
+        const g = gmap.get(a.key);
+        if (g?.x && g.x > now && g.x - now <= 864e5 && mem["f:" + a.key] !== g.x)
+          out.push({ k: "f:" + a.key, v: g.x, t: g.n, b: m.end(Math.max(1, Math.ceil((g.x - now) / 36e5))), u: `${SITE}#g=${encodeURIComponent(a.key)}` });
+      } else if (a.k === "wish") {
+        const w = wp[String(a.id)], t = Number(a.t), last = mem["w:" + a.id];
+        if (w && t > 0 && w.p <= t && (!last || w.p < last.p - 0.5 || now - last.at > 14 * 864e5))
+          out.push({ k: "w:" + a.id, v: { p: w.p, at: now }, t: w.n || a.n || "Steam", b: m.hit(fmtTL(w.p, L), w.d), u: `https://store.steampowered.com/app/${a.id}` });
+      } else if (a.k === "rel") {
+        const r = rp[String(a.id)];
+        if (r?.out && !mem["r:" + a.id]) out.push({ k: "r:" + a.id, v: 1, t: r.n || a.n || "Steam", b: m.rel(), u: `https://store.steampowered.com/app/${a.id}` });
+      }
+    }
+    let dirty = false;
+    for (const o of out.slice(0, 5)) {
+      try {
+        await webpush.sendNotification({ endpoint: s.endpoint, keys: { p256dh: s.p256dh, auth: s.auth } }, JSON.stringify({ t: o.t, b: o.b, u: o.u, g: o.k }), { TTL: 86400 });
+        mem[o.k] = o.v; dirty = true; sent++;
+      } catch (e) {
+        if (e.statusCode === 404 || e.statusCode === 410) { await sbRpc("bot_drop_sub", { p: pass, p_endpoint: s.endpoint }); dirty = false; break; }
+        console.error("push hatası:", e.statusCode || e.message);
+      }
+    }
+    if (dirty) {
+      const keys = Object.keys(mem);
+      for (const k of keys.slice(0, Math.max(0, keys.length - 200))) delete mem[k];
+      await sbRpc("bot_save_sent", { p: pass, p_endpoint: s.endpoint, p_sent: mem });
+    }
+  }
+  console.log(`${sent} bildirim gönderildi (${subs.length} abone).`);
+}
+async function reportsStep() {
+  const pass = process.env.ADMIN_PASS;
+  if (!pass || !process.env.DISCORD_WEBHOOK) return;
+  const r = await sbRpc("bot_reports", { p: pass });
+  if (!Array.isArray(r) || !r.length) return;
+  await discord("🚩 **Bildirilen sohbet mesajları**\n" + r.map((x) => `• [${x.room}] **${x.nick}**: ${String(x.body).replace(/\s+/g, " ")} — ${x.n} bildirim${x.hidden ? " (otomatik gizlendi)" : ""}`).join("\n") + "\nSiteden Sohbet → 🔑 ile giriş yapıp ✓ (sorun yok) ya da ✕ (sil) ile karar ver.");
+}
+
 let prev = {};
 try { prev = JSON.parse(readFileSync("games.json", "utf8")); } catch {}
+if (prev.updated && Date.now() - Date.parse(prev.updated) > 30 * 36e5) problems.push(`Önceki güncelleme ${Math.round((Date.now() - Date.parse(prev.updated)) / 36e5)} saat önce yapılmıştı (çalıştırma gecikmiş olabilir)`);
 
 const games = [];
 for (const fn of [epic, epicSale, steam, steamMore]) {
   try {
     const items = await fn();
     for (const it of items) if (!games.some((g) => g.s === it.s && g.n === it.n)) games.push(it);
-  } catch (e) { console.error(fn.name, "hata:", e.message); }
+  } catch (e) { console.error(fn.name, "hata:", e.message); problems.push(`${fn.name}: ${e.message}`); }
 }
-if (!games.length) { console.error("Hiç veri alınamadı, games.json değiştirilmedi."); process.exit(1); }
+if (!games.length) { console.error("Hiç veri alınamadı, games.json değiştirilmedi."); await discord("❌ **Fırsat botu:** hiç oyun verisi alınamadı, liste güncellenmedi.\n" + problems.map((p) => "• " + p).join("\n") + (runUrl ? "\n" + runUrl : "")); process.exit(1); }
+if (!games.some((g) => g.s === "steam")) problems.push("Steam'den hiç oyun gelmedi");
 
 const prevMap = new Map((prev.games || []).map((g) => [g.s + "|" + g.n, g]));
 for (const g of games) {
@@ -293,7 +432,7 @@ async function steamDetail(id) {
 let prevDet = {};
 try { prevDet = JSON.parse(readFileSync("details.json", "utf8")); } catch {}
 const det = {};
-let budget = 60; // bir çalıştırmada en fazla bu kadar oyunun ayrıntısı yenilenir
+let detErr = 0, budget = 60; // bir çalıştırmada en fazla bu kadar oyunun ayrıntısı yenilenir
 for (const g of games) {
   const key = g.s + "|" + g.n, old = prevDet[key];
   if (old && old.v === 2 && Date.now() - old.at < 3 * 864e5) { det[key] = old; continue; }
@@ -317,8 +456,9 @@ for (const g of games) {
     for (const r of d.revs || []) { if (r.lang === "en") { const t = await tr(r.t); if (t) r.tr = t; await sleep(300); } }
     d.at = Date.now(); d.v = 2;
     det[key] = d;
-  } catch (e) { console.error("ayrıntı hatası:", g.n, e.message); if (old) det[key] = old; }
+  } catch (e) { detErr++; console.error("ayrıntı hatası:", g.n, e.message); if (old) det[key] = old; }
 }
+if (detErr > 10) problems.push(`${detErr} oyunun ayrıntısı çekilemedi (Steam yanıt vermiyor olabilir)`);
 for (const g of games) { const d = det[g.s + "|" + g.n]; if (d?.rate) { g.rp = d.rate.p; g.rn = d.rate.n; } }
 writeFileSync("details.json", JSON.stringify(det));
 
@@ -362,6 +502,7 @@ for (const L of TLANGS) {
   console.log(`tx/${L}.json: ${Object.keys(cur.g).length}/${games.length} oyun, ${Object.keys(cur.n).length}/${newsList.length} haber (kalan istek hakkı: ${tbudget}, ardışık hata: ${tfail})`);
 }
 
+if (tfail >= 10) problems.push("Çeviri servisi art arda hata verdi, bazı açıklamalar çevrilemedi");
 // Fiyat geçmişi (history.json): her gün her oyunun indirimli fiyatı kaydedilir
 let hist = {};
 try { hist = JSON.parse(readFileSync("history.json", "utf8")); } catch {}
@@ -377,3 +518,7 @@ writeFileSync("history.json", JSON.stringify(hist));
 writeFileSync("games.json", JSON.stringify({ updated: new Date().toISOString(), games: games.map(({ _im, _full, ...g }) => g), news: newsList }, null, 1));
 console.log(games.length + " oyun, " + newsList.length + " haber yazıldı.");
 try { await notify(games, newsList, prev); } catch (e) { console.error("Discord hatası:", e.message); }
+try { await upcoming(); } catch (e) { console.error("upcoming hata:", e.message); problems.push("Yaklaşan oyunlar: " + e.message); }
+try { await pushStep(games); } catch (e) { console.error("push adımı hata:", e.message); problems.push("Bildirim adımı: " + e.message); }
+try { await reportsStep(); } catch (e) { console.error("rapor adımı hata:", e.message); }
+if (problems.length) await discord("⚠️ **Fırsat botu uyarısı**\n" + problems.map((p) => "• " + p).join("\n") + (runUrl ? "\n" + runUrl : ""));

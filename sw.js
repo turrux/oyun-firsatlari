@@ -17,3 +17,18 @@ self.addEventListener("fetch", (e) => {
       .catch(() => caches.match(u.origin + u.pathname).then((r) => r || caches.match("./")))
   );
 });
+
+// ---- Telefon bildirimleri ----
+self.addEventListener("push", (e) => {
+  let d = {};
+  try { d = e.data.json(); } catch {}
+  e.waitUntil(self.registration.showNotification(d.t || "Oyun Fırsatları", { body: d.b || "", icon: "icon-192.png", badge: "icon-192.png", tag: d.g, data: { u: d.u || "./" } }));
+});
+self.addEventListener("notificationclick", (e) => {
+  e.notification.close();
+  const u = (e.notification.data && e.notification.data.u) || "./";
+  e.waitUntil(self.clients.matchAll({ type: "window", includeUncontrolled: true }).then((cl) => {
+    for (const c of cl) { if ("focus" in c) { if (u.startsWith(self.location.origin)) c.navigate(u).catch(() => {}); return c.focus(); } }
+    return self.clients.openWindow(u);
+  }));
+});
