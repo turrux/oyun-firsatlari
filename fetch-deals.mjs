@@ -251,6 +251,7 @@ async function upcoming() {
   items.sort((a, b) => (a.rel ?? 9e15) - (b.rel ?? 9e15));
   writeFileSync("upcoming.json", JSON.stringify({ updated: new Date().toISOString(), items }));
   console.log(items.length + " yaklaşan oyun yazıldı.");
+  return items;
 }
 
 // ---- Telefon bildirimleri ----
@@ -335,6 +336,19 @@ async function pushStep(games) {
     }
   }
   console.log(`${sent} bildirim gönderildi (${subs.length} abone).`);
+}
+async function weeklyDigest(games, up) {
+  const now = Date.now();
+  const free = games.filter((g) => g.p === 0).slice(0, 6);
+  const best = games.filter((g) => g.p > 0 && g.o > g.p).map((g) => ({ g, pct: Math.round((1 - g.p / g.o) * 100) })).filter((x) => x.pct >= 40)
+    .sort((a, b) => b.pct * ((b.g.rp || 70) / 100) - a.pct * ((a.g.rp || 70) / 100)).slice(0, 8);
+  const soon = (up || []).filter((i) => i.rel && i.rel > now && i.rel < now + 14 * 864e5).slice(0, 5);
+  let msg = "📅 **Haftanın özeti**\n";
+  if (free.length) msg += "\n🆓 **Şu an ücretsiz**\n" + free.map((g) => `• [${g.n}](<${g.u}>)`).join("\n") + "\n";
+  if (best.length) msg += "\n🏆 **Haftanın en iyi fırsatları**\n" + best.map((x) => `• [${x.g.n}](<${x.g.u}>) — ${fmtTL(x.g.p, "tr")} (-%${x.pct})${x.g.rp ? ` · 👍 %${x.g.rp}` : ""}`).join("\n") + "\n";
+  if (soon.length) msg += "\n🚀 **Önümüzdeki 2 hafta çıkacaklar**\n" + soon.map((i) => `• [${i.n}](<${i.u}>) — ${new Date(i.rel).toLocaleDateString("tr-TR", { day: "numeric", month: "long" })}`).join("\n") + "\n";
+  msg += `\n🔗 ${SITE}`;
+  await discord(msg);
 }
 async function reportsStep() {
   const pass = process.env.ADMIN_PASS;
@@ -435,7 +449,7 @@ const det = {};
 let detErr = 0, budget = 60; // bir çalıştırmada en fazla bu kadar oyunun ayrıntısı yenilenir
 for (const g of games) {
   const key = g.s + "|" + g.n, old = prevDet[key];
-  if (old && old.v === 2 && Date.now() - old.at < 3 * 864e5) { det[key] = old; continue; }
+  if (old && old.v === 2 && !old.pend && Date.now() - old.at < 3 * 864e5) { det[key] = old; continue; }
   if (budget-- <= 0) { if (old) det[key] = old; continue; }
   try {
     let id = g.s === "steam" ? g.u.match(/\/app\/(\d+)/)?.[1] : null, via = "steam";
@@ -454,6 +468,7 @@ for (const g of games) {
     if (id) d.via = via;
     if (d.about && isEn(d.about)) { const t = await tr(d.about); if (t) d.about = t; await sleep(300); }
     for (const r of d.revs || []) { if (r.lang === "en") { const t = await tr(r.t); if (t) r.tr = t; await sleep(300); } }
+    d.pend = (d.about && isEn(d.about)) || (d.revs || []).some((r) => r.lang === "en" && !r.tr) ? 1 : 0;
     d.at = Date.now(); d.v = 2;
     det[key] = d;
   } catch (e) { detErr++; console.error("ayrıntı hatası:", g.n, e.message); if (old) det[key] = old; }
@@ -515,10 +530,13 @@ for (const g of games) {
 const cutoff = new Date(Date.now() - 180 * 864e5).toISOString().slice(0, 10);
 for (const k of Object.keys(hist)) if (hist[k][hist[k].length - 1][0] < cutoff) delete hist[k];
 writeFileSync("history.json", JSON.stringify(hist));
-writeFileSync("games.json", JSON.stringify({ updated: new Date().toISOString(), games: games.map(({ _im, _full, ...g }) => g), news: newsList }, null, 1));
+const todayD = new Date().toISOString().slice(0, 10), wantDigest = new Date().getUTCDay() === 0 && prev.digest !== todayD; // pazar günü haftalık özet
+writeFileSync("games.json", JSON.stringify({ updated: new Date().toISOString(), digest: wantDigest ? todayD : prev.digest, games: games.map(({ _im, _full, ...g }) => g), news: newsList }, null, 1));
 console.log(games.length + " oyun, " + newsList.length + " haber yazıldı.");
 try { await notify(games, newsList, prev); } catch (e) { console.error("Discord hatası:", e.message); }
-try { await upcoming(); } catch (e) { console.error("upcoming hata:", e.message); problems.push("Yaklaşan oyunlar: " + e.message); }
+let upItems = [];
+try { upItems = await upcoming(); } catch (e) { console.error("upcoming hata:", e.message); problems.push("Yaklaşan oyunlar: " + e.message); }
+if (wantDigest) { try { await weeklyDigest(games, upItems); } catch (e) { console.error("haftalık özet hatası:", e.message); } }
 try { await pushStep(games); } catch (e) { console.error("push adımı hata:", e.message); problems.push("Bildirim adımı: " + e.message); }
 try { await reportsStep(); } catch (e) { console.error("rapor adımı hata:", e.message); }
 if (problems.length) await discord("⚠️ **Fırsat botu uyarısı**\n" + problems.map((p) => "• " + p).join("\n") + (runUrl ? "\n" + runUrl : ""));
