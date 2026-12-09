@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:34:36.330Z",
+ "updated": "2026-12-09T22:43:48.656Z",
  "games": [
   {
    "n": "Strange Antiquities",
@@ -180,21 +180,21 @@
    "u": "https://store.steampowered.com/app/3008130"
   },
   {
-   "n": "Cyberpunk 2077: Phantom Liberty",
+   "n": "Resident Evil Requiem",
    "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2138330/header.jpg",
-   "o": 1148.76,
-   "p": 689.05,
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3764200/header.jpg",
+   "o": 2681.12,
+   "p": 1527.76,
    "cur": "TRY",
-   "pu": 13.49,
+   "pu": 29.91,
    "c": [
     "aksiyon",
     "macera"
    ],
-   "d": "Açık dünya aksiyon macera RYO Cyberpunk 2077 Phantom Liberty genişlemesinde casusluk-gerilim deneyimi yaşayın. Siber güçlendirmeli paralı asker V ile sadakatin…",
-   "x": 1796950800000,
-   "e": "Bitiş: 11.12.2026",
-   "u": "https://store.steampowered.com/app/2138330"
+   "d": "Ölüler için ağıt, yaşayanlar için kâbus. Tüylerini diken diken edecek, yürekleri hoplatan bir deneyimde ölümden kaçmaya hazırlan.",
+   "x": 1797530400000,
+   "e": "Bitiş: 17.12.2026",
+   "u": "https://store.steampowered.com/app/3764200"
   },
   {
    "n": "A Castle Full of Cats",
