@@ -1,18 +1,59 @@
 {
- "updated": "2026-12-10T01:22:13.104Z",
+ "updated": "2026-12-10T17:27:21.313Z",
  "games": [
   {
-   "n": "Strange Antiquities",
+   "n": "Eternal Threads",
    "s": "epic",
-   "img": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png",
-   "o": 249,
-   "p": 0,
+   "img": "https://cdn1.epicgames.com/spt-assets/08813e055af64315b8a55b2e521f4e04/eternal-threads-1vm6i.jpg",
+   "o": 149,
+   "p": 29.8,
    "cur": "TRY",
    "c": [],
-   "d": "Strange Antiquities, Undermere'de geçen bir oyundur. Bu oyunda gizemli eserleri keşfeder ve karanlık sırları çözersiniz. Acemi bir mucize ustası olarak şunları tespit edeceksiniz…",
-   "e": "Bitiş: 10.12.2026",
-   "x": 1796918400000,
-   "u": "https://store.epicgames.com/tr/p/strange-antiquities-e37660"
+   "d": "Eternal Threads seçim, sonuç ve zaman manipülasyonu odaklı, tek kişilik, birinci şahıs bakış açısından oynanan, hikâye tabanlı bir yapboz oyunudur.",
+   "e": "Bitiş: 07.01.2027",
+   "x": 1799337600000,
+   "u": "https://store.epicgames.com/tr/p/eternal-threads-197169"
+  },
+  {
+   "n": "LISA: Definitive Edition",
+   "s": "epic",
+   "img": "https://cdn2.unrealengine.com/egs-lisathedefinitiveedition-dingalingproductions-bundles-s1-2560x1440-5be18c558828.jpg",
+   "o": 372,
+   "p": 204.6,
+   "cur": "TRY",
+   "c": [],
+   "d": "Hikâye odaklı orijinal RYO LISA: The Painful ve devam oyunu LISA: The Joyful'un yer aldığı LISA: Definitive Edition ile Olathe'i keşfet ve bu diyarın çarpık…",
+   "e": "Bitiş: 07.01.2027",
+   "x": 1799337600000,
+   "u": "https://store.epicgames.com/tr/p/lisa-the-definitive-edition"
+  },
+  {
+   "n": "Castlevania Anniversary Collection",
+   "s": "epic",
+   "img": "https://cdn1.epicgames.com/spt-assets/1ff2f74ba0ef4019b6905d8abe268819/castlevania-anniversary-collection-yex6f.jpg",
+   "o": 498.99,
+   "p": 199.59,
+   "cur": "TRY",
+   "c": [],
+   "d": "Konami Castlevania Koleksiyonu tarihî vampir üyeliğinin doğuşunun izini sürüyor.",
+   "e": "Bitiş: 07.01.2027",
+   "x": 1799337600000,
+   "u": "https://store.epicgames.com/tr/p/castlevania-anniversary-collection-a61f94"
+  },
+  {
+   "n": "Monument Valley",
+   "s": "epic",
+   "img": "https://cdn1.epicgames.com/spt-assets/e56a7411805046d3b5b7253a6e4e0faa/monument-valley-1gys5.jpg",
+   "o": 349,
+   "p": 122.15,
+   "cur": "TRY",
+   "c": [
+    "bulmaca"
+   ],
+   "d": "İmkânsız ortamlar ve yanıltıcı bulmacalarda bir af yolculuğuna çık. Yeni, gerçeküstü ve gizemli dünyaları keşfetmek için anıtları manipüle ederek ve gelişen…",
+   "e": "Bitiş: 07.01.2027",
+   "x": 1799337600000,
+   "u": "https://store.epicgames.com/tr/p/monument-valley-1d99d3"
   },
   {
    "n": "TerraScape",
@@ -28,6 +69,19 @@
    "e": "Bitiş: 21.12.2026",
    "x": 1797868800000,
    "u": "https://store.epicgames.com/tr/p/terrascape-2b12b1"
+  },
+  {
+   "n": "Skull and Bones Deluxe Edition",
+   "s": "epic",
+   "img": "https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9",
+   "o": 0,
+   "p": 0,
+   "cur": "TRY",
+   "c": [],
+   "d": "Kafatası ve Kemikler Deluxe Sürüm",
+   "e": "Bitiş: 17.12.2026",
+   "x": 1797523200000,
+   "u": "https://store.epicgames.com/tr/p/skull-and-bones--deluxe-edition"
   },
   {
    "n": "Dying Light 2: Reloaded Edition",
@@ -79,21 +133,18 @@
    "u": "https://store.steampowered.com/app/1091500"
   },
   {
-   "n": "Resident Evil Requiem",
+   "n": "Dying Light 2: Stay Human Digital Extras Edition",
    "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3764200/header.jpg",
-   "o": 2681.96,
-   "p": 1528.24,
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1150220/header.jpg",
+   "o": 2350.36,
+   "p": 235.04,
    "cur": "TRY",
-   "pu": 29.91,
-   "c": [
-    "aksiyon",
-    "macera"
-   ],
-   "d": "Ölüler için ağıt, yaşayanlar için kâbus. Tüylerini diken diken edecek, yürekleri hoplatan bir deneyimde ölümden kaçmaya hazırlan.",
+   "pu": 4.6,
+   "c": [],
+   "d": "",
    "x": 1797530400000,
    "e": "Bitiş: 17.12.2026",
-   "u": "https://store.steampowered.com/app/3764200"
+   "u": "https://store.steampowered.com/app/1150220"
   },
   {
    "n": "Project Zomboid",
@@ -131,6 +182,23 @@
    "u": "https://store.steampowered.com/app/2668510"
   },
   {
+   "n": "007 First Light",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3768760/header.jpg",
+   "o": 2349.85,
+   "p": 1174.67,
+   "cur": "TRY",
+   "pu": 22.99,
+   "c": [
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Kod adını kazan. 007 First Light, IO Interactive tarafından geliştirilmiş heyecan dolu bir casusluk aksiyon-macera oyunudur. MI6 eğitim programına yeni…",
+   "x": 1797444000000,
+   "e": "Bitiş: 16.12.2026",
+   "u": "https://store.steampowered.com/app/3768760"
+  },
+  {
    "n": "Dying Light: The Beast",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/3008130/header.jpg",
@@ -149,37 +217,6 @@
    "u": "https://store.steampowered.com/app/3008130"
   },
   {
-   "n": "Dying Light 2: Stay Human Digital Extras Edition",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1150220/header.jpg",
-   "o": 2350.36,
-   "p": 235.04,
-   "cur": "TRY",
-   "pu": 4.6,
-   "c": [],
-   "d": "",
-   "x": 1797530400000,
-   "e": "Bitiş: 17.12.2026",
-   "u": "https://store.steampowered.com/app/1150220"
-  },
-  {
-   "n": "007 First Light",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3768760/header.jpg",
-   "o": 2349.85,
-   "p": 1174.67,
-   "cur": "TRY",
-   "pu": 22.99,
-   "c": [
-    "aksiyon",
-    "macera"
-   ],
-   "d": "Kod adını kazan. 007 First Light, IO Interactive tarafından geliştirilmiş heyecan dolu bir casusluk aksiyon-macera oyunudur. MI6 eğitim programına yeni…",
-   "x": 1797444000000,
-   "e": "Bitiş: 16.12.2026",
-   "u": "https://store.steampowered.com/app/3768760"
-  },
-  {
    "n": "Dirt Town",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/5275590/header.jpg",
@@ -195,6 +232,23 @@
    "x": 1797616835000,
    "e": "Bitiş: 18.12.2026",
    "u": "https://store.steampowered.com/app/5275590"
+  },
+  {
+   "n": "Resident Evil Requiem",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3764200/header.jpg",
+   "o": 2681.96,
+   "p": 1528.24,
+   "cur": "TRY",
+   "pu": 29.91,
+   "c": [
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Ölüler için ağıt, yaşayanlar için kâbus. Tüylerini diken diken edecek, yürekleri hoplatan bir deneyimde ölümden kaçmaya hazırlan.",
+   "x": 1797530400000,
+   "e": "Bitiş: 17.12.2026",
+   "u": "https://store.steampowered.com/app/3764200"
   },
   {
    "n": "A Castle Full of Cats",
@@ -509,19 +563,6 @@
    "u": "https://store.steampowered.com/app/2869860"
   },
   {
-   "n": "Pronoun Palace",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3618850/header.jpg",
-   "o": 561.4,
-   "p": 449.12,
-   "cur": "TRY",
-   "pu": 8.79,
-   "c": [],
-   "d": "Pronoun Palace, hükümetin zamirlerinizi elinden aldığı distopik bir gelecekte geçen, kelime yazma temalı bir roguelike oyunudur. Harf taşlarını yönlendirmek için büyüler kullanın,…",
-   "e": "",
-   "u": "https://store.steampowered.com/app/3618850"
-  },
-  {
    "n": "Woodo",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/2572040/header.jpg",
@@ -689,21 +730,6 @@
    "u": "https://store.steampowered.com/app/1238730"
   },
   {
-   "n": "毛绒天使疗愈人生",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2910460/header.jpg",
-   "o": 101.46,
-   "p": 71.02,
-   "cur": "TRY",
-   "pu": 1.39,
-   "c": [
-    "macera"
-   ],
-   "d": "一款疗愈心灵的恋爱模拟文字冒险视觉小说——因为童年创伤而浑浑噩噩，早已放弃了人生的“我”，在与“从天而降”的女孩相处的甜蜜时光中，感受她不求回报的爱，收获心灵的成长，疗愈内心的创伤。与她一起探索生命的意义、爱的真谛，与灵魂的重量。",
-   "e": "",
-   "u": "https://store.steampowered.com/app/2910460"
-  },
-  {
    "n": "Fantasy Maiden Wars - DREAM OF THE STRAY DREAMER -",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/3575980/header.jpg",
@@ -717,6 +743,21 @@
    "d": "Tüm dünyada ortaya çıkan gizemli olayların nedenini ortaya çıkarmak için kapsamlı bir macerada 70'ten fazla sevilen Touhou Project kahramanından oluşan bir lejyonu yönetin…",
    "e": "",
    "u": "https://store.steampowered.com/app/3575980"
+  },
+  {
+   "n": "毛绒天使疗愈人生",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2910460/header.jpg",
+   "o": 101.46,
+   "p": 71.02,
+   "cur": "TRY",
+   "pu": 1.39,
+   "c": [
+    "macera"
+   ],
+   "d": "一款疗愈心灵的恋爱模拟文字冒险视觉小说——因为童年创伤而浑浑噩噩，早已放弃了人生的“我”，在与“从天而降”的女孩相处的甜蜜时光中，感受她不求回报的爱，收获心灵的成长，疗愈内心的创伤。与她一起探索生命的意义、爱的真谛，与灵魂的重量。",
+   "e": "",
+   "u": "https://store.steampowered.com/app/2910460"
   },
   {
    "n": "Yoiyami Dancers: Twilight Danmaku Dancers",
@@ -944,6 +985,22 @@
    "u": "https://store.steampowered.com/app/787480"
   },
   {
+   "n": "Before Your Eyes",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1082430/header.jpg",
+   "o": 291.24,
+   "p": 29.12,
+   "cur": "TRY",
+   "pu": 0.57,
+   "c": [
+    "hikaye",
+    "macera"
+   ],
+   "d": "Gerçek hayattaki göz kırpmalarınızla hikayeyi kontrol ettiğiniz ve sonuçlarını etkilediğiniz, duygusal birinci şahıs anlatımlı bir maceraya atılın. Bu yenilikçi özelliğiyle…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1082430"
+  },
+  {
    "n": "DUSK",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/519860/header.jpg",
@@ -961,130 +1018,130 @@
  ],
  "news": [
   {
-   "t": "GTA 6'da mükemmel bir Kartel Soygunu nasıl yapılır?",
-   "u": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-perfect-cartel-heist/",
-   "s": "PC Gamer",
-   "d": "2026-12-10T00:41:20.000Z",
-   "o": "How to pull off the perfect Cartel Heist in GTA 6"
-  },
-  {
-   "t": "Lucasfilm Games'in emektarı Hal Barwood hayatını kaybetti",
-   "u": "https://www.pcgamer.com/games/lucasfilm-games-veteran-hal-barwood-has-died/",
-   "s": "PC Gamer",
-   "d": "2026-12-09T21:52:13.000Z",
-   "o": "Lucasfilm Games veteran Hal Barwood has died"
-  },
-  {
-   "t": "Substrata, gelecekte bir nonilyon yıl sonrasında beton ve metalin boğucu bir karışımından oluşan bir ortamda geçen çok oyunculu bir nişancı oyunudur.",
-   "u": "https://www.rockpapershotgun.com/substrata-is-a-multiplayer-shooter-set-in-an-asphyxiating-blend-of-concrete-and-metal-one-nonillion-years-in-the-future",
+   "t": "Yılda yalnızca 1 dolar karşılığında, yeniden göreve getirilen Nvidia patronunun, yani pek de tehlike altında olmayan Jensen Huang'ın maaşını ödeyebileceğiniz söyleniyor.",
+   "u": "https://www.rockpapershotgun.com/for-just-1-a-year-you-could-reportedly-pay-the-salary-of-a-reinstated-nvidia-boss-the-very-much-not-endangered-jensen-huang",
    "s": "Rock Paper Shotgun",
-   "d": "2026-12-09T21:00:00.000Z",
-   "o": "Substrata is a multiplayer shooter set in an asphyxiating blend of concrete and metal one nonillion years in the future"
+   "d": "2026-12-10T16:25:00.000Z",
+   "o": "For just $1 a year, you could reportedly pay the salary of a reinstated Nvidia boss, the very much not endangered Jensen Huang"
   },
   {
-   "t": "Kesinlikle evet, çıkarım ve çeviriyle ilgili başka bir kelime meraklısı oyunu beni bağımlısı yaptı.",
-   "u": "https://www.pcgamer.com/games/puzzle/heck-yeah-another-word-nerd-game-about-deduction-and-translation-has-me-hooked/",
+   "t": "Timberborn ve Whiskerwood'un ardından sincaplar da Nutopia ile hayvan şehri kurma çılgınlığına katılıyor",
+   "u": "https://www.rockpapershotgun.com/following-timberborn-and-whiskerwood-the-squirrels-are-getting-in-on-the-animal-city-building-craze-with-nutopia",
+   "s": "Rock Paper Shotgun",
+   "d": "2026-12-10T15:53:50.000Z",
+   "o": "Following Timberborn and Whiskerwood, the squirrels are getting in on the animal city-building craze with Nutopia"
+  },
+  {
+   "t": "PlayStation Studios CTO'su, artan oyun bütçelerinin sektör için 'tehlikeli' hale geldiği konusunda uyarıyor",
+   "u": "https://www.pcgamer.com/software/ai/playstation-studios-cto-warns-that-ballooning-game-budgets-are-becoming-dangerous-for-the-industry/",
    "s": "PC Gamer",
-   "d": "2026-12-09T20:25:38.000Z",
-   "o": "Heck yeah, another word nerd game about deduction and translation has me hooked"
+   "d": "2026-12-10T15:32:31.000Z",
+   "o": "PlayStation Studios CTO warns that ballooning game budgets are becoming 'dangerous' for the industry"
   },
   {
-   "t": "GTA 5 ve Red Dead Redemption 2'nin hızlı dönüşlerinin aksine, GTA 6 Online'ın en erken 2027 yazına kadar çıkmayacağı bildiriliyor.",
-   "u": "https://www.eurogamer.net/gta-6-online-summer-2027",
+   "t": "Yeni Control Resonant demosu, en son güncellemesi yeni öğeler ve fotoğraf modu eklediği için aksiyon RPG'sinin en olağanüstü gerçeküstü seviyesini denemenize olanak tanır",
+   "u": "https://www.rockpapershotgun.com/new-control-resonant-demo-lets-you-try-the-action-rpgs-most-sublimely-surreal-level-as-its-latest-update-adds-new-items-and-photo-mode",
+   "s": "Rock Paper Shotgun",
+   "d": "2026-12-10T15:18:20.000Z",
+   "o": "New Control Resonant demo lets you try the action-RPG's most sublimely surreal level, as its latest update adds new items and photo mode"
+  },
+  {
+   "t": "Control Resonant, büyük güncellemenin yanı sıra Steam demosunu da alarak yeni bir zorluk seviyesi, PS5'te QSSR desteği, Fotoğraf Modu ve daha fazlasını ekliyor",
+   "u": "https://www.eurogamer.net/control-resonant-update-1-5-steam-demo-ps5-qssr",
    "s": "Eurogamer",
-   "d": "2026-12-09T20:19:10.000Z",
-   "o": "GTA 6 Online reportedly won't come until summer 2027 at the earliest, unlike GTA 5 and Red Dead Redemption 2's quick turnarounds"
+   "d": "2026-12-10T15:18:20.000Z",
+   "o": "Control Resonant gets Steam demo alongside major update, adding a new difficulty, QSSR support on PS5, Photo Mode, and more"
   },
   {
-   "t": "GTA 6'da Pegassi Toros nasıl alınır?",
-   "u": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pegassi-toros-location/",
+   "t": "Forza Horizon 6'da Takashiro bölgesi Hazine Avı nerede bulunur?",
+   "u": "https://www.pcgamer.com/games/racing/forza-horizon-6-takashiro-treasure-hunt-location/",
    "s": "PC Gamer",
-   "d": "2026-12-09T19:39:00.000Z",
-   "o": "How to get the Pegassi Toros in GTA 6"
+   "d": "2026-12-10T14:33:25.000Z",
+   "o": "Where to find the Takashiro region Treasure Hunt in Forza Horizon 6"
   },
   {
-   "t": "Marvel Rivals hayranları, oyunun bir sonraki kahramanı Drakula'nın The Game Awards'ta Doktor Doom'un gelişiyle ilgili bir sürprizi gizlemek için ustaca hazırlanmış bir numara olduğuna ikna olmuş durumda.",
-   "u": "https://www.eurogamer.net/marvel-rivals-dracula-doom-game-awards",
-   "s": "Eurogamer",
-   "d": "2026-12-09T19:13:00.000Z",
-   "o": "Marvel Rivals fans are convinced the game's next hero Dracula is an elaborate ruse to hide Doctor Doom's arrival at The Game Awards"
-  },
-  {
-   "t": "Twin Peaks, Dino Crisis ve Resident Evil'dan esinlenen bir video oyunu uyarlaması alıyor",
-   "u": "https://www.eurogamer.net/twin-peaks-the-game-announced",
-   "s": "Eurogamer",
-   "d": "2026-12-09T19:12:10.000Z",
-   "o": "Twin Peaks is getting a video game adaptation inspired by Dino Crisis and Resident Evil"
-  },
-  {
-   "t": "Monument Valley'nin yapımcıları, muhteşem Fransız kırsalında geçen ve fare yakma özelliğine de sahip bir \"baykuş taksi hizmeti\" oyunu olan Hoot'u duyurdu.",
-   "u": "https://www.rockpapershotgun.com/the-makers-of-monument-valley-announce-hoot-an-owl-taxi-service-game-set-in-magnificent-french-countryside-also-feat-rat-burning",
+   "t": "007 First Light'ın ücretsiz yeni DLC'sinde yalnızca bir kez yaşarsınız, çünkü bu, roguelite meydan okuma modu ve zayıflıkları tespit eden tekno gözlüklerin yanı sıra harekâta kalıcı ölüm de ekler",
+   "u": "https://www.rockpapershotgun.com/you-only-live-once-in-007-first-lights-free-new-dlc-cos-it-adds-campaign-permadeath-alongside-a-roguelite-challenge-mode-and-weakness-detecting-techno-goggles",
    "s": "Rock Paper Shotgun",
-   "d": "2026-12-09T19:00:00.000Z",
-   "o": "The makers of Monument Valley announce Hoot, an \"owl taxi service\" game set in magnificent French countryside, also feat. rat-burning"
+   "d": "2026-12-10T14:30:00.000Z",
+   "o": "You only live once in 007 First Light's free new DLC, cos it adds campaign permadeath alongside a roguelite challenge mode and weakness-detecting techno goggles"
   },
   {
-   "t": "Aralık ayındaki büyük Day of the Devs etkinliğinde duyurulan her şey burada",
-   "u": "https://www.eurogamer.net/everything-announced-day-of-the-devs-showcase-december-2026",
+   "t": "CD Projekt Red'in verimliliği artırmak için \"yapay zeka tabanlı araçlar\" geliştirdiği bildiriliyor, ancak oynatıcının gördüğü her şey \"insanlar tarafından insanlar için yaratılıyor\"",
+   "u": "https://www.eurogamer.net/cd-projekt-red-the-witcher-4-cyberpunk-2-gen-ai-made-by-people",
    "s": "Eurogamer",
-   "d": "2026-12-09T18:45:00.000Z",
-   "o": "Here's everything announced in December's big Day of the Devs showcase"
+   "d": "2026-12-10T13:53:10.000Z",
+   "o": "CD Projekt Red reportedly developing \"AI-based tools\" to improve efficiency, but everything the player sees \"is created by people for people\""
   },
   {
-   "t": "Windows XP'nin ikonik \"Bliss\" duvar kağıdını çeken fotoğrafçı Charles O'Rear hayatını kaybetti",
-   "u": "https://www.pcgamer.com/software/windows/charles-orear-photographer-who-captured-windows-xps-iconic-bliss-wallpaper-has-died/",
+   "t": "Beat 'em up RPG Unrivaled Under The Sun, yemek pişirme ve bahçecilik gibi hırçın uygulamalara rağmen dövüş becerilerinizi geliştirecek",
+   "u": "https://www.rockpapershotgun.com/beat-em-up-rpg-unrivaled-under-the-sun-will-hone-your-fighting-skills-though-the-pugnacious-application-of-cooking-and-gardening",
+   "s": "Rock Paper Shotgun",
+   "d": "2026-12-10T13:30:00.000Z",
+   "o": "Beat 'em up RPG Unrivaled Under The Sun will hone your fighting skills though the pugnacious application of cooking and gardening"
+  },
+  {
+   "t": "Tencent, Assassin's Creed, Far Cry ve Rainbow Six yan kuruluşu Vantage Studios üzerinde daha fazla kontrol sahibi olması karşılığında Ubisoft'a 448 milyon Euro daha verdi",
+   "u": "https://www.rockpapershotgun.com/tencent-throw-ubisoft-another-448-million-in-return-for-more-control-over-assassins-creed-far-cry-and-rainbow-six-subsidiary-vantage-studios",
+   "s": "Rock Paper Shotgun",
+   "d": "2026-12-10T13:02:50.000Z",
+   "o": "Tencent throw Ubisoft another €448 million in return for more control over Assassin's Creed, Far Cry and Rainbow Six subsidiary Vantage Studios"
+  },
+  {
+   "t": "Yapay zeka kodlayıcılarından kaçınmak için demosu iptal edildikten sonra Drunken Goddess Reflux, yalnızca 2 günde 128.399 eş zamanlı oyuncuyla Steam'in en çok oynananlar listesinde yer aldı",
+   "u": "https://www.pcgamer.com/games/roguelike/after-its-demo-was-cancelled-to-avoid-ai-vibe-coders-drunken-goddess-reflux-scores-a-spot-on-steams-most-played-list-with-128-399-concurrent-players-in-just-2-days/",
    "s": "PC Gamer",
-   "d": "2026-12-09T18:42:19.000Z",
-   "o": "Charles O'Rear, photographer who captured Windows XP's iconic 'Bliss' wallpaper, has died"
+   "d": "2026-12-10T13:00:25.000Z",
+   "o": "After its demo was cancelled to avoid AI vibe coders, Drunken Goddess Reflux scores a spot on Steam's most played list with 128,399 concurrent players in just 2 days"
   },
   {
-   "t": "Twin Peaks video oyunu '90'larda geçiyor ve tam da '90'lar gibi görünüyor",
-   "u": "https://www.pcgamer.com/games/adventure/the-twin-peaks-videogame-is-set-in-the-90s-and-it-looks-90s-as-heck/",
+   "t": "Oyun Ödülleri 2026 canlı raporu - GTA 6 belki de her şeyi kazanırken tüm büyük oyun ortaya çıkıyor",
+   "u": "https://www.eurogamer.net/the-game-awards-2026-live-report-news-announcements",
+   "s": "Eurogamer",
+   "d": "2026-12-10T12:55:00.000Z",
+   "o": "The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything"
+  },
+  {
+   "t": "Intel Başkan Yardımcısı, yaklaşmakta olan Nova Lake'in bilgi işlem kutucuklarının en son 18A-P sürecini kullanacağını doğruladı; artık beklemek için çok uzun bir süre yok millet",
+   "u": "https://www.pcgamer.com/hardware/processors/intel-vp-seems-to-confirm-upcoming-nova-lakes-compute-tiles-will-use-the-latest-18a-p-process-not-long-to-wait-now-folks/",
    "s": "PC Gamer",
-   "d": "2026-12-09T17:56:40.000Z",
-   "o": "The Twin Peaks videogame is set in the '90s and it looks '90s as heck"
+   "d": "2026-12-10T12:40:05.000Z",
+   "o": "Intel VP seems to confirm upcoming Nova Lake's compute tiles will use the latest 18A-P process – not long to wait now, folks"
   },
   {
-   "t": "İşte Aralık ayı PS Plus Premium ve Extra oyunlarımız",
-   "u": "https://www.eurogamer.net/playstation-plus-december-2026-games",
+   "t": "Nvidia, SEC başvurularında CEO Jensen Huang'ın maaşını 1 dolara düşürdüğünü açıkladı ve potansiyel ihracat cezaları riski konusunda uyardı",
+   "u": "https://www.pcgamer.com/hardware/nvidia-reveals-it-has-cut-ceo-jensen-huangs-salary-to-usd1-and-warns-of-potential-risk-of-export-fines-in-its-sec-filings/",
+   "s": "PC Gamer",
+   "d": "2026-12-10T12:14:28.000Z",
+   "o": "Nvidia reveals it has cut CEO Jensen Huang's salary to $1 and warns of potential risk of export fines in its SEC filings"
+  },
+  {
+   "t": "Yeni PvE modu Symbiosis güncellemesinde yayına girdikçe maratondaki oyuncu sayıları yeniden artıyor",
+   "u": "https://www.eurogamer.net/marathon-steam-numbers-boost-symbiosis-pve-update",
    "s": "Eurogamer",
-   "d": "2026-12-09T17:45:40.000Z",
-   "o": "Here are our PS Plus Premium and Extra games for December"
+   "d": "2026-12-10T11:52:00.000Z",
+   "o": "Marathon player-numbers bounce back as the new PvE mode goes live in the update Symbiosis"
   },
   {
-   "t": "Bethesda'nın onayladığı, kedi bulma temalı Fallout oyunu Steam'de çıktı; affedilemez bir şekilde Fallout: Mew Vegas adını taşımıyor",
-   "u": "https://www.rockpapershotgun.com/bethesda-sanctioned-fallout-game-about-finding-cats-launches-on-steam-unforgivably-isnt-called-fallout-mew-vegas-1",
-   "s": "Rock Paper Shotgun",
-   "d": "2026-12-09T17:30:00.000Z",
-   "o": "Bethesda-sanctioned Fallout game about finding cats launches on Steam, unforgivably isn't called Fallout: Mew Vegas"
+   "t": "Sızan KOTOR yeniden yapım fragmanı bazı tanıdık seslere bağırmamı ve bağırmamı sağladı",
+   "u": "https://www.pcgamer.com/games/rpg/leaked-kotor-remake-trailer-has-me-hooting-and-hollering-at-some-familiar-voices/",
+   "s": "PC Gamer",
+   "d": "2026-12-10T11:42:33.000Z",
+   "o": "Leaked KOTOR remake trailer has me hooting and hollering at some familiar voices"
   },
   {
-   "t": "Yeni ücretsiz Wartales güncellemesi, şövalyeler ve isyanla dolu yeni bir DLC'nin yanı sıra paralı asker taktik oyununa at yetiştiriciliğini de getiriyor.",
-   "u": "https://www.rockpapershotgun.com/a-new-free-wartales-update-brings-horse-breeding-to-the-mercenary-tactics-game-alongside-a-fresh-bit-of-dlc-filled-with-knights-and-rebellion",
-   "s": "Rock Paper Shotgun",
-   "d": "2026-12-09T17:02:00.000Z",
-   "o": "A new free Wartales update brings horse breeding to the mercenary tactics game, alongside a fresh bit of DLC filled with knights and rebellion"
-  },
-  {
-   "t": "The House Before incelemesi: Kendini aşmak için can atan, çürümüş video oyunu tasarımlarından oluşan bir siborg malikânesi",
-   "u": "https://www.rockpapershotgun.com/the-house-before-review-a-cyborg-mansion-of-rotten-videogame-designs-desperate-to-transcend-itself",
-   "s": "Rock Paper Shotgun",
-   "d": "2026-12-09T15:59:10.000Z",
-   "o": "The House Before review: a cyborg mansion of rotten videogame designs, desperate to transcend itself"
-  },
-  {
-   "t": "Batman, Batwoman ve Süpermen'in kapıştığı görüntülerle Injustice 3'ün sızdırıldığı görülüyor",
-   "u": "https://www.rockpapershotgun.com/injustice-3-seemingly-leaked-by-screens-of-batman-batwoman-and-superman-having-a-dust-up",
-   "s": "Rock Paper Shotgun",
-   "d": "2026-12-09T13:30:00.000Z",
-   "o": "Injustice 3 seemingly leaked by screens of Batman, Batwoman and Superman having a dust-up"
-  },
-  {
-   "t": "55 milyar dolar sonra Suudi Arabistan'ın devlet Kamu Yatırım Fonu'nun EA'yı Savvy Games Group ile birleştirme anlaşmasına varmak üzere olduğu bildiriliyor.",
-   "u": "https://www.eurogamer.net/saudi-arabia-pif-savvy-games-group-ea-merger-report",
+   "t": "Microsoft Store tarafından sızdırılan Star Wars KOTOR Remake yeniden tanıtımı - ekran görüntüleri, fragman ve hepsi",
+   "u": "https://www.eurogamer.net/star-wars-kotor-remake-leaked-microsoft-store-trailer-screenshots",
    "s": "Eurogamer",
-   "d": "2026-12-09T13:15:30.000Z",
-   "o": "$55bn later, Saudi Arabia's sovereign Public Investment Fund reportedly is closing on a deal to merge EA with its Savvy Games Group"
+   "d": "2026-12-10T11:04:20.000Z",
+   "o": "Star Wars KOTOR Remake re-reveal leaked by the Microsoft Store - screenshots, trailer and all"
+  },
+  {
+   "t": "Ubisoft, Assassin's Creed, Rainbow Six ve Far Cry'ı kontrol eden yan kuruluşundaki hisselerini artırarak Tencent'ten yaklaşık 500 milyon dolar daha alacak",
+   "u": "https://www.eurogamer.net/tencent-ubisoft-500-million-investment-vantage-studios",
+   "s": "Eurogamer",
+   "d": "2026-12-10T09:33:50.000Z",
+   "o": "Ubisoft to receive nearly $500m more from Tencent as it increases stake in subsidiary that controls Assassin's Creed, Rainbow Six and Far Cry"
   }
  ]
 }
