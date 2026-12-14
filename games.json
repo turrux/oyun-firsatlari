@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T00:15:49.209Z",
+ "updated": "2026-12-14T01:21:45.315Z",
  "digest": "2026-12-13",
  "games": [
   {
@@ -14,6 +14,23 @@
    "e": "Bitiş: 17.12.2026",
    "x": 1797523200000,
    "u": "https://store.epicgames.com/tr/p/skull-and-bones--deluxe-edition"
+  },
+  {
+   "n": "ASTRONEER",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/361420/header.jpg",
+   "o": 768.04,
+   "p": 76.34,
+   "cur": "TRY",
+   "pu": 1.49,
+   "c": [
+    "coop",
+    "macera"
+   ],
+   "d": "Benzersiz dokunuşlarla yepyeni ve tuhaf dünyalarla tanış, çevreyi kil yoğurur gibi kendi ellerinle şekillendir. Arkadaşlarınla ya da tek başına evrenin…",
+   "x": 1797530400000,
+   "e": "Bitiş: 17.12.2026",
+   "u": "https://store.steampowered.com/app/361420"
   },
   {
    "n": "Grand Theft Auto V Enhanced",
@@ -65,57 +82,22 @@
    "u": "https://store.steampowered.com/app/129576"
   },
   {
-   "n": "ASTRONEER",
+   "n": "Mount & Blade II: Bannerlord",
    "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/361420/header.jpg",
-   "o": 768.04,
-   "p": 76.34,
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/261550/header.jpg",
+   "o": 1024.22,
+   "p": 409.38,
    "cur": "TRY",
-   "pu": 1.49,
-   "c": [
-    "coop",
-    "macera"
-   ],
-   "d": "Benzersiz dokunuşlarla yepyeni ve tuhaf dünyalarla tanış, çevreyi kil yoğurur gibi kendi ellerinle şekillendir. Arkadaşlarınla ya da tek başına evrenin…",
-   "x": 1797530400000,
-   "e": "Bitiş: 17.12.2026",
-   "u": "https://store.steampowered.com/app/361420"
-  },
-  {
-   "n": "007 First Light",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3768760/header.jpg",
-   "o": 2356.37,
-   "p": 1177.93,
-   "cur": "TRY",
-   "pu": 22.99,
+   "pu": 7.99,
    "c": [
     "aksiyon",
-    "macera"
+    "simülasyon",
+    "strateji"
    ],
-   "d": "Kod adını kazan. 007 First Light, IO Interactive tarafından geliştirilmiş heyecan dolu bir casusluk aksiyon-macera oyunudur. MI6 eğitim programına yeni…",
-   "x": 1797444000000,
-   "e": "Bitiş: 16.12.2026",
-   "u": "https://store.steampowered.com/app/3768760"
-  },
-  {
-   "n": "Project Zomboid",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/108600/header.jpg",
-   "o": 639.94,
-   "p": 383.76,
-   "cur": "TRY",
-   "pu": 7.49,
-   "c": [
-    "coop",
-    "hayatta kalma",
-    "rpg",
-    "simülasyon"
-   ],
-   "d": "Project Zomboid, zombi dünyasında hayatta kalmanın zirvesidir. Tek başınıza veya çok oyunculu modda: Hayatta kalma mücadelesinde yağmalayın, inşa edin, üretim yapın, savaşın, çiftçilik yapın ve balık…",
-   "x": 1797271200000,
-   "e": "Bitiş: 14.12.2026",
-   "u": "https://store.steampowered.com/app/108600"
+   "d": "Strateji/Aksiyon RYO. Karakterini yarat ve diplomasi, zanaat ve ticaretle ilgilenirken, bir yandan da devasa bir orta çağ sandbox haritasında yeni topraklar…",
+   "x": 1797526800000,
+   "e": "Bitiş: 17.12.2026",
+   "u": "https://store.steampowered.com/app/261550"
   },
   {
    "n": "Rust",
@@ -137,24 +119,6 @@
    "u": "https://store.steampowered.com/app/252490"
   },
   {
-   "n": "Mount & Blade II: Bannerlord",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/261550/header.jpg",
-   "o": 1024.22,
-   "p": 409.38,
-   "cur": "TRY",
-   "pu": 7.99,
-   "c": [
-    "aksiyon",
-    "simülasyon",
-    "strateji"
-   ],
-   "d": "Strateji/Aksiyon RYO. Karakterini yarat ve diplomasi, zanaat ve ticaretle ilgilenirken, bir yandan da devasa bir orta çağ sandbox haritasında yeni topraklar…",
-   "x": 1797526800000,
-   "e": "Bitiş: 17.12.2026",
-   "u": "https://store.steampowered.com/app/261550"
-  },
-  {
    "n": "Assassin's Creed Valhalla",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/2208920/header.jpg",
@@ -172,20 +136,54 @@
    "u": "https://store.steampowered.com/app/2208920"
   },
   {
-   "n": "Red Dead Redemption",
+   "n": "Project Zomboid",
    "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2668510/header.jpg",
-   "o": 2561.32,
-   "p": 1024.22,
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/108600/header.jpg",
+   "o": 639.94,
+   "p": 383.76,
    "cur": "TRY",
-   "pu": 19.99,
+   "pu": 7.49,
    "c": [
-    "aksiyon"
+    "coop",
+    "hayatta kalma",
+    "rpg",
+    "simülasyon"
    ],
-   "d": "Red Dead Redemption 2’nin öncülü olan ve büyük beğeni toplayan bu oyunun ilk PC sürümünde eski kanun kaçağı John Martson meşhur Van der Linde çetesinin son…",
+   "d": "Project Zomboid, zombi dünyasında hayatta kalmanın zirvesidir. Tek başınıza veya çok oyunculu modda: Hayatta kalma mücadelesinde yağmalayın, inşa edin, üretim yapın, savaşın, çiftçilik yapın ve balık…",
+   "x": 1797271200000,
+   "e": "Bitiş: 14.12.2026",
+   "u": "https://store.steampowered.com/app/108600"
+  },
+  {
+   "n": "007 First Light",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3768760/header.jpg",
+   "o": 2356.37,
+   "p": 1177.93,
+   "cur": "TRY",
+   "pu": 22.99,
+   "c": [
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Kod adını kazan. 007 First Light, IO Interactive tarafından geliştirilmiş heyecan dolu bir casusluk aksiyon-macera oyunudur. MI6 eğitim programına yeni…",
+   "x": 1797444000000,
+   "e": "Bitiş: 16.12.2026",
+   "u": "https://store.steampowered.com/app/3768760"
+  },
+  {
+   "n": "Dying Light 2: Stay Human Digital Extras Edition",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1150220/header.jpg",
+   "o": 2356.88,
+   "p": 235.69,
+   "cur": "TRY",
+   "pu": 4.6,
+   "c": [],
+   "d": "",
    "x": 1797530400000,
    "e": "Bitiş: 17.12.2026",
-   "u": "https://store.steampowered.com/app/2668510"
+   "u": "https://store.steampowered.com/app/1150220"
   },
   {
    "n": "A Castle Full of Cats",
@@ -953,82 +951,95 @@
  ],
  "news": [
   {
-   "t": "Roger Craig Smith will play Batman in Injustice 3 and reportedly in Rocksteady's next Arkham game, too",
+   "t": "Thief'in hafif steampunk yaklaşımı işe yarıyor çünkü sanayileşmeyi ve teknolojiyi tehditkâr gösteriyor: \"Bu, gelecekten gelen bir istila.\"",
+   "u": "https://www.pcgamer.com/games/sim/thiefs-light-touch-steampunk-works-because-it-makes-industrialization-and-technology-seem-threatening-its-an-invasion-from-the-future/",
+   "s": "PC Gamer",
+   "d": "2026-12-14T01:00:46.000Z",
+   "o": "Thief's light-touch steampunk works because it makes industrialization and technology seem threatening: 'It's an invasion from the future'"
+  },
+  {
+   "t": "Roger Craig Smith, Injustice 3'te ve söylentilere göre Rocksteady'nin bir sonraki Arkham oyununda da Batman'i oynayacak.",
    "u": "https://www.pcgamer.com/games/adventure/roger-craig-smith-will-play-batman-in-injustice-3-and-reportedly-in-rocksteadys-next-arkham-game-too/",
    "s": "PC Gamer",
-   "d": "2026-12-13T22:58:37.000Z"
+   "d": "2026-12-13T22:58:37.000Z",
+   "o": "Roger Craig Smith will play Batman in Injustice 3 and reportedly in Rocksteady's next Arkham game, too"
   },
   {
-   "t": "'Even in the studio, for many of us, it was kept as a big secret': CDPR is still a little giddy about about Lady Gaga's inclusion in The Witcher 4",
+   "t": "\"Stüdyoda bile çoğumuz için büyük bir sır olarak saklandı\": CDPR, Lady Gaga'nın The Witcher 4'e dâhil edilmesi konusunda hâlâ biraz heyecanlı",
    "u": "https://www.pcgamer.com/games/the-witcher/even-in-the-studio-for-many-of-us-it-was-kept-as-a-big-secret-cdpr-is-still-a-little-giddy-about-about-lady-gagas-inclusion-in-the-witcher-4/",
    "s": "PC Gamer",
-   "d": "2026-12-13T22:58:21.000Z"
+   "d": "2026-12-13T22:58:21.000Z",
+   "o": "'Even in the studio, for many of us, it was kept as a big secret': CDPR is still a little giddy about about Lady Gaga's inclusion in The Witcher 4"
   },
   {
-   "t": "Was Doom really 3D or was it '2.5D'? The creators of the most influential FPS ever discuss their bold promise to create 'the biggest PC breakthrough ever'",
+   "t": "Doom gerçekten 3D miydi yoksa \"2,5D\" miydi? Gelmiş geçmiş en etkili FPS oyununun yaratıcıları, \"gelmiş geçmiş en büyük PC devrimini\" yaratma konusundaki cesur vaatlerini anlatıyor.",
    "u": "https://www.pcgamer.com/games/fps/was-doom-really-3d-or-was-it-2-5d-the-creators-of-the-most-influential-fps-ever-discuss-their-bold-promise-to-create-the-biggest-pc-breakthrough-ever/",
    "s": "PC Gamer",
-   "d": "2026-12-13T19:31:40.000Z"
+   "d": "2026-12-13T19:31:40.000Z",
+   "o": "Was Doom really 3D or was it '2.5D'? The creators of the most influential FPS ever discuss their bold promise to create 'the biggest PC breakthrough ever'"
   },
   {
-   "t": "If you're having trouble navigating Thief Remastered, one modder already has a great QoL compass mod",
+   "t": "Thief Remastered'da gezinmekte sorun yaşıyorsanız bir mod geliştiricisi zaten harika bir QoL pusula modu hazırladı.",
    "u": "https://www.pcgamer.com/games/sim/if-youre-having-trouble-navigating-thief-remastered-one-modder-already-has-a-great-qol-compass-mod/",
    "s": "PC Gamer",
-   "d": "2026-12-13T18:41:21.000Z"
+   "d": "2026-12-13T18:41:21.000Z",
+   "o": "If you're having trouble navigating Thief Remastered, one modder already has a great QoL compass mod"
   },
   {
-   "t": "GTA 6's star-studded album has topped the charts, but its original score is just as deserving of praise",
+   "t": "GTA 6'nın yıldızlarla dolu albümü listelerin zirvesine yerleşti ancak orijinal müzikleri de aynı şekilde övgüyü hak ediyor.",
    "u": "https://www.pcgamer.com/games/gta-6s-star-studded-album-has-topped-the-charts-but-its-original-score-is-just-as-deserving-of-praise/",
    "s": "PC Gamer",
-   "d": "2026-12-13T18:00:00.000Z"
+   "d": "2026-12-13T18:00:00.000Z",
+   "o": "GTA 6's star-studded album has topped the charts, but its original score is just as deserving of praise"
   },
   {
-   "t": "Anthony Gallegos, creative director of Subnautica 2, has 1,200 hours in Rainbow Six Siege: 'Because I work on Subnautica, people are like, oh, that dude must be some pacifist or something'",
-   "u": "https://www.pcgamer.com/gaming-industry/anthony-gallegos-creative-director-of-subnautica-2-has-1-200-hours-in-rainbow-six-siege-because-i-work-on-subnautica-people-are-like-oh-that-dude-must-be-some-pacifist-or-something/",
-   "s": "PC Gamer",
-   "d": "2026-12-13T17:00:00.000Z"
-  },
-  {
-   "t": "Injustice 3's new Batman, Roger Craig Smith, will reportedly voice the Dark Knight in Rocksteady's next Arkham game, too",
+   "t": "Injustice 3'ün yeni Batman'i Roger Craig Smith'in, Rocksteady'nin bir sonraki Arkham oyununda da Kara Şövalye'yi seslendireceği bildiriliyor.",
    "u": "https://www.eurogamer.net/roger-craig-smith-batman-arkham-rocksteady-injustice-3",
    "s": "Eurogamer",
-   "d": "2026-12-13T15:46:00.000Z"
+   "d": "2026-12-13T15:46:00.000Z",
+   "o": "Injustice 3's new Batman, Roger Craig Smith, will reportedly voice the Dark Knight in Rocksteady's next Arkham game, too"
   },
   {
-   "t": "Eve Online data breach exposes players' character names and, for some, \"the name of the person behind them\"",
+   "t": "Eve Online veri ihlali, oyuncuların karakter adlarını ve bazılarının \"bu karakterlerin arkasındaki kişinin adını\" ifşa etti",
    "u": "https://www.eurogamer.net/eve-online-data-breach-fenris-creations-character-names",
    "s": "Eurogamer",
-   "d": "2026-12-13T13:32:00.000Z"
+   "d": "2026-12-13T13:32:00.000Z",
+   "o": "Eve Online data breach exposes players' character names and, for some, \"the name of the person behind them\""
   },
   {
-   "t": "Sega wants you to vote on which classic series it brings \"back into the spotlight\" in 2027",
+   "t": "Sega, 2027'de hangi klasik seriyi \"yeniden gündeme getireceğine\" dair oy vermenizi istiyor",
    "u": "https://www.eurogamer.net/sega-universe-2027-vote-classic-series",
    "s": "Eurogamer",
-   "d": "2026-12-13T13:04:20.000Z"
+   "d": "2026-12-13T13:04:20.000Z",
+   "o": "Sega wants you to vote on which classic series it brings \"back into the spotlight\" in 2027"
   },
   {
-   "t": "Phasmophobia's final update of 2026 reworks 42 Edgefield Road and brings back Krampus",
+   "t": "Phasmophobia'nın 2026 yılındaki son güncellemesi 42 Edgefield Road'u yeniliyor ve Krampus'u geri getiriyor",
    "u": "https://www.eurogamer.net/phasmophobia-42-edgefield-road-rework-winters-jest-2026",
    "s": "Eurogamer",
-   "d": "2026-12-13T12:00:40.000Z"
+   "d": "2026-12-13T12:00:40.000Z",
+   "o": "Phasmophobia's final update of 2026 reworks 42 Edgefield Road and brings back Krampus"
   },
   {
-   "t": "There may be eldritch tentacles hunting my train, but I don't want to stop talking to Dreadline Express's characters with playing cards",
+   "t": "Trenimi kovalayan ürkütücü dokunaçlar olabilir ama Dreadline Express'in karakterleriyle iskambil kartlarıyla konuşmayı bırakmak istemiyorum.",
    "u": "https://www.rockpapershotgun.com/there-may-be-eldritch-tentacles-hunting-my-train-but-i-dont-want-to-stop-talking-to-dreadline-expresss-characters-with-playing-cards",
    "s": "Rock Paper Shotgun",
-   "d": "2026-12-13T12:00:10.000Z"
+   "d": "2026-12-13T12:00:10.000Z",
+   "o": "There may be eldritch tentacles hunting my train, but I don't want to stop talking to Dreadline Express's characters with playing cards"
   },
   {
-   "t": "The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal",
+   "t": "The Witcher 4, Lady Gaga'nın açıklamasından sonra bir günden kısa bir süre içinde 1 milyon istek listesine eklendi",
    "u": "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga",
    "s": "Eurogamer",
-   "d": "2026-12-13T11:29:50.000Z"
+   "d": "2026-12-13T11:29:50.000Z",
+   "o": "The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal"
   },
   {
-   "t": "The Sunday Papers",
+   "t": "Pazar Gazeteleri",
    "u": "https://www.rockpapershotgun.com/the-sunday-papers-840",
    "s": "Rock Paper Shotgun",
-   "d": "2026-12-13T10:00:00.000Z"
+   "d": "2026-12-13T10:00:00.000Z",
+   "o": "The Sunday Papers"
   },
   {
    "t": "Probably Stolen ilk büyük güncellemesini alıyor ve böylece abur cuburla dolu hayallerinizi yaşamanıza, geri dönüşüm yapmanıza ve gece yarısı canınızın çektiği atıştırmalıkları almanıza olanak tanıyor.",
