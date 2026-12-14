@@ -155,7 +155,7 @@ async function sbRpc(name, args) {
   try {
     const r = await fetch(`${SB_URL}/rest/v1/rpc/${name}`, { method: "POST", headers: { apikey: SB_KEY, "Content-Type": "application/json" }, body: JSON.stringify(args) });
     return JSON.parse(await r.text());
-  } catch { return null; }
+  } catch (e) { return { message: "ağ hatası: " + e.message }; }
 }
 const SITE = "https://turrux.github.io/oyun-firsatlari/";
 
@@ -285,7 +285,7 @@ async function relInfo(id) {
   } catch { return null; }
 }
 async function pushStep(games) {
-  const priv = process.env.VAPID_PRIVATE_KEY, pass = process.env.ADMIN_PASS;
+  const priv = (process.env.VAPID_PRIVATE_KEY || "").trim(), pass = (process.env.ADMIN_PASS || "").trim();
   if (!priv || !pass) return console.log("VAPID_PRIVATE_KEY / ADMIN_PASS yok, bildirim adımı atlandı.");
   const ecdh = createECDH("prime256v1");
   ecdh.setPrivateKey(Buffer.from(priv, "base64url"));
@@ -295,7 +295,13 @@ async function pushStep(games) {
   try { webpush = (await import("web-push")).default; } catch { problems.push("web-push paketi yüklenemedi, bildirimler gönderilmedi"); return; }
   webpush.setVapidDetails(SITE, pub, priv);
   const subs = await sbRpc("bot_get_subs", { p: pass });
-  if (!Array.isArray(subs)) { problems.push("Bildirim aboneleri okunamadı (ADMIN_PASS ya da chat-v3.sql kontrol et)"); return; }
+  if (!Array.isArray(subs)) {
+    problems.push(subs === null ? "ADMIN_PASS yanlış: GitHub'daki ADMIN_PASS, Supabase'e kaydettiğin yönetici şifresiyle birebir aynı olmalı"
+      : subs?.code === "PGRST202" ? "Supabase'de chat-v3.sql çalıştırılmamış (bot_get_subs fonksiyonu yok)"
+      : subs?.message === "KILIT" ? "Çok fazla yanlış şifre denemesi, 10 dakika sonra tekrar dene"
+      : "Bildirim aboneleri okunamadı: " + JSON.stringify(subs).slice(0, 160));
+    return;
+  }
   const gmap = new Map(games.map((g) => [g.s + "|" + g.n, g]));
   const ids = { wish: new Set(), rel: new Set() };
   for (const s of subs) for (const a of s.alerts || []) if ((a.k === "wish" || a.k === "rel") && /^\d{1,10}$/.test(String(a.id))) ids[a.k].add(String(a.id));
@@ -351,7 +357,7 @@ async function weeklyDigest(games, up) {
   await discord(msg);
 }
 async function reportsStep() {
-  const pass = process.env.ADMIN_PASS;
+  const pass = (process.env.ADMIN_PASS || "").trim();
   if (!pass || !process.env.DISCORD_WEBHOOK) return;
   const r = await sbRpc("bot_reports", { p: pass });
   if (!Array.isArray(r) || !r.length) return;
@@ -367,7 +373,7 @@ for (const fn of [epic, epicSale, steam, steamMore]) {
   try {
     const items = await fn();
     for (const it of items) if (!games.some((g) => g.s === it.s && g.n === it.n)) games.push(it);
-  } catch (e) { console.error(fn.name, "hata:", e.message); problems.push(`${fn.name}: ${e.message}`); }
+  } catch (e) { console.error(fn.name, "hata:", e.message); if (!(fn.name === "epicSale" && /403/.test(e.message))) problems.push(`${fn.name}: ${e.message}`); }
 }
 if (!games.length) { console.error("Hiç veri alınamadı, games.json değiştirilmedi."); await discord("❌ **Fırsat botu:** hiç oyun verisi alınamadı, liste güncellenmedi.\n" + problems.map((p) => "• " + p).join("\n") + (runUrl ? "\n" + runUrl : "")); process.exit(1); }
 if (!games.some((g) => g.s === "steam")) problems.push("Steam'den hiç oyun gelmedi");
@@ -517,7 +523,7 @@ for (const L of TLANGS) {
   console.log(`tx/${L}.json: ${Object.keys(cur.g).length}/${games.length} oyun, ${Object.keys(cur.n).length}/${newsList.length} haber (kalan istek hakkı: ${tbudget}, ardışık hata: ${tfail})`);
 }
 
-if (tfail >= 10) problems.push("Çeviri servisi art arda hata verdi, bazı açıklamalar çevrilemedi");
+if (tfail >= 10) console.warn("Çeviri servisi bu sunucuya yanıt vermiyor; açıklamalar kullanıcının tarayıcısında çevrilecek.");
 // Fiyat geçmişi (history.json): her gün her oyunun indirimli fiyatı kaydedilir
 let hist = {};
 try { hist = JSON.parse(readFileSync("history.json", "utf8")); } catch {}
