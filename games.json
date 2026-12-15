@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T01:21:45.315Z",
+ "updated": "2026-12-15T01:23:53.772Z",
  "digest": "2026-12-13",
  "games": [
   {
@@ -16,28 +16,63 @@
    "u": "https://store.epicgames.com/tr/p/skull-and-bones--deluxe-edition"
   },
   {
-   "n": "ASTRONEER",
+   "n": "ICARUS",
    "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/361420/header.jpg",
-   "o": 768.04,
-   "p": 76.34,
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1149460/header.jpg",
+   "o": 998.63,
+   "p": 99.4,
    "cur": "TRY",
-   "pu": 1.49,
+   "pu": 1.94,
    "c": [
     "coop",
-    "macera"
+    "hayatta kalma",
+    "hikaye",
+    "aksiyon",
+    "macera",
+    "simülasyon"
    ],
-   "d": "Benzersiz dokunuşlarla yepyeni ve tuhaf dünyalarla tanış, çevreyi kil yoğurur gibi kendi ellerinle şekillendir. Arkadaşlarınla ya da tek başına evrenin…",
+   "d": "ICARUS is a solo or multiplayer PvE survival game. Explore a savage wilderness in the aftermath of terraforming gone wrong. Complete narrative quests as either…",
    "x": 1797530400000,
    "e": "Bitiş: 17.12.2026",
-   "u": "https://store.steampowered.com/app/361420"
+   "u": "https://store.steampowered.com/app/1149460"
+  },
+  {
+   "n": "Dying Light 2: Reloaded Edition",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/129576/header.jpg",
+   "o": 2049.01,
+   "p": 204.44,
+   "cur": "TRY",
+   "pu": 3.99,
+   "c": [],
+   "d": "",
+   "x": 1797530400000,
+   "e": "Bitiş: 17.12.2026",
+   "u": "https://store.steampowered.com/app/129576"
+  },
+  {
+   "n": "Resident Evil Requiem",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3764200/header.jpg",
+   "o": 2689.49,
+   "p": 1532.53,
+   "cur": "TRY",
+   "pu": 29.91,
+   "c": [
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Ölüler için ağıt, yaşayanlar için kâbus. Tüylerini diken diken edecek, yürekleri hoplatan bir deneyimde ölümden kaçmaya hazırlan.",
+   "x": 1797530400000,
+   "e": "Bitiş: 17.12.2026",
+   "u": "https://store.steampowered.com/app/3764200"
   },
   {
    "n": "Grand Theft Auto V Enhanced",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/3240220/header.jpg",
-   "o": 1536.59,
-   "p": 768.04,
+   "o": 1536.63,
+   "p": 768.06,
    "cur": "TRY",
    "pu": 14.99,
    "c": [
@@ -51,42 +86,28 @@
    "u": "https://store.steampowered.com/app/3240220"
   },
   {
-   "n": "Resident Evil Requiem",
+   "n": "ASTRONEER",
    "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3764200/header.jpg",
-   "o": 2689.41,
-   "p": 1532.49,
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/361420/header.jpg",
+   "o": 768.06,
+   "p": 76.34,
    "cur": "TRY",
-   "pu": 29.91,
+   "pu": 1.49,
    "c": [
-    "aksiyon",
+    "coop",
     "macera"
    ],
-   "d": "Ölüler için ağıt, yaşayanlar için kâbus. Tüylerini diken diken edecek, yürekleri hoplatan bir deneyimde ölümden kaçmaya hazırlan.",
+   "d": "Benzersiz dokunuşlarla yepyeni ve tuhaf dünyalarla tanış, çevreyi kil yoğurur gibi kendi ellerinle şekillendir. Arkadaşlarınla ya da tek başına evrenin…",
    "x": 1797530400000,
    "e": "Bitiş: 17.12.2026",
-   "u": "https://store.steampowered.com/app/3764200"
-  },
-  {
-   "n": "Dying Light 2: Reloaded Edition",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/129576/header.jpg",
-   "o": 2048.95,
-   "p": 204.43,
-   "cur": "TRY",
-   "pu": 3.99,
-   "c": [],
-   "d": "",
-   "x": 1797530400000,
-   "e": "Bitiş: 17.12.2026",
-   "u": "https://store.steampowered.com/app/129576"
+   "u": "https://store.steampowered.com/app/361420"
   },
   {
    "n": "Mount & Blade II: Bannerlord",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/261550/header.jpg",
-   "o": 1024.22,
-   "p": 409.38,
+   "o": 1024.25,
+   "p": 409.39,
    "cur": "TRY",
    "pu": 7.99,
    "c": [
@@ -103,8 +124,8 @@
    "n": "Rust",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/252490/header.jpg",
-   "o": 972.98,
-   "p": 486.24,
+   "o": 973.01,
+   "p": 486.25,
    "cur": "TRY",
    "pu": 9.49,
    "c": [
@@ -122,8 +143,8 @@
    "n": "Assassin's Creed Valhalla",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/2208920/header.jpg",
-   "o": 2458.84,
-   "p": 245.42,
+   "o": 2458.91,
+   "p": 245.43,
    "cur": "TRY",
    "pu": 4.79,
    "c": [
@@ -136,30 +157,27 @@
    "u": "https://store.steampowered.com/app/2208920"
   },
   {
-   "n": "Project Zomboid",
+   "n": "Red Dead Redemption",
    "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/108600/header.jpg",
-   "o": 639.94,
-   "p": 383.76,
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2668510/header.jpg",
+   "o": 2561.39,
+   "p": 1024.25,
    "cur": "TRY",
-   "pu": 7.49,
+   "pu": 19.99,
    "c": [
-    "coop",
-    "hayatta kalma",
-    "rpg",
-    "simülasyon"
+    "aksiyon"
    ],
-   "d": "Project Zomboid, zombi dünyasında hayatta kalmanın zirvesidir. Tek başınıza veya çok oyunculu modda: Hayatta kalma mücadelesinde yağmalayın, inşa edin, üretim yapın, savaşın, çiftçilik yapın ve balık…",
-   "x": 1797271200000,
-   "e": "Bitiş: 14.12.2026",
-   "u": "https://store.steampowered.com/app/108600"
+   "d": "Red Dead Redemption 2’nin öncülü olan ve büyük beğeni toplayan bu oyunun ilk PC sürümünde eski kanun kaçağı John Martson meşhur Van der Linde çetesinin son…",
+   "x": 1797530400000,
+   "e": "Bitiş: 17.12.2026",
+   "u": "https://store.steampowered.com/app/2668510"
   },
   {
    "n": "007 First Light",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/3768760/header.jpg",
-   "o": 2356.37,
-   "p": 1177.93,
+   "o": 2356.44,
+   "p": 1177.96,
    "cur": "TRY",
    "pu": 22.99,
    "c": [
@@ -170,20 +188,6 @@
    "x": 1797444000000,
    "e": "Bitiş: 16.12.2026",
    "u": "https://store.steampowered.com/app/3768760"
-  },
-  {
-   "n": "Dying Light 2: Stay Human Digital Extras Edition",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1150220/header.jpg",
-   "o": 2356.88,
-   "p": 235.69,
-   "cur": "TRY",
-   "pu": 4.6,
-   "c": [],
-   "d": "",
-   "x": 1797530400000,
-   "e": "Bitiş: 17.12.2026",
-   "u": "https://store.steampowered.com/app/1150220"
   },
   {
    "n": "A Castle Full of Cats",
@@ -205,7 +209,7 @@
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/2179170/header.jpg",
    "o": 179.33,
-   "p": 89.66,
+   "p": 89.67,
    "cur": "TRY",
    "pu": 1.75,
    "c": [
@@ -216,25 +220,10 @@
    "u": "https://store.steampowered.com/app/2179170"
   },
   {
-   "n": "Flowers -Le volume sur ete-",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/858940/header.jpg",
-   "o": 1023.88,
-   "p": 614.33,
-   "cur": "TRY",
-   "pu": 11.99,
-   "c": [
-    "hikaye"
-   ],
-   "d": "Saint Angraecum Akademisi'ne yaz erken geldi ve beraberinde değişim getirdi. Flowers serisinin ikinci oyununda Erika'nın hikâyesini takip edin.",
-   "e": "",
-   "u": "https://store.steampowered.com/app/858940"
-  },
-  {
    "n": "Tukoni: Orman Bakıcıları",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/2933200/header.jpg",
-   "o": 255.45,
+   "o": 255.46,
    "p": 178.82,
    "cur": "TRY",
    "pu": 3.49,
@@ -250,8 +239,8 @@
    "n": "LOK Digital",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/2207440/header.jpg",
-   "o": 409.04,
-   "p": 245.42,
+   "o": 409.05,
+   "p": 245.43,
    "cur": "TRY",
    "pu": 4.79,
    "c": [
@@ -265,8 +254,8 @@
    "n": "Senren＊Banka",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1144400/header.jpg",
-   "o": 1792.28,
-   "p": 914.06,
+   "o": 1792.33,
+   "p": 914.09,
    "cur": "TRY",
    "pu": 17.84,
    "c": [
@@ -280,7 +269,7 @@
    "n": "东方夜雀食堂 - Touhou Mystia's Izakaya",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1584090/header.jpg",
-   "o": 306.43,
+   "o": 306.44,
    "p": 159.35,
    "cur": "TRY",
    "pu": 3.11,
@@ -295,8 +284,8 @@
    "n": "ATRI -My Dear Moments-",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1230140/header.jpg",
-   "o": 537.98,
-   "p": 215.19,
+   "o": 538,
+   "p": 215.2,
    "cur": "TRY",
    "pu": 4.2,
    "c": [
@@ -310,7 +299,7 @@
    "n": "Wobbledogs",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1424330/header.jpg",
-   "o": 459.08,
+   "o": 459.09,
    "p": 114.77,
    "cur": "TRY",
    "pu": 2.24,
@@ -325,7 +314,7 @@
    "n": "Monument Valley",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1927720/header.jpg",
-   "o": 203.48,
+   "o": 203.49,
    "p": 71.22,
    "cur": "TRY",
    "pu": 1.39,
@@ -341,8 +330,8 @@
    "n": "Touhou Koumakyou: New Classic - the Embodiment of Scarlet Devil",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/4659620/header.jpg",
-   "o": 509.8,
-   "p": 407.84,
+   "o": 509.82,
+   "p": 407.85,
    "cur": "TRY",
    "pu": 7.96,
    "c": [
@@ -356,8 +345,8 @@
    "n": "東方天空璋 ～ Hidden Star in Four Seasons.",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/745880/header.jpg",
-   "o": 409.16,
-   "p": 286.41,
+   "o": 409.17,
+   "p": 286.42,
    "cur": "TRY",
    "pu": 5.59,
    "c": [
@@ -372,7 +361,7 @@
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1969080/header.jpg",
    "o": 97.35,
-   "p": 29.2,
+   "p": 29.21,
    "cur": "TRY",
    "pu": 0.57,
    "c": [],
@@ -384,8 +373,8 @@
    "n": "Denshattack!",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/2524850/header.jpg",
-   "o": 665.39,
-   "p": 499.04,
+   "o": 665.41,
+   "p": 499.06,
    "cur": "TRY",
    "pu": 9.74,
    "c": [
@@ -400,8 +389,8 @@
    "n": "The Artisan of Glimmith",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/4160210/header.jpg",
-   "o": 373,
-   "p": 279.75,
+   "o": 373.01,
+   "p": 279.76,
    "cur": "TRY",
    "pu": 5.46,
    "c": [
@@ -415,8 +404,8 @@
    "n": "Monster Prom 3: Monster Roadtrip",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1665190/header.jpg",
-   "o": 337.17,
-   "p": 104.52,
+   "o": 337.18,
+   "p": 104.53,
    "cur": "TRY",
    "pu": 2.04,
    "c": [
@@ -432,11 +421,26 @@
    "u": "https://store.steampowered.com/app/1665190"
   },
   {
+   "n": "Antivirus Survivors 2003 Professional",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3832490/header.jpg",
+   "o": 204.31,
+   "p": 163.45,
+   "cur": "TRY",
+   "pu": 3.19,
+   "c": [
+    "aksiyon"
+   ],
+   "d": "Aile bilgisayarına yine virüs bulaştı ve 2000'ler temalı, nostaljiyle dolu geniş bir cephaneyle bu virüs ve zararlı yazılım dalgalarıyla savaşma işiyse sana…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/3832490"
+  },
+  {
    "n": "Monster Prom 4: Monster Con",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/2869860/header.jpg",
-   "o": 409.16,
-   "p": 286.41,
+   "o": 409.17,
+   "p": 286.42,
    "cur": "TRY",
    "pu": 5.59,
    "c": [
@@ -452,8 +456,8 @@
    "n": "Woodo",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/2572040/header.jpg",
-   "o": 511.68,
-   "p": 383.76,
+   "o": 511.7,
+   "p": 383.77,
    "cur": "TRY",
    "pu": 7.49,
    "c": [
@@ -467,7 +471,7 @@
    "n": "Sudocats",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1725640/header.jpg",
-   "o": 61.48,
+   "o": 61.49,
    "p": 24.59,
    "cur": "TRY",
    "pu": 0.48,
@@ -480,8 +484,8 @@
    "n": "東方風神録 〜 Mountain of Faith.",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1100140/header.jpg",
-   "o": 409.16,
-   "p": 286.41,
+   "o": 409.17,
+   "p": 286.42,
    "cur": "TRY",
    "pu": 5.59,
    "c": [
@@ -495,7 +499,7 @@
    "n": "Zodiacats",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1817000/header.jpg",
-   "o": 61.48,
+   "o": 61.49,
    "p": 24.59,
    "cur": "TRY",
    "pu": 0.48,
@@ -508,7 +512,7 @@
    "n": "Cirno! Lifts a Boulder",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/4173110/header.jpg",
-   "o": 183.81,
+   "o": 183.82,
    "p": 147.05,
    "cur": "TRY",
    "pu": 2.87,
@@ -524,8 +528,8 @@
    "n": "Sani Yang's Laboratory",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/3464370/header.jpg",
-   "o": 639.73,
-   "p": 447.81,
+   "o": 639.74,
+   "p": 447.82,
    "cur": "TRY",
    "pu": 8.74,
    "c": [
@@ -541,8 +545,8 @@
    "n": "ヒラヒラヒヒル",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/2314820/header.jpg",
-   "o": 639.06,
-   "p": 351.48,
+   "o": 639.08,
+   "p": 351.49,
    "cur": "TRY",
    "pu": 6.86,
    "c": [
@@ -569,42 +573,11 @@
    "u": "https://store.steampowered.com/app/1070550"
   },
   {
-   "n": "Cleo - a pirate's tale",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1361230/header.jpg",
-   "o": 763.43,
-   "p": 76.34,
-   "cur": "TRY",
-   "pu": 1.49,
-   "c": [
-    "hikaye",
-    "macera"
-   ],
-   "d": "Cleo, eski Zelda oyunlarından esinlenilmiş, nostaljik bir havası, mizahı ve doğrusal bir hikâyesi olan, tek başına geliştirilmiş, yukarıdan aşağıya bakış açısıyla oynanan, piksel sanat tarzında,…",
-   "e": "",
-   "u": "https://store.steampowered.com/app/1361230"
-  },
-  {
-   "n": "Flowers -Le volume sur automne-",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1238730/header.jpg",
-   "o": 1023.88,
-   "p": 614.33,
-   "cur": "TRY",
-   "pu": 11.99,
-   "c": [
-    "macera"
-   ],
-   "d": "Yaz sıcağı azalırken Suoh Shirahane, sevgili Amitie partnerinin baharda neden ayrıldığının gizemini çözmeye sadece bir adım uzaktadır.",
-   "e": "",
-   "u": "https://store.steampowered.com/app/1238730"
-  },
-  {
    "n": "Fantasy Maiden Wars - DREAM OF THE STRAY DREAMER -",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/3575980/header.jpg",
-   "o": 921.53,
-   "p": 645.07,
+   "o": 921.55,
+   "p": 645.09,
    "cur": "TRY",
    "pu": 12.59,
    "c": [
@@ -633,8 +606,8 @@
    "n": "Yoiyami Dancers: Twilight Danmaku Dancers",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1998530/header.jpg",
-   "o": 511.51,
-   "p": 306.91,
+   "o": 511.53,
+   "p": 306.92,
    "cur": "TRY",
    "pu": 5.99,
    "c": [
@@ -645,27 +618,11 @@
    "u": "https://store.steampowered.com/app/1998530"
   },
   {
-   "n": "Dread Fields",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/4258770/header.jpg",
-   "o": 86.37,
-   "p": 60.46,
-   "cur": "TRY",
-   "pu": 1.18,
-   "c": [
-    "macera",
-    "korku"
-   ],
-   "d": "Yavaş yavaş alevlenen bir halk tarımı korku oyunu. Yeni bir hayata başlamak için tenha bir çiftlik satın aldınız. Eski sahibinin korkunç sırları ortaya çıktığında huzurlu rutininiz altüst olur…",
-   "e": "",
-   "u": "https://store.steampowered.com/app/4258770"
-  },
-  {
    "n": "Deep Rock Galactic",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/548430/header.jpg",
-   "o": 766.84,
-   "p": 230.05,
+   "o": 766.86,
+   "p": 230.06,
    "cur": "TRY",
    "pu": 4.49,
    "c": [
@@ -680,8 +637,8 @@
    "n": "Satisfactory",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/526870/header.jpg",
-   "o": 972.76,
-   "p": 680.93,
+   "o": 972.79,
+   "p": 680.95,
    "cur": "TRY",
    "pu": 13.29,
    "c": [
@@ -698,8 +655,8 @@
    "n": "Resident Evil 4",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/2050650/header.jpg",
-   "o": 1535.05,
-   "p": 383.76,
+   "o": 1535.09,
+   "p": 383.77,
    "cur": "TRY",
    "pu": 7.49,
    "c": [
@@ -716,7 +673,7 @@
    "n": "Slay the Spire",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/646570/header.jpg",
-   "o": 588.2,
+   "o": 588.21,
    "p": 147.05,
    "cur": "TRY",
    "pu": 2.87,
@@ -731,8 +688,8 @@
    "n": "Resident Evil 2",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/883710/header.jpg",
-   "o": 1534.54,
-   "p": 306.91,
+   "o": 1534.58,
+   "p": 306.92,
    "cur": "TRY",
    "pu": 5.99,
    "c": [
@@ -746,8 +703,8 @@
    "n": "Dead Cells",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/588650/header.jpg",
-   "o": 639.43,
-   "p": 319.72,
+   "o": 639.45,
+   "p": 319.73,
    "cur": "TRY",
    "pu": 6.24,
    "c": [
@@ -762,7 +719,7 @@
    "n": "Mount & Blade: Warband",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/48700/header.jpg",
-   "o": 407.84,
+   "o": 407.85,
    "p": 101.96,
    "cur": "TRY",
    "pu": 1.99,
@@ -777,8 +734,8 @@
    "n": "MiSide",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/2527500/header.jpg",
-   "o": 409.25,
-   "p": 327.4,
+   "o": 409.26,
+   "p": 327.41,
    "cur": "TRY",
    "pu": 6.39,
    "c": [
@@ -793,8 +750,8 @@
    "n": "Dyson Sphere Program",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1366540/header.jpg",
-   "o": 1024.09,
-   "p": 819.27,
+   "o": 1024.12,
+   "p": 819.3,
    "cur": "TRY",
    "pu": 15.99,
    "c": [
@@ -806,43 +763,11 @@
    "u": "https://store.steampowered.com/app/1366540"
   },
   {
-   "n": "INSIDE",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/304430/header.jpg",
-   "o": 660.95,
-   "p": 66.1,
-   "cur": "TRY",
-   "pu": 1.29,
-   "c": [
-    "aksiyon",
-    "macera"
-   ],
-   "d": "Terk edilmiş ve yalnız, bir çocuk kendini karanlık bir projenin merkezine çekilmiş bir halde buluyor",
-   "e": "",
-   "u": "https://store.steampowered.com/app/304430"
-  },
-  {
-   "n": "The Walking Dead",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/207610/header.jpg",
-   "o": 404.77,
-   "p": 40.48,
-   "cur": "TRY",
-   "pu": 0.79,
-   "c": [
-    "macera",
-    "korku"
-   ],
-   "d": "Robert Kirkman'ın ödüllü çizgi roman serisiyle aynı evrende geçen beş bölümlük bir macera-korku dizisi.",
-   "e": "",
-   "u": "https://store.steampowered.com/app/207610"
-  },
-  {
    "n": "Phoenix Wright: Ace Attorney Trilogy",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/787480/header.jpg",
-   "o": 1151.8,
-   "p": 287.95,
+   "o": 1151.83,
+   "p": 287.96,
    "cur": "TRY",
    "pu": 5.62,
    "c": [
@@ -856,8 +781,8 @@
    "n": "Wobbly Life",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1211020/header.jpg",
-   "o": 639.27,
-   "p": 415.53,
+   "o": 639.29,
+   "p": 415.54,
    "cur": "TRY",
    "pu": 8.11,
    "c": [
@@ -871,41 +796,10 @@
    "u": "https://store.steampowered.com/app/1211020"
   },
   {
-   "n": "Before Your Eyes",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1082430/header.jpg",
-   "o": 292.05,
-   "p": 29.2,
-   "cur": "TRY",
-   "pu": 0.57,
-   "c": [
-    "hikaye",
-    "macera"
-   ],
-   "d": "Gerçek hayattaki göz kırpmalarınızla hikayeyi kontrol ettiğiniz ve sonuçlarını etkilediğiniz, duygusal birinci şahıs anlatımlı bir maceraya atılın. Bu yenilikçi özelliğiyle…",
-   "e": "",
-   "u": "https://store.steampowered.com/app/1082430"
-  },
-  {
-   "n": "DUSK",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/519860/header.jpg",
-   "o": 459.58,
-   "p": 151.66,
-   "cur": "TRY",
-   "pu": 2.96,
-   "c": [
-    "aksiyon"
-   ],
-   "d": "Neyin gizlendiğini keşfetmeye çalışırken mistik kırsal kesimdeki tarikat üyelerinin, ele geçirilmiş militanların ve hatta daha karanlık güçlerin saldırısına karşı savaşın…",
-   "e": "",
-   "u": "https://store.steampowered.com/app/519860"
-  },
-  {
    "n": "The Last Campfire",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/990630/header.jpg",
-   "o": 763.43,
+   "o": 763.45,
    "p": 76.34,
    "cur": "TRY",
    "pu": 1.49,
@@ -918,11 +812,27 @@
    "u": "https://store.steampowered.com/app/990630"
   },
   {
+   "n": "IRON NEST: Heavy Turret Simulator",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2950790/header.jpg",
+   "o": 511.7,
+   "p": 383.77,
+   "cur": "TRY",
+   "pu": 7.49,
+   "c": [
+    "aksiyon",
+    "simülasyon"
+   ],
+   "d": "IRON NEST, devasa bir savaş makinesi aracılığıyla savaş alanını domine ettiğiniz, acımasız bir dieselpunk ağır topçu oyunudur. Koordinatlara göre harita…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/2950790"
+  },
+  {
    "n": "Dead as Disco",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/3404260/header.jpg",
-   "o": 639.82,
-   "p": 511.85,
+   "o": 639.84,
+   "p": 511.87,
    "cur": "TRY",
    "pu": 9.99,
    "c": [
@@ -936,8 +846,8 @@
    "n": "shapez 2 - Factory",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/2162800/header.jpg",
-   "o": 562.58,
-   "p": 281.29,
+   "o": 562.59,
+   "p": 281.3,
    "cur": "TRY",
    "pu": 5.49,
    "c": [
@@ -947,134 +857,209 @@
    "d": "Yalnızca devasa uzay fabrikaları üretmeye odaklanan, bir fabrika inşa etme oyununa dal! Büyüyen çok katlı fabrikalar inşa et ve üretim hatlarına istediğin…",
    "e": "",
    "u": "https://store.steampowered.com/app/2162800"
+  },
+  {
+   "n": "Touhou Luna Nights",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/851100/header.jpg",
+   "o": 475.49,
+   "p": 237.74,
+   "cur": "TRY",
+   "pu": 4.64,
+   "c": [
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Touhou Luna Nights is a Metroidvania title with a heavy emphasis on exploration and action. Developed by Team Ladybug, creators of multiple fantastic action…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/851100"
+  },
+  {
+   "n": "Winter Memories",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2495450/header.jpg",
+   "o": 102.48,
+   "p": 81.98,
+   "cur": "TRY",
+   "pu": 1.6,
+   "c": [
+    "macera",
+    "simülasyon"
+   ],
+   "d": "After the unforgettable summer memories you’ve made half a year ago, Yui, Rio, and Miyuki are back. With the change of seasons and the cold falling snow, a new…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/2495450"
+  },
+  {
+   "n": "Crow Country",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1996010/header.jpg",
+   "o": 536.97,
+   "p": 268.49,
+   "cur": "TRY",
+   "pu": 5.24,
+   "c": [
+    "aksiyon"
+   ],
+   "d": "Yıl 1990. Edward Crow'un sırra kadem basmasının ve sahibi olduğu Crow Country adlı eğlence parkının aniden kapanmasının üzerinden iki yıl geçmiştir...",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1996010"
+  },
+  {
+   "n": "Touhou Hero of Ice Fairy",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1955830/header.jpg",
+   "o": 357.93,
+   "p": 250.55,
+   "cur": "TRY",
+   "pu": 4.89,
+   "c": [
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Touhou Hero of Ice Fairy is an indie game developed by GAMEPULSE.Step into the shoes of Cirno, the Hero of Ice, as she embarks on a journey against evil,…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1955830"
+  },
+  {
+   "n": "A Space for the Unbound",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1201270/header.jpg",
+   "o": 536.97,
+   "p": 268.49,
+   "cur": "TRY",
+   "pu": 5.24,
+   "c": [
+    "macera"
+   ],
+   "d": "Lise sona ererken dünyanın sonuyla yüzleşen iki liseli aşığın kendilerini keşfettikleri bir macera. 90’ların Endonezya kasabasını keşfet, gizemlerini ortaya…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1201270"
+  },
+  {
+   "n": "Alba: A Wildlife Adventure",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1337010/header.jpg",
+   "o": 407.34,
+   "p": 81.47,
+   "cur": "TRY",
+   "pu": 1.59,
+   "c": [
+    "macera"
+   ],
+   "d": "Yaşı ne olursa olsun herkes büyük bir fark yaratabilir. Yaşadığı güzel adayı ve oradaki yaban hayatını korumak ve hatta bir devrimin ateşini yakmak için…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1337010"
   }
  ],
  "news": [
   {
-   "t": "Thief'in hafif steampunk yaklaşımı işe yarıyor çünkü sanayileşmeyi ve teknolojiyi tehditkâr gösteriyor: \"Bu, gelecekten gelen bir istila.\"",
-   "u": "https://www.pcgamer.com/games/sim/thiefs-light-touch-steampunk-works-because-it-makes-industrialization-and-technology-seem-threatening-its-an-invasion-from-the-future/",
+   "t": "Crowning the greatest FPS mode of all time through 1v1 combat—THE FINALS!",
+   "u": "https://www.pcgamer.com/games/fps/crowning-the-greatest-fps-mode-of-all-time-through-1v1-combat-the-finals/",
    "s": "PC Gamer",
-   "d": "2026-12-14T01:00:46.000Z",
-   "o": "Thief's light-touch steampunk works because it makes industrialization and technology seem threatening: 'It's an invasion from the future'"
+   "d": "2026-12-14T21:33:23.000Z"
   },
   {
-   "t": "Roger Craig Smith, Injustice 3'te ve söylentilere göre Rocksteady'nin bir sonraki Arkham oyununda da Batman'i oynayacak.",
-   "u": "https://www.pcgamer.com/games/adventure/roger-craig-smith-will-play-batman-in-injustice-3-and-reportedly-in-rocksteadys-next-arkham-game-too/",
+   "t": "The Witcher 4's Lady Gaga has already played the series, but we're \"going to have to wait\" to see if she sings in CD Projekt Red's RPG",
+   "u": "https://www.eurogamer.net/witcher-4-lady-gaga-already-played-the-series",
+   "s": "Eurogamer",
+   "d": "2026-12-14T20:45:50.000Z"
+  },
+  {
+   "t": "Lady Gaga answers our Witcher 4 questions: 'We really love the players'",
+   "u": "https://www.pcgamer.com/games/the-witcher/lady-gaga-answers-our-witcher-4-questions-we-really-love-the-players/",
    "s": "PC Gamer",
-   "d": "2026-12-13T22:58:37.000Z",
-   "o": "Roger Craig Smith will play Batman in Injustice 3 and reportedly in Rocksteady's next Arkham game, too"
+   "d": "2026-12-14T20:38:16.000Z"
   },
   {
-   "t": "\"Stüdyoda bile çoğumuz için büyük bir sır olarak saklandı\": CDPR, Lady Gaga'nın The Witcher 4'e dâhil edilmesi konusunda hâlâ biraz heyecanlı",
-   "u": "https://www.pcgamer.com/games/the-witcher/even-in-the-studio-for-many-of-us-it-was-kept-as-a-big-secret-cdpr-is-still-a-little-giddy-about-about-lady-gagas-inclusion-in-the-witcher-4/",
+   "t": "My hour with Wuthering Waves' big 4.0 update",
+   "u": "https://www.pcgamer.com/games/rpg/my-hour-with-wuthering-waves-big-4-0-update/",
    "s": "PC Gamer",
-   "d": "2026-12-13T22:58:21.000Z",
-   "o": "'Even in the studio, for many of us, it was kept as a big secret': CDPR is still a little giddy about about Lady Gaga's inclusion in The Witcher 4"
+   "d": "2026-12-14T20:21:23.000Z"
   },
   {
-   "t": "Doom gerçekten 3D miydi yoksa \"2,5D\" miydi? Gelmiş geçmiş en etkili FPS oyununun yaratıcıları, \"gelmiş geçmiş en büyük PC devrimini\" yaratma konusundaki cesur vaatlerini anlatıyor.",
-   "u": "https://www.pcgamer.com/games/fps/was-doom-really-3d-or-was-it-2-5d-the-creators-of-the-most-influential-fps-ever-discuss-their-bold-promise-to-create-the-biggest-pc-breakthrough-ever/",
+   "t": "Half-Life 2 history book Raising the Bar is returning to print in 2027 with a new forward by Gabe Newell",
+   "u": "https://www.pcgamer.com/games/fps/half-life-2-history-book-raising-the-bar-is-returning-to-print-in-2027-with-a-new-forward-by-gabe-newell/",
    "s": "PC Gamer",
-   "d": "2026-12-13T19:31:40.000Z",
-   "o": "Was Doom really 3D or was it '2.5D'? The creators of the most influential FPS ever discuss their bold promise to create 'the biggest PC breakthrough ever'"
+   "d": "2026-12-14T20:17:01.000Z"
   },
   {
-   "t": "Thief Remastered'da gezinmekte sorun yaşıyorsanız bir mod geliştiricisi zaten harika bir QoL pusula modu hazırladı.",
-   "u": "https://www.pcgamer.com/games/sim/if-youre-having-trouble-navigating-thief-remastered-one-modder-already-has-a-great-qol-compass-mod/",
+   "t": "Spyro: A Realm Beyond devs didn't use AI, but still got the game ready in two years because they've \"worked together for many, many years\"",
+   "u": "https://www.eurogamer.net/spyro-realm-beyond-ai-two-years",
+   "s": "Eurogamer",
+   "d": "2026-12-14T19:34:00.000Z"
+  },
+  {
+   "t": "Saber Interactive chief hopes the Knights of the Old Republic remake 'will be the biggest remake ever'",
+   "u": "https://www.pcgamer.com/games/rpg/saber-interactive-chief-hopes-the-knights-of-the-old-republic-remake-will-be-the-biggest-remake-ever/",
    "s": "PC Gamer",
-   "d": "2026-12-13T18:41:21.000Z",
-   "o": "If you're having trouble navigating Thief Remastered, one modder already has a great QoL compass mod"
+   "d": "2026-12-14T18:42:09.000Z"
   },
   {
-   "t": "GTA 6'nın yıldızlarla dolu albümü listelerin zirvesine yerleşti ancak orijinal müzikleri de aynı şekilde övgüyü hak ediyor.",
-   "u": "https://www.pcgamer.com/games/gta-6s-star-studded-album-has-topped-the-charts-but-its-original-score-is-just-as-deserving-of-praise/",
+   "t": "Nintendo's updated guidelines seemingly aim to tackle low-effort shovelware and copycat games on the Switch and Switch 2 eShop",
+   "u": "https://www.eurogamer.net/nintendo-guidelines-switch-eshop-shovelware",
+   "s": "Eurogamer",
+   "d": "2026-12-14T18:31:00.000Z"
+  },
+  {
+   "t": "Mass Effect actor Mark Meer hasn't finished the series because he left his saves at BioWare: 'I will do a complete trilogy playthrough when I have 300 hours to spare'",
+   "u": "https://www.pcgamer.com/games/mass-effect/mass-effect-actor-mark-meer-hasnt-finished-the-series-because-he-left-his-saves-at-bioware-i-will-do-a-complete-trilogy-playthrough-when-i-have-300-hours-to-spare/",
    "s": "PC Gamer",
-   "d": "2026-12-13T18:00:00.000Z",
-   "o": "GTA 6's star-studded album has topped the charts, but its original score is just as deserving of praise"
+   "d": "2026-12-14T18:05:05.000Z"
   },
   {
-   "t": "Injustice 3'ün yeni Batman'i Roger Craig Smith'in, Rocksteady'nin bir sonraki Arkham oyununda da Kara Şövalye'yi seslendireceği bildiriliyor.",
-   "u": "https://www.eurogamer.net/roger-craig-smith-batman-arkham-rocksteady-injustice-3",
-   "s": "Eurogamer",
-   "d": "2026-12-13T15:46:00.000Z",
-   "o": "Injustice 3's new Batman, Roger Craig Smith, will reportedly voice the Dark Knight in Rocksteady's next Arkham game, too"
-  },
-  {
-   "t": "Eve Online veri ihlali, oyuncuların karakter adlarını ve bazılarının \"bu karakterlerin arkasındaki kişinin adını\" ifşa etti",
-   "u": "https://www.eurogamer.net/eve-online-data-breach-fenris-creations-character-names",
-   "s": "Eurogamer",
-   "d": "2026-12-13T13:32:00.000Z",
-   "o": "Eve Online data breach exposes players' character names and, for some, \"the name of the person behind them\""
-  },
-  {
-   "t": "Sega, 2027'de hangi klasik seriyi \"yeniden gündeme getireceğine\" dair oy vermenizi istiyor",
-   "u": "https://www.eurogamer.net/sega-universe-2027-vote-classic-series",
-   "s": "Eurogamer",
-   "d": "2026-12-13T13:04:20.000Z",
-   "o": "Sega wants you to vote on which classic series it brings \"back into the spotlight\" in 2027"
-  },
-  {
-   "t": "Phasmophobia'nın 2026 yılındaki son güncellemesi 42 Edgefield Road'u yeniliyor ve Krampus'u geri getiriyor",
-   "u": "https://www.eurogamer.net/phasmophobia-42-edgefield-road-rework-winters-jest-2026",
-   "s": "Eurogamer",
-   "d": "2026-12-13T12:00:40.000Z",
-   "o": "Phasmophobia's final update of 2026 reworks 42 Edgefield Road and brings back Krampus"
-  },
-  {
-   "t": "Trenimi kovalayan ürkütücü dokunaçlar olabilir ama Dreadline Express'in karakterleriyle iskambil kartlarıyla konuşmayı bırakmak istemiyorum.",
-   "u": "https://www.rockpapershotgun.com/there-may-be-eldritch-tentacles-hunting-my-train-but-i-dont-want-to-stop-talking-to-dreadline-expresss-characters-with-playing-cards",
+   "t": "\"We're not saying our games are Hollywood games\": Witcher 4 devs CD Projekt say their celeb casting tends to be about doing \"larger-than-life\" characters justice",
+   "u": "https://www.rockpapershotgun.com/were-not-saying-our-games-are-hollywood-games-witcher-4-devs-cd-projekt-say-their-celeb-casting-tends-to-be-about-doing-larger-than-life-characters-justice",
    "s": "Rock Paper Shotgun",
-   "d": "2026-12-13T12:00:10.000Z",
-   "o": "There may be eldritch tentacles hunting my train, but I don't want to stop talking to Dreadline Express's characters with playing cards"
+   "d": "2026-12-14T17:45:30.000Z"
   },
   {
-   "t": "The Witcher 4, Lady Gaga'nın açıklamasından sonra bir günden kısa bir süre içinde 1 milyon istek listesine eklendi",
-   "u": "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga",
+   "t": "A year after Doom modding drama spawned a shiny new fork, the source port that underpins tons of popular Doom mods has been archived",
+   "u": "https://www.rockpapershotgun.com/a-year-after-doom-modding-drama-spawned-a-shiny-new-fork-the-source-port-that-underpins-tons-of-popular-doom-mods-has-been-archived",
+   "s": "Rock Paper Shotgun",
+   "d": "2026-12-14T16:30:00.000Z"
+  },
+  {
+   "t": "Sea of Sorrow is an excitingly unorthodox side-voyage for Hollow Knight: Silksong, despite serving the tyranny of fishing minigames",
+   "u": "https://www.rockpapershotgun.com/sea-of-sorrow-is-an-excitingly-unorthodox-side-voyage-for-hollow-knight-silksong-despite-serving-the-tyranny-of-fishing-minigames",
+   "s": "Rock Paper Shotgun",
+   "d": "2026-12-14T16:02:50.000Z"
+  },
+  {
+   "t": "After the runaway success of Baldur's Gate 3, we're finally getting our first look at Larian's Divinity gameplay.... in April 2027",
+   "u": "https://www.eurogamer.net/after-the-runaway-success-of-baldurs-gate-3-were-finally-getting-our-first-look-at-larians-divinity-gameplay-in-april-2027",
    "s": "Eurogamer",
-   "d": "2026-12-13T11:29:50.000Z",
-   "o": "The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal"
+   "d": "2026-12-14T14:47:00.000Z"
   },
   {
-   "t": "Pazar Gazeteleri",
-   "u": "https://www.rockpapershotgun.com/the-sunday-papers-840",
-   "s": "Rock Paper Shotgun",
-   "d": "2026-12-13T10:00:00.000Z",
-   "o": "The Sunday Papers"
-  },
-  {
-   "t": "Probably Stolen ilk büyük güncellemesini alıyor ve böylece abur cuburla dolu hayallerinizi yaşamanıza, geri dönüşüm yapmanıza ve gece yarısı canınızın çektiği atıştırmalıkları almanıza olanak tanıyor.",
-   "u": "https://www.rockpapershotgun.com/probably-stolen-gets-its-first-big-update-letting-you-live-your-junk-life-dreams-recycle-and-get-the-need-for-a-random-midnight-snack",
-   "s": "Rock Paper Shotgun",
-   "d": "2026-12-12T22:53:50.000Z",
-   "o": "Probably Stolen gets its first big update, letting you live your junk life dreams, recycle, and get the need for a random midnight snack"
-  },
-  {
-   "t": "Final Fantasy Tactics'in yazarı tarafından geliştirilen bir sonraki oyun Lost Order, sınıf mücadelesi temalarıyla dolu çünkü birçok insan \"şu anda bu sorunlarla karşı karşıya\"",
-   "u": "https://www.rockpapershotgun.com/final-fantasy-tactics-writers-next-game-lost-order-is-rife-with-themes-of-class-struggle-because-so-many-people-are-kind-of-facing-these-problems-right-now",
-   "s": "Rock Paper Shotgun",
-   "d": "2026-12-12T21:50:40.000Z",
-   "o": "Final Fantasy Tactics writer's next game Lost Order is rife with themes of class struggle because so many people \"are kind of facing these problems right now\""
-  },
-  {
-   "t": "Görünüşe göre iptal edilmiş olmasına rağmen, geliştiricilerinin oyunu yapma niyetlerini paylaşmalarıyla Wild Arms'ın devam oyunu Armed Fantasia için tüm umutlar tükenmiş değil.",
-   "u": "https://www.rockpapershotgun.com/all-hope-is-not-lost-for-wild-arms-successor-armed-fantasia-despite-its-apparent-cancellation-as-its-devs-share-their-intent-to-get-it-made",
-   "s": "Rock Paper Shotgun",
-   "d": "2026-12-12T19:09:40.000Z",
-   "o": "All hope is not lost for Wild Arms successor Armed Fantasia despite its apparent cancellation, as its devs share their intent to get it made"
-  },
-  {
-   "t": "Cyberpunk 2077 yama 2.51, 18 mod yapımcısını oyunun jeneriğine ekliyor",
-   "u": "https://www.eurogamer.net/cyberpunk-2077-credits-modders-patch-2-51",
+   "t": "There's a reason Remedy's games all seem so different, and there's also more of a throughline between Control and Control Resonant than you may think",
+   "u": "https://www.eurogamer.net/next-remedy-game-unlike-control-resonant",
    "s": "Eurogamer",
-   "d": "2026-12-12T18:59:20.000Z",
-   "o": "Cyberpunk 2077 patch 2.51 writes 18 modders into the game's credits"
+   "d": "2026-12-14T14:26:10.000Z"
   },
   {
-   "t": "\"Bu bir fırsat\": Exodus geliştiricileri Archetype, BioWare'in ölümünden üzüntü duyuyor ancak Mass Effect stüdyosunun yerini doldurabileceklerini umuyorlar",
-   "u": "https://www.rockpapershotgun.com/its-an-opportunity-exodus-devs-archetype-are-sad-about-the-death-of-bioware-but-they-are-hoping-they-can-hold-a-candle-to-the-mass-effect-studio",
+   "t": "This week in PC Games: fight an alien horde in a mech carrying a bullet factory on its back, find your twin in a monochromatic crowd, and travel Japan's low poly lowlands in the cabin of a retro train",
+   "u": "https://www.rockpapershotgun.com/this-week-in-pc-games-fight-an-alien-horde-in-a-mech-carrying-a-bullet-factory-on-its-back-find-your-twin-in-a-monochromatic-crowd-and-travel-japans-low-poly-lowlands-in-the-cabin-of-a-retro-train",
    "s": "Rock Paper Shotgun",
-   "d": "2026-12-12T18:00:30.000Z",
-   "o": "\"It's an opportunity\": Exodus devs Archetype are sad about the death of BioWare, but they are hoping they can hold a candle to the Mass Effect studio"
+   "d": "2026-12-14T13:14:00.000Z"
+  },
+  {
+   "t": "Are we going to get Nioh 4? \"Nothing has been decided yet\", says Team Ninja, but the studio would \"like to create a Nioh with a fresh perspective\"",
+   "u": "https://www.eurogamer.net/nioh-4-interview-fresh-perspective-team-ninja",
+   "s": "Eurogamer",
+   "d": "2026-12-14T13:06:30.000Z"
+  },
+  {
+   "t": "Overly loud abyssal screams and \"an issue when getting hit by Groll poop\" have been fixed in Hollow Knight: Silksong's first post-Sea of Sorrow update",
+   "u": "https://www.rockpapershotgun.com/overly-loud-abyssal-screams-and-an-issue-when-getting-hit-by-groll-poop-have-been-fixed-in-hollow-knight-silksongs-first-post-sea-of-sorrow-update",
+   "s": "Rock Paper Shotgun",
+   "d": "2026-12-14T12:30:00.000Z"
+  },
+  {
+   "t": "By drawing blood from all its best predecessors, Castlevania: Belmont’s Curse became the PC entry point the series deserved",
+   "u": "https://www.rockpapershotgun.com/by-drawing-blood-from-all-its-best-predecessors-castlevania-belmonts-curse-became-the-pc-entry-point-the-series-deserved",
+   "s": "Rock Paper Shotgun",
+   "d": "2026-12-14T12:01:00.000Z"
   }
  ]
 }
