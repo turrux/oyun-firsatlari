@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:47:20.377Z",
+ "updated": "2026-12-17T16:13:24.433Z",
  "digest": "2026-12-13",
  "games": [
   {
@@ -28,23 +28,6 @@
    "x": 1797530400000,
    "e": "Bitiş: 17.12.2026",
    "u": "https://store.steampowered.com/app/129576"
-  },
-  {
-   "n": "Resident Evil Requiem",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3764200/header.jpg",
-   "o": 2693.27,
-   "p": 1534.69,
-   "cur": "TRY",
-   "pu": 29.91,
-   "c": [
-    "aksiyon",
-    "macera"
-   ],
-   "d": "Ölüler için ağıt, yaşayanlar için kâbus. Tüylerini diken diken edecek, yürekleri hoplatan bir deneyimde ölümden kaçmaya hazırlan.",
-   "x": 1797530400000,
-   "e": "Bitiş: 17.12.2026",
-   "u": "https://store.steampowered.com/app/3764200"
   },
   {
    "n": "Grand Theft Auto V Enhanced",
@@ -83,20 +66,21 @@
    "u": "https://store.steampowered.com/app/261550"
   },
   {
-   "n": "Red Dead Redemption",
+   "n": "Resident Evil Requiem",
    "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2668510/header.jpg",
-   "o": 2565,
-   "p": 1025.69,
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3764200/header.jpg",
+   "o": 2693.27,
+   "p": 1534.69,
    "cur": "TRY",
-   "pu": 19.99,
+   "pu": 29.91,
    "c": [
-    "aksiyon"
+    "aksiyon",
+    "macera"
    ],
-   "d": "Red Dead Redemption 2’nin öncülü olan ve büyük beğeni toplayan bu oyunun ilk PC sürümünde eski kanun kaçağı John Martson meşhur Van der Linde çetesinin son…",
+   "d": "Ölüler için ağıt, yaşayanlar için kâbus. Tüylerini diken diken edecek, yürekleri hoplatan bir deneyimde ölümden kaçmaya hazırlan.",
    "x": 1797530400000,
    "e": "Bitiş: 17.12.2026",
-   "u": "https://store.steampowered.com/app/2668510"
+   "u": "https://store.steampowered.com/app/3764200"
   },
   {
    "n": "ASTRONEER",
@@ -135,21 +119,25 @@
    "u": "https://store.steampowered.com/app/252490"
   },
   {
-   "n": "Witchfire",
+   "n": "ICARUS",
    "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3156770/header.jpg",
-   "o": 1026.2,
-   "p": 718.34,
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1149460/header.jpg",
+   "o": 1000.04,
+   "p": 99.54,
    "cur": "TRY",
-   "pu": 14,
+   "pu": 1.94,
    "c": [
+    "coop",
+    "hayatta kalma",
+    "hikaye",
     "aksiyon",
-    "rpg"
+    "macera",
+    "simülasyon"
    ],
-   "d": "Witchfire, büyük bir günahkârken artık cadı avcısı olduğun ve kurtuluşa ulaşmak için son görevine çıktığın bir birinci şahıs karanlık, fantastik, rol yapma…",
-   "x": 1797469200000,
+   "d": "ICARUS, solo veya çok oyunculu bir PvE hayatta kalma oyunudur. Yanlış giden dünyalaştırmanın ardından vahşi bir vahşi doğayı keşfedin. Anlatı görevlerini şu şekilde tamamlayın:",
+   "x": 1797530400000,
    "e": "Bitiş: 17.12.2026",
-   "u": "https://store.steampowered.com/app/3156770"
+   "u": "https://store.steampowered.com/app/1149460"
   },
   {
    "n": "Dying Light 2: Stay Human Digital Extras Edition",
@@ -166,21 +154,40 @@
    "u": "https://store.steampowered.com/app/1150220"
   },
   {
-   "n": "Assassin's Creed Valhalla",
+   "n": "Resident Evil 4",
    "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2208920/header.jpg",
-   "o": 2462.38,
-   "p": 245.78,
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2050650/header.jpg",
+   "o": 1538.79,
+   "p": 384.31,
    "cur": "TRY",
-   "pu": 4.79,
+   "pu": 7.49,
    "c": [
+    "hayatta kalma",
+    "hikaye",
     "aksiyon",
     "macera"
    ],
-   "d": "Assassin’s Creed Valhalla, savaş ve zafer hikâyeleri dinleyerek büyümüş efsanevi Viking savaşçısı olarak oynadığınız bir aksiyon macera oyunudur. İngiltere'nin…",
+   "d": "Hayatta kalmak sadece başlangıç. Modernleştirilmiş oynanış, yeniden yapılandırılmış bir hikaye ve son derece detaylı grafikleri ile Resident Evil 4,…",
    "x": 1797530400000,
    "e": "Bitiş: 17.12.2026",
-   "u": "https://store.steampowered.com/app/2208920"
+   "u": "https://store.steampowered.com/app/2050650"
+  },
+  {
+   "n": "Dirt Town",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/5275590/header.jpg",
+   "o": 717.83,
+   "p": 574.16,
+   "cur": "TRY",
+   "pu": 11.19,
+   "c": [
+    "coop",
+    "simülasyon"
+   ],
+   "d": "Toprağı iterek, ağaçları keserek, kayaları hareket ettirerek, çakıl taşıyarak yollar oluşturmak için inanılmaz fizik kullanın. Kaynaklar için bir çukur kazın, toprak için bir yarış pisti inşa edin…",
+   "x": 1797616835000,
+   "e": "Bitiş: 18.12.2026",
+   "u": "https://store.steampowered.com/app/5275590"
   },
   {
    "n": "Tukoni: Orman Bakıcıları",
@@ -594,24 +601,6 @@
    "u": "https://store.steampowered.com/app/526870"
   },
   {
-   "n": "Resident Evil 4",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2050650/header.jpg",
-   "o": 1537.25,
-   "p": 384.31,
-   "cur": "TRY",
-   "pu": 7.49,
-   "c": [
-    "hayatta kalma",
-    "hikaye",
-    "aksiyon",
-    "macera"
-   ],
-   "d": "Hayatta kalmak sadece başlangıç. Modernleştirilmiş oynanış, yeniden yapılandırılmış bir hikaye ve son derece detaylı grafikleri ile Resident Evil 4,…",
-   "e": "",
-   "u": "https://store.steampowered.com/app/2050650"
-  },
-  {
    "n": "Slay the Spire",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/646570/header.jpg",
@@ -864,23 +853,6 @@
    "u": "https://store.steampowered.com/app/1967430"
   },
   {
-   "n": "Bug Fables: The Everlasting Sapling",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1082710/header.jpg",
-   "o": 537.47,
-   "p": 214.99,
-   "cur": "TRY",
-   "pu": 4.19,
-   "c": [
-    "aksiyon",
-    "macera",
-    "bulmaca"
-   ],
-   "d": "Vi, Kabbu ve Leif'i Bugaria Ülkesi'nin sırlarını ortaya çıkarırken takip edin! Bulmacaları çözmek, güçlü düşmanları yenmek için takımınızın yeteneklerini keşfedin ve birleştirin…",
-   "e": "",
-   "u": "https://store.steampowered.com/app/1082710"
-  },
-  {
    "n": "Scarlet Hollow",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1609230/header.jpg",
@@ -959,134 +931,151 @@
    "d": "Touhou Project'in Yepyeni Aksiyon Roguelite Fan Oyunu! Hayvanlar Âlemi'nde ve Primat Ruh Bahçesi'nde tuhaf olaylar patlak veriyor. Bilinmeyen bir yolculuğa çıkın,…",
    "e": "",
    "u": "https://store.steampowered.com/app/3265060"
+  },
+  {
+   "n": "Brutal Orchestra",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1734320/header.jpg",
+   "o": 537.73,
+   "p": 268.87,
+   "cur": "TRY",
+   "pu": 5.24,
+   "c": [
+    "aksiyon",
+    "macera",
+    "strateji"
+   ],
+   "d": "Brutal Orchestra, Sıra Tabanlı Roguelike Strateji Oyunudur. Sen öldün, biri seni öldürdü. Araf'tasın ve asla kaçamayacaksın. ile bir anlaşma yapın…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1734320"
   }
  ],
  "news": [
   {
-   "t": "WoW: Uzun süredir oyunun peşinde olan bir dedektif, elf saç dokusunda gizlenmiş \"Cüce dudaklarını\" keşfederek herkesi dehşete düşürdü",
-   "u": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-sleuth-discovers-dwarf-lips-hidden-in-elf-hair-texture-horrifying-everyone/",
-   "s": "PC Gamer",
-   "d": "2026-12-16T22:36:48.000Z",
-   "o": "WoW: Forever sleuth discovers 'Dwarf lips' hidden in elf hair texture, horrifying everyone"
-  },
-  {
-   "t": "Activision'ın yeni Halo stüdyosu, \"bir sonraki Halo oyununu şekillendirmeye\" yardımcı olması için eski bir Halo emektarını geri getiriyor",
-   "u": "https://www.pcgamer.com/games/halo/activisions-new-halo-studio-brings-back-an-old-halo-veteran-to-help-shape-the-next-halo-game/",
-   "s": "PC Gamer",
-   "d": "2026-12-16T22:24:36.000Z",
-   "o": "Activision's new Halo studio brings back an old Halo veteran to help 'shape the next Halo game'"
-  },
-  {
-   "t": "92 saatlik bir grind'in ardından Path of Exile 2 oyuncusu, 1.0 sürümünün ilk şehidi olmak için 100. seviye karakterini feda etti",
-   "u": "https://www.pcgamer.com/games/rpg/after-92-hours-of-grinding-path-of-exile-2-player-sacrifices-level-100-character-to-become-the-first-martyr-of-its-1-0-release/",
-   "s": "PC Gamer",
-   "d": "2026-12-16T21:05:07.000Z",
-   "o": "After 92 hours of grinding, Path of Exile 2 player sacrifices level 100 character to become the first martyr of its 1.0 release"
-  },
-  {
-   "t": "Marathon, 2027'nin başlarında ücretsiz bir \"Başlangıç Sürümü\"ne kavuşacak",
-   "u": "https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027/",
-   "s": "PC Gamer",
-   "d": "2026-12-16T20:25:45.000Z",
-   "o": "Marathon is getting a free 'Starter Edition' in early 2027"
-  },
-  {
-   "t": "FTC'nin Google'a 1 milyar dolar para cezası kesmesinin ardından şirket, yapay zekâ araçlarını reddeden okullarda aramayı devre dışı bırakma kararından vazgeçti",
-   "u": "https://www.pcgamer.com/software/ai/google-reverses-decision-to-disable-search-in-schools-that-reject-its-ai-tools-after-ftc-hits-it-with-a-usd1-billion-fine/",
-   "s": "PC Gamer",
-   "d": "2026-12-16T19:40:48.000Z",
-   "o": "Google reverses decision to disable search in schools that reject its AI tools after FTC hits it with a $1 billion fine"
-  },
-  {
-   "t": "Playdate'in stokları yenileniyor, yeniden piyasaya sürülüyor ve çoğu donanımın aksine fiyatı düşürülüyor. Ayrıca \"Sıfır Sezon\"da sekiz yeni oyun sunuluyor.",
-   "u": "https://www.rockpapershotgun.com/the-playdate-is-being-restocked-relaunched-and-unlike-most-hardware-reducing-its-price-while-getting-eight-new-games-in-season-zero",
+   "t": "Undertale ve Spelunky motor üreticileri GameMaker, \"iş modelimizi değiştirme\" ihtiyacını öne sürerek personelini işten çıkardı",
+   "u": "https://www.rockpapershotgun.com/undertale-and-spelunky-engine-builders-gamemaker-lay-off-staff-citing-need-to-change-our-business-model",
    "s": "Rock Paper Shotgun",
-   "d": "2026-12-16T19:00:00.000Z",
-   "o": "The Playdate is being restocked, relaunched and, unlike most hardware, reducing its price, while getting eight new games in 'Season Zero'"
+   "d": "2026-12-17T15:31:10.000Z",
+   "o": "Undertale and Spelunky engine builders GameMaker lay off staff, citing need to \"change our business model\""
   },
   {
-   "t": "Bungie, Marathon'un Ücretsiz Başlangıç Sürümünün gelecek yıl çıkacağını ve oyunculara \"kolay bir başlangıç noktası\" sunacağını açıkladı",
-   "u": "https://www.eurogamer.net/marathon-free-starter-edition-reveal",
-   "s": "Eurogamer",
-   "d": "2026-12-16T18:56:30.000Z",
-   "o": "Marathon's Free Starter Edition launches next year and gives players an \"easy entry point,\" Bungie reveals"
-  },
-  {
-   "t": "Biz The Elder Scrolls 6'yı beklerken, Skyrim'in en iyi taklitçisinin geliştiricileri yepyeni bir oyun çıkardı.",
-   "u": "https://www.pcgamer.com/games/rpg/as-we-wait-the-elder-scrolls-6-the-developers-of-skyrims-best-imitator-have-knocked-out-a-whole-new-game/",
+   "t": "Thief VR geliştiricisi, beklediği 2 milyon £ yerine 100.000 £ kazandıktan sonra yönetime girdi",
+   "u": "https://www.pcgamer.com/games/vr/thief-vr-developer-entered-administration-after-making-gbp100-000-instead-of-the-gbp2-million-it-expected/",
    "s": "PC Gamer",
-   "d": "2026-12-16T18:31:07.000Z",
-   "o": "As we wait The Elder Scrolls 6, the developers of Skyrim's best imitator have knocked out a whole new game"
+   "d": "2026-12-17T15:29:46.000Z",
+   "o": "Thief VR developer entered administration after making £100,000 instead of the £2 million it expected"
   },
   {
-   "t": "Pragmata şu ana kadar 3 milyondan fazla kopya sattı ve Capcom'un nesiller boyu süren başarısını devam ettiriyor.",
-   "u": "https://www.eurogamer.net/pragmata-sold-over-3-million-capcom",
+   "t": "RuneScape artık en iyi ve en havalı PC oyun işletim sistemi olan Linux için resmi bir başlatıcıya sahip",
+   "u": "https://www.pcgamer.com/games/mmo/runescape-now-has-an-official-launcher-for-linux-the-best-and-coolest-pc-gaming-operating-system/",
+   "s": "PC Gamer",
+   "d": "2026-12-17T15:14:58.000Z",
+   "o": "RuneScape now has an official launcher for Linux, the best and coolest PC gaming operating system"
+  },
+  {
+   "t": "Hiç kimseyi şaşırtmayan GTA 6, ABD tarihindeki en büyük video oyunu lansmanını gerçekleştirdi ve bununla birlikte sektörün diğer tüm segmentlerini de ayağa kaldırdı",
+   "u": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report",
    "s": "Eurogamer",
-   "d": "2026-12-16T18:27:00.000Z",
-   "o": "Pragmata has sold over 3 million copies so far, continuing Capcom's generational hot streak"
+   "d": "2026-12-17T14:00:00.000Z",
+   "o": "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too"
   },
   {
-   "t": "Star Wars: Knights of the Old Republic remake'inin geliştiricisi Saber'ın, fragmanı sızdıktan sonra Game Awards'ta kalması için para ödemesinin istendiği bildirildi.",
-   "u": "https://www.rockpapershotgun.com/star-wars-knights-of-the-old-republic-remake-devs-saber-were-reportedly-asked-to-pay-to-keep-their-trailer-in-the-game-awards-after-it-leaked",
+   "t": "Aaron Keller'ın \"Overwatch'taki tüm oyun saatlerinin yaklaşık %15'inin artık bu modda olduğunu\" belirtmesiyle Overwatch'ın dereceli 6v6 rol sırasının popüler bir eklenti olduğu kanıtlanıyor.",
+   "u": "https://www.pcgamer.com/games/fps/overwatchs-ranked-6v6-role-queue-is-proving-to-be-a-popular-addition-as-aaron-keller-reveals-that-around-15-percent-of-all-play-hours-in-overwatch-are-now-within-this-mode/",
+   "s": "PC Gamer",
+   "d": "2026-12-17T13:33:34.000Z",
+   "o": "Overwatch's ranked 6v6 role queue is proving to be a popular addition, as Aaron Keller reveals that 'around 15% of all play hours in Overwatch are now within this mode'"
+  },
+  {
+   "t": "Creative Assembly sonunda Total War: Warhammer 40.000'in en riskli, en sinsi grubu Eldar'a düzgün bir video gösteriyor",
+   "u": "https://www.rockpapershotgun.com/creative-assembly-finally-give-total-war-warhammer-40000s-riskiest-sneakiest-faction-the-eldar-a-proper-video-showing",
    "s": "Rock Paper Shotgun",
-   "d": "2026-12-16T18:00:00.000Z",
-   "o": "Star Wars: Knights of the Old Republic remake devs Saber were reportedly asked to pay to keep their trailer in the Game Awards after it leaked"
+   "d": "2026-12-17T13:30:00.000Z",
+   "o": "Creative Assembly finally give Total War: Warhammer 40,000's riskiest, sneakiest faction the Eldar a proper video showing"
   },
   {
-   "t": "The Game Awards'ın, RPG remake'inin erken sızdırılmasının ardından Star Wars: Knights of the Old Republic'in yayıncısından bir fragman gösterimi için ödeme talep ettiği bildirildi.",
-   "u": "https://www.eurogamer.net/game-awards-star-wars-knights-of-the-old-republic-remake-leak",
+   "t": "GTA 6'daki Lucia Caminos bize Latin olmanın tek bir yolu olmadığını gösteriyor",
+   "u": "https://www.eurogamer.net/gta-6-lucia-caminos-no-one-way-to-be-latina",
    "s": "Eurogamer",
-   "d": "2026-12-16T17:34:30.000Z",
-   "o": "The Game Awards reportedly asked Star Wars: Knights of the Old Republic's publisher to pay for a trailer slot after the RPG remake leaked early"
+   "d": "2026-12-17T13:29:40.000Z",
+   "o": "GTA 6's Lucia Caminos shows us there is no one way to be Latina"
   },
   {
-   "t": "Star Citizen'ın yan ürünü Squadron 42 ve bütçeyi şişiren ünlü isimlerden oluşan oyuncu kadrosu, ilk kez duyurulmasından neredeyse on beş yıl sonra nihayet bir çıkış tarihine kavuştu.",
-   "u": "https://www.rockpapershotgun.com/star-citizen-spinoff-squadron-42-and-its-budget-inflating-cast-of-famous-faces-finally-has-a-release-date-almost-a-decade-and-a-half-after-it-was-first-announced",
-   "s": "Rock Paper Shotgun",
-   "d": "2026-12-16T17:30:00.000Z",
-   "o": "Star Citizen spinoff Squadron 42 and its budget-inflating cast of famous faces finally has a release date, almost a decade and a half after it was first announced"
-  },
-  {
-   "t": "11 yıl sonra Star Citizen'ın yan ürünü Squadron 42'nin çıkış tarihi belli oldu ancak oyun, yaşını gizlemekte zorlanıyor.",
-   "u": "https://www.eurogamer.net/star-citizen-squadron-42-release-date-hollywood-actors",
+   "t": "Halo Studios liderliğin sarsılacağını düşündüğünden, Halo'nun yeni yöneticileri Methodical Games, yeni oyunun hikayesini yönetmesi için Bungie'nin 13 yıllık emektarını işe aldı",
+   "u": "https://www.eurogamer.net/halo-methodical-games-cj-cowan-veteran",
    "s": "Eurogamer",
-   "d": "2026-12-16T16:56:40.000Z",
-   "o": "11 years later, Star Citizen spin-off Squadron 42 gets a release date, but it's struggling to hide its age"
+   "d": "2026-12-17T13:16:30.000Z",
+   "o": "Methodical Games, the new Halo stewards, hire a Bungie veteran of 13 years to lead new game's story, as Halo Studios sees leadership shake-up"
   },
   {
-   "t": "Satın almasının ardından Suudi Kamu Yatırım Fonu, EA'yı Savvy Games Group bünyesinde birleştirerek Savvy Entertainment'ı oluşturuyor.",
-   "u": "https://www.rockpapershotgun.com/following-its-purchase-the-saudi-public-investment-fund-is-consolidating-ea-into-their-savvy-games-group-to-form-the-merged-savvy-entertainment",
+   "t": "Bungie arkadaşlarınızın koşmasını kolaylaştırmaya çalışırken Maraton'un başlangıç ​​sürümü gelecek yıl ücretsiz olacak",
+   "u": "https://www.rockpapershotgun.com/marathons-getting-a-free-starter-edition-next-year-as-bungie-continue-trying-to-make-it-easier-to-get-your-mates-into-running",
    "s": "Rock Paper Shotgun",
-   "d": "2026-12-16T16:45:20.000Z",
-   "o": "Following its purchase, the Saudi Public Investment Fund is consolidating EA into their Savvy Games Group to form the merged Savvy Entertainment"
+   "d": "2026-12-17T12:49:50.000Z",
+   "o": "Marathon's getting a free starter edition next year, as Bungie continue trying to make it easier to get your mates into running"
   },
   {
-   "t": "Demi and the Fractured Dream'in Zelda ile Jak and Daxter'ı ustalıkla harmanlayan yapısı, Şubat ayındaki çıkış tarihini daha da heyecan verici kılıyor.",
-   "u": "https://www.rockpapershotgun.com/demi-and-the-fractured-dreams-tightly-woven-mix-of-zelda-and-jak-and-daxter-makes-its-february-release-date-all-the-more-tantalising",
-   "s": "Rock Paper Shotgun",
-   "d": "2026-12-16T16:04:10.000Z",
-   "o": "Demi and the Fractured Dream's tightly woven mix of Zelda and Jak and Daxter makes its February release date all the more tantalising"
+   "t": "Sorun yalnızca siz değilsiniz; bazı Windows güncellemeleri bu ay %99'a ulaşıyor ve başarısız oluyor",
+   "u": "https://www.pcgamer.com/software/windows/its-not-just-you-some-windows-updates-are-getting-to-99-percent-and-failing-this-month/",
+   "s": "PC Gamer",
+   "d": "2026-12-17T12:43:33.000Z",
+   "o": "It’s not just you, some Windows updates are getting to 99% and failing this month"
   },
   {
-   "t": "Suudi Arabistan Kamu Yatırım Fonu, EA'nın Savvy Games Group ile birleşmesini doğruladı",
-   "u": "https://www.eurogamer.net/saudi-arabia-public-investment-fund-savvy-games-group-ea-merger",
+   "t": "Hinterland, The Long Dark 2'nin ilk oynanış görüntülerini yayınladı ve ateş yakmak o kadar karmaşık görünüyor ki kesinlikle donarak öleceğim",
+   "u": "https://www.pcgamer.com/games/survival-crafting/hinterland-just-released-the-first-gameplay-footage-of-the-long-dark-2-and-building-a-fire-looks-so-complicated-that-im-definitely-going-to-freeze-to-death/",
+   "s": "PC Gamer",
+   "d": "2026-12-17T12:41:30.000Z",
+   "o": "Hinterland just released the first gameplay footage of The Long Dark 2, and building a fire looks so complicated that I'm definitely going to freeze to death"
+  },
+  {
+   "t": "The Witcher 3'te küçümsenen CD Projekt Red, Iorveth'in hakkını veriyor ve onu The Witcher 4'te anahtar karakter haline getiriyor",
+   "u": "https://www.eurogamer.net/the-witcher-4-iorveth-returns-cd-projekt-red",
    "s": "Eurogamer",
-   "d": "2026-12-16T15:01:40.000Z",
-   "o": "Saudi Arabia's Public Investment Fund confirms EA merger with Savvy Games Group"
+   "d": "2026-12-17T12:39:30.000Z",
+   "o": "After being snubbed in The Witcher 3, CD Projekt Red is doing Iorveth justice and making him a key character in The Witcher 4"
   },
   {
-   "t": "Cranky Watermelon, bağımsız oyun stüdyoları House House ve Maddy Makes Games'ten esinlenerek BDS boykotuna destek amacıyla Boomerang Fu'yu Xbox mağazasından kaldırdı.",
-   "u": "https://www.rockpapershotgun.com/cranky-watermelon-removes-boomerang-fu-from-xbox-store-in-solidarity-with-bds-boycott-inspired-by-fellow-indie-studios-house-house-and-maddy-makes-games",
+   "t": "Microsoft, Edge'in uyku sekmeleri özelliği sayesinde 2026'da 17,5 trilyon MB bellek tasarrufu sağladığını söylüyor, sanırım bu da onu bir tür RAM krizi kahramanı yapıyor",
+   "u": "https://www.pcgamer.com/software/browsers/microsoft-says-edge-saved-17-5-trillion-mb-of-memory-in-2026-thanks-to-its-sleeping-tabs-feature-which-i-guess-makes-it-some-kind-of-ram-crisis-hero/",
+   "s": "PC Gamer",
+   "d": "2026-12-17T12:32:02.000Z",
+   "o": "Microsoft says Edge saved 17.5 trillion MB of memory in 2026 thanks to its sleeping tabs feature, which I guess makes it some kind of RAM crisis hero"
+  },
+  {
+   "t": "Long Dark 2'nin yeni atış sistemi çoğu hayatta kalma oyununun üstünde ve beni öldürecek olmasına rağmen ona zaten bayılıyorum",
+   "u": "https://www.rockpapershotgun.com/the-long-dark-2s-new-fire-system-is-a-cut-above-most-survival-games-and-i-already-adore-it-even-though-its-going-to-get-me-killed",
    "s": "Rock Paper Shotgun",
-   "d": "2026-12-16T14:00:00.000Z",
-   "o": "Cranky Watermelon removes Boomerang Fu from Xbox store in solidarity with BDS boycott, inspired by fellow indie studios House House and Maddy Makes Games"
+   "d": "2026-12-17T12:30:00.000Z",
+   "o": "The Long Dark 2's new fire system is a cut above most survival games, and I already adore it even though it's going to get me killed"
   },
   {
-   "t": "Grand Theft Auto 6 \"tuhaf Florida\" ile alay etmiyor; ona sevgi dolu bir saygı duruşu niteliğinde.",
-   "u": "https://www.eurogamer.net/grand-theft-auto-6-weird-florida-loving-homage",
+   "t": "2026'da hiçbir şey oyuna olan takdirimi Denshattack'ın tren akrobasisi kadar yeniden alevlendirmedi",
+   "u": "https://www.rockpapershotgun.com/nothing-in-2026-reignited-my-appreciation-for-play-like-the-train-acrobatics-of-denshattack",
+   "s": "Rock Paper Shotgun",
+   "d": "2026-12-17T12:00:10.000Z",
+   "o": "Nothing in 2026 reignited my appreciation for play like the train acrobatics of Denshattack"
+  },
+  {
+   "t": "Hardspace'de 160'tan fazla geliştirici: Shipbreaker yapımcıları Blackbird Interactive, stüdyonun \"çalışanların ilk idealleri\"ni \"sağlamlaştırmak ve korumak\" için sendikalaşıyor",
+   "u": "https://www.rockpapershotgun.com/over-160-devs-at-hardspace-shipbreaker-makers-blackbird-interactive-unionise-to-solidify-and-protect-the-studios-employee-first-ideals",
+   "s": "Rock Paper Shotgun",
+   "d": "2026-12-17T11:31:20.000Z",
+   "o": "Over 160 devs at Hardspace: Shipbreaker makers Blackbird Interactive unionise to \"solidify and protect\" the studio's \"employee first ideals\""
+  },
+  {
+   "t": "World of Warcraft: Forever'ın baskınları, oyuncuların büyük çoğunluğunun başa çıkamaması nedeniyle önemli ölçüde kolaylaştı",
+   "u": "https://www.eurogamer.net/world-of-warcraft-forever-raids-nerfed",
    "s": "Eurogamer",
-   "d": "2026-12-16T12:55:30.000Z",
-   "o": "Grand Theft Auto 6 is no mockery of \"weird Florida\" - it's a loving homage"
+   "d": "2026-12-17T10:38:40.000Z",
+   "o": "World of Warcraft: Forever's raids have been made significantly easier after the vast majority of players couldn't handle them"
+  },
+  {
+   "t": "Vampire Survivors, 2027 boyunca yeni şeyler almaya devam edeceği için aslında son güncellemesi olmayan Son Güncellemeyi duyurdu",
+   "u": "https://www.eurogamer.net/vampire-survivors-final-update-expansion-details",
+   "s": "Eurogamer",
+   "d": "2026-12-17T09:48:30.000Z",
+   "o": "Vampire Survivors announces Final Update that's not actually its final update because it's going to keep getting new stuff throughout 2027"
   }
  ]
 }
