@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-20T00:33:36.642Z",
+ "updated": "2026-12-21T00:56:14.155Z",
  "digest": "2026-12-20",
  "games": [
   {
-   "n": "1000xRESIST",
+   "n": "Graveyard Keeper",
    "s": "epic",
-   "img": "https://cdn1.epicgames.com/spt-assets/5c9efe4c33014823b7975b59edc59d5d/1000xresist-1igwe.jpg",
+   "img": "https://cdn1.epicgames.com/spt-assets/63b9c2996a694b0f8e0d5c6809437352/graveyard-keeper-1edcw.png",
    "o": 0,
    "p": 0,
    "cur": "TRY",
    "c": [],
-   "d": "1000xRESIST",
-   "e": "Bitiş: 20.12.2026",
-   "x": 1797782400000,
-   "u": "https://store.epicgames.com/tr/p/1000xresist-fd0537"
+   "d": "Graveyard Keeper",
+   "e": "Bitiş: 21.12.2026",
+   "x": 1797868800000,
+   "u": "https://store.epicgames.com/tr/p/graveyard-keeper-fa5116"
   },
   {
    "n": "Red Dead Redemption 2",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1174180/header.jpg",
-   "o": 3082.76,
-   "p": 770.3,
+   "o": 3082.61,
+   "p": 770.27,
    "cur": "TRY",
    "pu": 14.99,
    "c": [
@@ -38,8 +38,8 @@
    "n": "ELDEN RING",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1245620/header.jpg",
-   "o": 2055,
-   "p": 1335.57,
+   "o": 2054.9,
+   "p": 1335.51,
    "cur": "TRY",
    "pu": 25.99,
    "c": [
@@ -56,8 +56,8 @@
    "n": "Bodycam",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/2406770/header.jpg",
-   "o": 924.47,
-   "p": 693.22,
+   "o": 924.42,
+   "p": 693.19,
    "cur": "TRY",
    "pu": 13.49,
    "c": [
@@ -74,8 +74,8 @@
    "n": "Sons Of The Forest",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1326470/header.jpg",
-   "o": 770.3,
-   "p": 207.61,
+   "o": 770.27,
+   "p": 207.6,
    "cur": "TRY",
    "pu": 4.04,
    "c": [
@@ -93,8 +93,8 @@
    "n": "Baldur's Gate 3",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1086940/header.jpg",
-   "o": 1798.06,
-   "p": 1168.56,
+   "o": 1797.98,
+   "p": 1168.5,
    "cur": "TRY",
    "pu": 22.74,
    "c": [
@@ -109,29 +109,28 @@
    "u": "https://store.steampowered.com/app/1086940"
   },
   {
-   "n": "Grand Theft Auto V Enhanced",
+   "n": "Forza Horizon 6",
    "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3240220/header.jpg",
-   "o": 1541.12,
-   "p": 770.3,
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2483190/header.jpg",
+   "o": 2517.37,
+   "p": 1887.9,
    "cur": "TRY",
-   "pu": 14.99,
+   "pu": 36.74,
    "c": [
     "coop",
-    "aksiyon",
-    "macera"
+    "simülasyon"
    ],
-   "d": "Eğlence dünyasının gişe rekortmenleri Grand Theft Auto V ve Grand Theft Auto Online'ı deneyimleyin. Şimdi çarpıcı görseller, daha hızlı yükleme ve...",
+   "d": "Gerçek dünyadan 550’nin üzerinde araç ile Japonya’nın nefes kesici manzaralarını keşfet ve Forza Horizon’ın şimdiye kadarki en büyük açık dünya sürüş…",
    "x": 1799085600000,
    "e": "Bitiş: 04.01.2027",
-   "u": "https://store.steampowered.com/app/3240220"
+   "u": "https://store.steampowered.com/app/2483190"
   },
   {
    "n": "Football Manager 27",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/4530370/header.jpg",
-   "o": 2568.88,
-   "p": 2055,
+   "o": 2568.76,
+   "p": 2054.9,
    "cur": "TRY",
    "pu": 39.99,
    "c": [
@@ -145,28 +144,11 @@
    "u": "https://store.steampowered.com/app/4530370"
   },
   {
-   "n": "007 First Light",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3768760/header.jpg",
-   "o": 2055,
-   "p": 1027.24,
-   "cur": "TRY",
-   "pu": 19.99,
-   "c": [
-    "aksiyon",
-    "macera"
-   ],
-   "d": "Kod adını kazan. 007 First Light, IO Interactive tarafından geliştirilmiş heyecan dolu bir casusluk aksiyon-macera oyunudur. MI6 eğitim programına yeni…",
-   "x": 1799085600000,
-   "e": "Bitiş: 04.01.2027",
-   "u": "https://store.steampowered.com/app/3768760"
-  },
-  {
    "n": "Dying Light 2: Reloaded Edition",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/129576/header.jpg",
-   "o": 2055,
-   "p": 205.04,
+   "o": 2054.9,
+   "p": 205.03,
    "cur": "TRY",
    "pu": 3.99,
    "c": [],
@@ -176,11 +158,29 @@
    "u": "https://store.steampowered.com/app/129576"
   },
   {
+   "n": "Grand Theft Auto V Enhanced",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3240220/header.jpg",
+   "o": 1541.05,
+   "p": 770.27,
+   "cur": "TRY",
+   "pu": 14.99,
+   "c": [
+    "coop",
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Eğlence dünyasının gişe rekortmenleri Grand Theft Auto V ve Grand Theft Auto Online'ı deneyimleyin. Şimdi çarpıcı görseller, daha hızlı yükleme ve...",
+   "x": 1799085600000,
+   "e": "Bitiş: 04.01.2027",
+   "u": "https://store.steampowered.com/app/3240220"
+  },
+  {
    "n": "Dressmaker",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/4019220/header.jpg",
-   "o": 439.37,
-   "p": 351.49,
+   "o": 439.35,
+   "p": 351.48,
    "cur": "TRY",
    "pu": 6.84,
    "c": [
@@ -194,7 +194,7 @@
    "n": "A Short Hike",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1055540/header.jpg",
-   "o": 229.84,
+   "o": 229.83,
    "p": 126.41,
    "cur": "TRY",
    "pu": 2.46,
@@ -226,8 +226,8 @@
    "n": "Creature Kitchen",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/3097300/header.jpg",
-   "o": 230.6,
-   "p": 184.48,
+   "o": 230.59,
+   "p": 184.47,
    "cur": "TRY",
    "pu": 3.59,
    "c": [
@@ -241,7 +241,7 @@
    "n": "TOEM: A Photo Adventure",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1307580/header.jpg",
-   "o": 534.43,
+   "o": 534.41,
    "p": 53.44,
    "cur": "TRY",
    "pu": 1.04,
@@ -256,8 +256,8 @@
    "n": "Endacopia",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/2684630/header.jpg",
-   "o": 476.88,
-   "p": 357.66,
+   "o": 476.86,
+   "p": 357.64,
    "cur": "TRY",
    "pu": 6.96,
    "c": [
@@ -273,8 +273,8 @@
    "n": "Öoo",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/2721890/header.jpg",
-   "o": 297.32,
-   "p": 208.12,
+   "o": 297.3,
+   "p": 208.11,
    "cur": "TRY",
    "pu": 4.05,
    "c": [
@@ -290,8 +290,8 @@
    "n": "Patrick's Parabox",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1260520/header.jpg",
-   "o": 538.84,
-   "p": 377.19,
+   "o": 538.81,
+   "p": 377.17,
    "cur": "TRY",
    "pu": 7.34,
    "c": [
@@ -306,8 +306,8 @@
    "n": "Strange Jigsaws",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/2702170/header.jpg",
-   "o": 153.52,
-   "p": 122.82,
+   "o": 153.51,
+   "p": 122.81,
    "cur": "TRY",
    "pu": 2.39,
    "c": [
@@ -321,7 +321,7 @@
    "n": "Kabuto Park",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/3376990/header.jpg",
-   "o": 153.43,
+   "o": 153.42,
    "p": 107.4,
    "cur": "TRY",
    "pu": 2.09,
@@ -337,8 +337,8 @@
    "n": "A Castle Full of Cats",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/2070550/header.jpg",
-   "o": 123.33,
-   "p": 61.67,
+   "o": 123.32,
+   "p": 61.66,
    "cur": "TRY",
    "pu": 1.2,
    "c": [
@@ -352,8 +352,8 @@
    "n": "The Mermaid Mask",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1696770/header.jpg",
-   "o": 564.62,
-   "p": 451.7,
+   "o": 564.6,
+   "p": 451.68,
    "cur": "TRY",
    "pu": 8.79,
    "c": [
@@ -367,8 +367,8 @@
    "n": "でびるコネクショん",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/3054820/header.jpg",
-   "o": 513.31,
-   "p": 461.98,
+   "o": 513.28,
+   "p": 461.95,
    "cur": "TRY",
    "pu": 8.99,
    "c": [
@@ -382,7 +382,7 @@
    "n": "A Tower Full of Cats",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/2179170/header.jpg",
-   "o": 179.86,
+   "o": 179.85,
    "p": 107.91,
    "cur": "TRY",
    "pu": 2.1,
@@ -398,7 +398,7 @@
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/4585340/header.jpg",
    "o": 112.41,
-   "p": 89.93,
+   "p": 89.92,
    "cur": "TRY",
    "pu": 1.75,
    "c": [],
@@ -410,8 +410,8 @@
    "n": "Aventura Copilului Albastru și Urât",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1530140/header.jpg",
-   "o": 102.01,
-   "p": 68.35,
+   "o": 102,
+   "p": 68.34,
    "cur": "TRY",
    "pu": 1.33,
    "c": [
@@ -425,8 +425,8 @@
    "n": "Smushi Come Home",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1740300/header.jpg",
-   "o": 538.29,
-   "p": 215.32,
+   "o": 538.26,
+   "p": 215.3,
    "cur": "TRY",
    "pu": 4.19,
    "c": [
@@ -441,7 +441,7 @@
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1035990/header.jpg",
    "o": 71.94,
-   "p": 53.96,
+   "p": 53.95,
    "cur": "TRY",
    "pu": 1.05,
    "c": [],
@@ -453,8 +453,8 @@
    "n": "Funi Raccoon Game",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/3599690/header.jpg",
-   "o": 338.52,
-   "p": 270.81,
+   "o": 338.5,
+   "p": 270.8,
    "cur": "TRY",
    "pu": 5.27,
    "c": [
@@ -469,8 +469,8 @@
    "n": "Mesmalie",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/3534790/header.jpg",
-   "o": 297.36,
-   "p": 223.02,
+   "o": 297.35,
+   "p": 223.01,
    "cur": "TRY",
    "pu": 4.34,
    "c": [
@@ -484,8 +484,8 @@
    "n": "Pronoun Palace",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/3618850/header.jpg",
-   "o": 564.7,
-   "p": 508.23,
+   "o": 564.67,
+   "p": 508.2,
    "cur": "TRY",
    "pu": 9.89,
    "c": [],
@@ -497,8 +497,8 @@
    "n": "Milki Delivery",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/4259360/header.jpg",
-   "o": 256.3,
-   "p": 205.04,
+   "o": 256.28,
+   "p": 205.03,
    "cur": "TRY",
    "pu": 3.99,
    "c": [
@@ -529,7 +529,7 @@
    "n": "Moonleap",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/2166050/header.jpg",
-   "o": 254.88,
+   "o": 254.87,
    "p": 63.72,
    "cur": "TRY",
    "pu": 1.24,
@@ -546,8 +546,8 @@
    "n": "Funeral for the Sun",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/4088360/header.jpg",
-   "o": 641.71,
-   "p": 513.36,
+   "o": 641.68,
+   "p": 513.34,
    "cur": "TRY",
    "pu": 9.99,
    "c": [
@@ -558,29 +558,11 @@
    "u": "https://store.steampowered.com/app/4088360"
   },
   {
-   "n": "BRAZILIAN DRUG DEALER BEFORE 4: DEMONS FROM THE PORTAL TO HELL I OPENED ARE STILL IN THE FAVELA AND NOW I HAVE TO SAVE MAMADAS FROM RONALDO",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/4241920/header.jpg",
-   "o": 168.55,
-   "p": 126.41,
-   "cur": "TRY",
-   "pu": 2.46,
-   "c": [
-    "coop",
-    "aksiyon",
-    "macera",
-    "simülasyon"
-   ],
-   "d": "ID TECH 2 MOTORUYLA GELİŞTİRİLEN BREZİLYA YAPIMI BOOMER SHOOTER SERİSİNE AİT BİR BAĞIMSIZ DEVAM OYUNU! VUR, SIÇRA, ÇİFT ZIPLA ve DEPAR AT! RİO DE JANEİRO’YA,…",
-   "e": "",
-   "u": "https://store.steampowered.com/app/4241920"
-  },
-  {
    "n": "Flowers -Le volume sur ete-",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/858940/header.jpg",
-   "o": 1026.9,
-   "p": 616.14,
+   "o": 1026.85,
+   "p": 616.11,
    "cur": "TRY",
    "pu": 11.99,
    "c": [
@@ -594,7 +576,7 @@
    "n": "Tukoni: Orman Bakıcıları",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/2933200/header.jpg",
-   "o": 256.21,
+   "o": 256.19,
    "p": 179.34,
    "cur": "TRY",
    "pu": 3.49,
@@ -611,7 +593,7 @@
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1422650/header.jpg",
    "o": 101.63,
-   "p": 45.74,
+   "p": 45.73,
    "cur": "TRY",
    "pu": 0.89,
    "c": [
@@ -625,8 +607,8 @@
    "n": "Seal World",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1684410/header.jpg",
-   "o": 153.52,
-   "p": 122.82,
+   "o": 153.51,
+   "p": 122.81,
    "cur": "TRY",
    "pu": 2.39,
    "c": [],
@@ -638,8 +620,8 @@
    "n": "永恒与星辰与日常",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/4169820/header.jpg",
-   "o": 168.94,
-   "p": 135.15,
+   "o": 168.93,
+   "p": 135.14,
    "cur": "TRY",
    "pu": 2.63,
    "c": [
@@ -653,8 +635,8 @@
    "n": "シューターズ レディ！",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/3247500/header.jpg",
-   "o": 153.14,
-   "p": 76.57,
+   "o": 153.13,
+   "p": 76.56,
    "cur": "TRY",
    "pu": 1.49,
    "c": [
@@ -684,8 +666,8 @@
    "n": "Tall Trails",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/2393760/header.jpg",
-   "o": 297.26,
-   "p": 193.22,
+   "o": 297.24,
+   "p": 193.21,
    "cur": "TRY",
    "pu": 3.76,
    "c": [
@@ -700,8 +682,8 @@
    "n": "Platypus Reclayed",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/2912430/header.jpg",
-   "o": 410.08,
-   "p": 205.04,
+   "o": 410.06,
+   "p": 205.03,
    "cur": "TRY",
    "pu": 3.99,
    "c": [
@@ -716,8 +698,8 @@
    "n": "Usagi Shima: Bunny Island",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/3144010/header.jpg",
-   "o": 256.3,
-   "p": 205.04,
+   "o": 256.28,
+   "p": 205.03,
    "cur": "TRY",
    "pu": 3.99,
    "c": [
@@ -728,11 +710,26 @@
    "u": "https://store.steampowered.com/app/3144010"
   },
   {
+   "n": "As Long As You're Here",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3309750/header.jpg",
+   "o": 296.89,
+   "p": 133.6,
+   "cur": "TRY",
+   "pu": 2.6,
+   "c": [
+    "macera"
+   ],
+   "d": "Ya tüm anılarınızı kaybetseniz? Alzheimer hastası bir kadının gözünden izlenen duygusal bir aile dramı. Annie'nin hayatı yavaş yavaş çözülürken…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/3309750"
+  },
+  {
    "n": "A World of Keflings",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/3238580/header.jpg",
-   "o": 338.59,
-   "p": 304.73,
+   "o": 338.57,
+   "p": 304.72,
    "cur": "TRY",
    "pu": 5.93,
    "c": [
@@ -745,26 +742,11 @@
    "u": "https://store.steampowered.com/app/3238580"
   },
   {
-   "n": "As Long As You're Here",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3309750/header.jpg",
-   "o": 296.91,
-   "p": 133.61,
-   "cur": "TRY",
-   "pu": 2.6,
-   "c": [
-    "macera"
-   ],
-   "d": "Ya tüm anılarınızı kaybetseniz? Alzheimer hastası bir kadının gözünden izlenen duygusal bir aile dramı. Annie'nin hayatı yavaş yavaş çözülürken…",
-   "e": "",
-   "u": "https://store.steampowered.com/app/3309750"
-  },
-  {
    "n": "LOK Digital",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/2207440/header.jpg",
-   "o": 410.25,
-   "p": 246.15,
+   "o": 410.23,
+   "p": 246.14,
    "cur": "TRY",
    "pu": 4.79,
    "c": [
@@ -778,8 +760,8 @@
    "n": "Sam & Max: Beyond Time and Space",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1747050/header.jpg",
-   "o": 564.12,
-   "p": 253.86,
+   "o": 564.1,
+   "p": 253.84,
    "cur": "TRY",
    "pu": 4.94,
    "c": [
@@ -793,8 +775,8 @@
    "n": "Stardew Valley",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/413150/header.jpg",
-   "o": 307.47,
-   "p": 184.48,
+   "o": 307.46,
+   "p": 184.47,
    "cur": "TRY",
    "pu": 3.59,
    "c": [
@@ -809,7 +791,7 @@
    "n": "Portal 2",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/620/header.jpg",
-   "o": 367.42,
+   "o": 367.41,
    "p": 73.48,
    "cur": "TRY",
    "pu": 1.43,
@@ -827,7 +809,7 @@
    "n": "Vampire Survivors",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1794680/header.jpg",
-   "o": 178.83,
+   "o": 178.82,
    "p": 134.12,
    "cur": "TRY",
    "pu": 2.61,
@@ -844,7 +826,7 @@
    "n": "Portal",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/400/header.jpg",
-   "o": 367.42,
+   "o": 367.41,
    "p": 73.48,
    "cur": "TRY",
    "pu": 1.43,
@@ -859,8 +841,8 @@
    "n": "Slime Rancher",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/433340/header.jpg",
-   "o": 457.35,
-   "p": 45.74,
+   "o": 457.33,
+   "p": 45.73,
    "cur": "TRY",
    "pu": 0.89,
    "c": [
@@ -873,27 +855,11 @@
    "u": "https://store.steampowered.com/app/433340"
   },
   {
-   "n": "DELTARUNE",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1671210/header.jpg",
-   "o": 641.71,
-   "p": 513.36,
-   "cur": "TRY",
-   "pu": 9.99,
-   "c": [
-    "hikaye",
-    "aksiyon"
-   ],
-   "d": "UNDERTALE'in paralel hikâyesine dalın! Sevilen karakterlerle birlikte gizemli bir dünyayı keşfederken aksiyon dolu savaşlarda savaşın veya düşmanlarınızı esir alın…",
-   "e": "",
-   "u": "https://store.steampowered.com/app/1671210"
-  },
-  {
    "n": "Half-Life: Alyx",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/546560/header.jpg",
-   "o": 1642.36,
-   "p": 410.59,
+   "o": 1642.28,
+   "p": 410.57,
    "cur": "TRY",
    "pu": 7.99,
    "c": [
@@ -905,11 +871,27 @@
    "u": "https://store.steampowered.com/app/546560"
   },
   {
+   "n": "DELTARUNE",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1671210/header.jpg",
+   "o": 641.68,
+   "p": 513.34,
+   "cur": "TRY",
+   "pu": 9.99,
+   "c": [
+    "hikaye",
+    "aksiyon"
+   ],
+   "d": "UNDERTALE'in paralel hikâyesine dalın! Sevilen karakterlerle birlikte gizemli bir dünyayı keşfederken aksiyon dolu savaşlarda savaşın veya düşmanlarınızı esir alın…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1671210"
+  },
+  {
    "n": "Pizza Tower",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/2231450/header.jpg",
-   "o": 538.54,
-   "p": 269.27,
+   "o": 538.52,
+   "p": 269.26,
    "cur": "TRY",
    "pu": 5.24,
    "c": [
@@ -924,8 +906,8 @@
    "n": "OneShot",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/420530/header.jpg",
-   "o": 296.76,
-   "p": 118.71,
+   "o": 296.75,
+   "p": 118.7,
    "cur": "TRY",
    "pu": 2.31,
    "c": [
@@ -940,7 +922,7 @@
    "n": "The Henry Stickmin Collection",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1089980/header.jpg",
-   "o": 358.43,
+   "o": 358.41,
    "p": 143.37,
    "cur": "TRY",
    "pu": 2.79,
@@ -950,15 +932,114 @@
    "d": "Başarısız olmanın başarılı olmaktan daha eğlenceli olduğu bir \"kendi yolunu seç\" oyunu.",
    "e": "",
    "u": "https://store.steampowered.com/app/1089980"
+  },
+  {
+   "n": "Senren＊Banka",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1144400/header.jpg",
+   "o": 1797.48,
+   "p": 916.72,
+   "cur": "TRY",
+   "pu": 17.84,
+   "c": [
+    "macera"
+   ],
+   "d": "Senren＊Banka, romantik görsel romanlar geliştiren Japon şirketi Yuzusoft tarafından üretilen Japon tarzı bir görsel romandır. Bu oyun, Yuzusoft'un 10. yıl dönümünü kutlamak için yapılmıştır. Oyun…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1144400"
   }
  ],
  "news": [
   {
-   "t": "Ken Levine, BioShock'un yeniden yapımında \"anlamlı bir şekilde yer almadığını\" ancak \"oyunu denemek için sabırsızlandığını\" söylüyor",
-   "u": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/",
+   "t": "Witcher 4'ün yönetmeni, Ciri'nin yeni karakter Zayin ile birlikte savaştığı sahnenin \"bir vaat\" içerdiğini söylüyor: \"Birlikte çalıştığımız insanlarda biraz ışık ve umut var.\"",
+   "u": "https://www.pcgamer.com/games/the-witcher/witcher-4-director-says-there-is-a-promise-to-the-shot-of-ciri-fighting-alongside-newcomer-zayin-there-is-some-light-and-hope-in-the-people-that-we-are-coping-with/",
    "s": "PC Gamer",
-   "d": "2026-12-20T00:19:38.000Z",
-   "o": "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'"
+   "d": "2026-12-20T22:13:44.000Z",
+   "o": "Witcher 4 director says there is 'a promise' to the shot of Ciri fighting alongside newcomer Zayin: 'There is some light and hope in the people that we are coping with'"
+  },
+  {
+   "t": "Hooded Horse yöneticileri, bir niş türdeki herhangi bir başarının herkese yardımcı olduğunu söylüyor: \"Diğer şirketleri gerçekten rakip olarak görmüyoruz\"",
+   "u": "https://www.pcgamer.com/games/strategy/hooded-horse-execs-say-any-success-for-a-niche-genre-helps-everyone-we-dont-really-see-other-companies-as-rivals/",
+   "s": "PC Gamer",
+   "d": "2026-12-20T21:27:12.000Z",
+   "o": "Hooded Horse execs say any success for a niche genre helps everyone: 'We don't really see other companies as rivals'"
+  },
+  {
+   "t": "Pearl Abyss'in yaratık toplama temalı GTA'ya benzeyen oyunu, 5 yıl sonra yeniden ortaya çıkarak 2028'de çıkacağını doğruladı.",
+   "u": "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window/",
+   "s": "PC Gamer",
+   "d": "2026-12-20T20:41:10.000Z",
+   "o": "The Pearl Abyss game that looks like a creature collecting GTA re-emerges after 5 years to confirm a 2028 release window"
+  },
+  {
+   "t": "The Witcher 4'ün yönetmeni, son fragmanında yeni Lynx Okulu hakkında ipuçları olduğunu ve bunları fark etmek için bile fragmanı \"20 kez\" izlemeniz gerektiğini söylüyor.",
+   "u": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/",
+   "s": "PC Gamer",
+   "d": "2026-12-20T19:59:36.000Z",
+   "o": "The Witcher 4's director says there are clues about the new Lynx School in its latest trailer you'd have to watch '20 times' to even notice"
+  },
+  {
+   "t": "The Witcher incelemesi (2007)",
+   "u": "https://www.pcgamer.com/games/the-witcher/the-witcher-review-2007/",
+   "s": "PC Gamer",
+   "d": "2026-12-20T18:00:00.000Z",
+   "o": "The Witcher review (2007)"
+  },
+  {
+   "t": "Witch Beam'den Wren Brier, Unpacking'in yürek parçalayan erkek arkadaş seviyesinin arkasındaki tasarımı anlatıyor: \"Bu kadar pislik biri olması amaçlanmamıştı ama oyun tasarımı bunu gerektirdi.\"",
+   "u": "https://www.pcgamer.com/gaming-industry/witch-beams-wren-brier-discusses-the-design-behind-unpackings-heartbreaking-boyfriend-level-he-wasnt-meant-to-be-this-much-of-a-jerk-but-game-design-necessitated-it/",
+   "s": "PC Gamer",
+   "d": "2026-12-20T18:00:00.000Z",
+   "o": "Witch Beam's Wren Brier discusses the design behind Unpacking's heartbreaking boyfriend level: 'He wasn't meant to be this much of a jerk, but game design necessitated it'"
+  },
+  {
+   "t": "Oyuncular eski oyunlara bağlı kaldığı için 2026'da Steam'de geçirilen oyun süresinin yalnızca yüzde 10'u yeni çıkan oyunlara ayrıldı.",
+   "u": "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
+   "s": "Eurogamer",
+   "d": "2026-12-20T17:18:10.000Z",
+   "o": "Just 10 percent of Steam playtime in 2026 went to new releases, as players stick with older games"
+  },
+  {
+   "t": "Megabonk'un geliştiricisi Vedinad, baştan beri YouTuber Dani'ydi ve bunu izleyici kitlesi olmadan da yapabileceğini kanıtlamak için viral bir hit yarattı.",
+   "u": "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal",
+   "s": "Eurogamer",
+   "d": "2026-12-20T15:22:40.000Z",
+   "o": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience"
+  },
+  {
+   "t": "Tim Sweeney, eski bir Epic yöneticisinin eleştirmenleri \"düşük IQ'lu kalabalık\" olarak adlandırmasının ardından Kotaku'nun yapay zekâ tavsiyesinin geliştiricileri \"mahvedeceği\"ni söylüyor",
+   "u": "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq",
+   "s": "Eurogamer",
+   "d": "2026-12-20T13:56:10.000Z",
+   "o": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\""
+  },
+  {
+   "t": "İki kişilik bağımsız oyun Queen's Domain, iki aydan kısa bir sürede 500.000 kopya sattı",
+   "u": "https://www.eurogamer.net/queens-domain-500000-copies-sold",
+   "s": "Eurogamer",
+   "d": "2026-12-20T12:31:00.000Z",
+   "o": "Two-person indie hit Queen's Domain sells 500,000 copies in less than two months"
+  },
+  {
+   "t": "Hitman'den alınan ilhamlar yardımcı oldu ancak 0007 First Light, tamamen Bond'a ait bir casusluk hikâyesiydi.",
+   "u": "https://www.rockpapershotgun.com/the-hitman-influences-helped-but-007-first-light-was-a-spy-story-all-of-bonds-own",
+   "s": "Rock Paper Shotgun",
+   "d": "2026-12-20T12:00:00.000Z",
+   "o": "The Hitman influences helped, but 007 First Light was a spy story all of Bond's own"
+  },
+  {
+   "t": "Like a Dragon'ın patronu, hayranları üzdüğü için \"gerçekten üzgün\" olduğunu ancak serinin \"yetişkin erkekler\" için oyun yapmaya devam edeceğini söylüyor.",
+   "u": "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
+   "s": "Eurogamer",
+   "d": "2026-12-20T11:57:30.000Z",
+   "o": "Like a Dragon boss says he's \"truly sorry\" for upsetting fans, but the series will keep making games for \"grown men\""
+  },
+  {
+   "t": "Pazar Gazeteleri",
+   "u": "https://www.rockpapershotgun.com/the-sunday-papers-841",
+   "s": "Rock Paper Shotgun",
+   "d": "2026-12-20T10:00:00.000Z",
+   "o": "The Sunday Papers"
   },
   {
    "t": "Vampire Party, Vampire Survivors'ın en son yan ürünü ve görünüşe göre Konami'nin muhtemelen adını bile duymadığınız bir PS1 parti oyununa saygı duruşu niteliğinde.",
@@ -968,39 +1049,11 @@
    "o": "Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all things, an homage to a PS1 party game from Konami you probably haven't heard of"
   },
   {
-   "t": "Halo dizisi ve Warcraft filmi hiçbir yere varamadı, bu yüzden Xbox bunun yerine bir Halo filmi ve Warcraft dizisi duyurdu",
-   "u": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/",
-   "s": "PC Gamer",
-   "d": "2026-12-19T22:50:57.000Z",
-   "o": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead"
-  },
-  {
-   "t": "Persona 4 Revival'ın yeni grafikleri, oldukça yüksek donanım gereksinimleri ile birlikte geliyor",
-   "u": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/",
-   "s": "PC Gamer",
-   "d": "2026-12-19T22:41:42.000Z",
-   "o": "Persona 4 Revival's new graphics come with some beefy recommended hardware"
-  },
-  {
-   "t": "The Witcher 4'ün oyun yönetmeni hâlâ BioWare'in ölümünün yasını tutuyor: \"Bu benim ve sektör için büyük bir kayıp\"",
-   "u": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-is-still-grieving-the-death-of-bioware-its-a-big-loss-to-me-and-to-the-industry/",
-   "s": "PC Gamer",
-   "d": "2026-12-19T22:41:17.000Z",
-   "o": "The Witcher 4's game director is still grieving the death of BioWare: 'It's a big loss to me and to the industry'"
-  },
-  {
    "t": "Coinflict'te hayatınız kelimenin tam anlamıyla paranızdır. Bu oyun, cüzdanınızın içeriğine her şeyinizi yatırmanızla ilgili rekabetçi bir Pokémon esintili roguelite RPG'dir.",
    "u": "https://www.rockpapershotgun.com/your-life-is-literally-your-money-in-coinflict-a-competitive-pokemon-influenced-roguelite-rpg-about-betting-it-all-on-the-contents-of-your-wallet",
    "s": "Rock Paper Shotgun",
    "d": "2026-12-19T21:33:00.000Z",
    "o": "Your life is literally your money in Coinflict, a competitive Pokemon influenced roguelite RPG about betting it all on the contents of your wallet"
-  },
-  {
-   "t": "Guild Wars 3, son oynanabilir ırkı açıkladı: \"Guild Wars 1 ve 2 döneminden çok önce\" sona eren \"hüzünlü\" bir geçmişe sahip parlayan elfler",
-   "u": "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/",
-   "s": "PC Gamer",
-   "d": "2026-12-19T20:09:16.000Z",
-   "o": "Guild Wars 3 reveals final playable race: glowing elves with a 'sorrowful' history that ended 'well before the age of Guild Wars 1 and 2'"
   },
   {
    "t": "Moonblade: The Goddess of the Abyss, 20.000 yıldır kapalı olan bir kapının ardında gizlenen içi boş bir dünyada geçen, 3DS tarzı bir metroidvania oyunudur.",
@@ -1010,13 +1063,6 @@
    "o": "Moonblade: The Goddess of the Abyss is a 3DS-looking metroidvania set in a hollowed out earth hidden behind a door that's been closed for 20,000 years"
   },
   {
-   "t": "The Witcher 4'te de yine harika yan görevler olacak: \"Bu, insanların oyunlarımızda gerçekten sevdiği bir şey\"",
-   "u": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games/",
-   "s": "PC Gamer",
-   "d": "2026-12-19T18:43:29.000Z",
-   "o": "The Witcher 4 is still all about cool sidequests: 'This is something that people really like in our games'"
-  },
-  {
    "t": "Raft'ın ilk genişletmesi The Deep, talasofobik bir kabus gibi görünüyor ve batık şehirlere merakı olanlar için mükemmel bir seçim.",
    "u": "https://www.rockpapershotgun.com/rafts-first-expansion-the-deep-looks-like-a-thalassophobic-nightmare-and-perfect-for-those-with-a-penchant-for-sunken-cities",
    "s": "Rock Paper Shotgun",
@@ -1024,60 +1070,11 @@
    "o": "Raft's first expansion The Deep looks like a thalassophobic nightmare and perfect for those with a penchant for sunken cities"
   },
   {
-   "t": "Valve, hâlâ yapay zekâdan kaynaklanıyor olabileceğini söylemedikleri devam eden iş yığını sorununu gerekçe göstererek kendi Steam Next Fest tarzı etkinliklerini düzenlemek isteyen geliştiricilere hayır diyor.",
-   "u": "https://www.rockpapershotgun.com/valve-say-no-to-devs-wanting-to-set-up-their-own-steam-next-fest-style-events-citing-their-ongoing-backlog-problem-they-wont-say-is-probably-due-to-ai-still",
-   "s": "Rock Paper Shotgun",
-   "d": "2026-12-19T16:52:00.000Z",
-   "o": "Valve say no to devs wanting to set up their own Steam Next Fest style events citing their ongoing backlog problem they won't say is probably due to AI still"
-  },
-  {
    "t": "BioShock'un yeniden yapımı, Game Awards'ta tanıtılmasından sonra bir haftadan kısa bir süre içinde 1 milyon istek listesine eklendi",
    "u": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
    "s": "Eurogamer",
    "d": "2026-12-19T16:31:10.000Z",
    "o": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal"
-  },
-  {
-   "t": "Call of Duty: Modern Warfare 4, tam DMZ modu dâhil olmak üzere bu hafta sonu ücretsiz oynanabilecek",
-   "u": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
-   "s": "Eurogamer",
-   "d": "2026-12-19T15:20:50.000Z",
-   "o": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode"
-  },
-  {
-   "t": "Halo nihayet bir filme kavuşuyor ve Xbox, Skydance anlaşmasını genişletirken Fallout'un yapımcıları bir Warcraft dizisi yapıyor.",
-   "u": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
-   "s": "Eurogamer",
-   "d": "2026-12-19T13:02:40.000Z",
-   "o": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal"
-  },
-  {
-   "t": "Bir Outlast filmi yine yapım aşamasında",
-   "u": "https://www.eurogamer.net/outlast-movie-neon-jt-petty",
-   "s": "Eurogamer",
-   "d": "2026-12-19T12:05:00.000Z",
-   "o": "An Outlast movie is once again in the works"
-  },
-  {
-   "t": "Marathon'un cesur tasarımı ve hikâyesi, Bungie'nin efsanevi silahlı çatışma mekaniğini bile gölgede bırakıyor.",
-   "u": "https://www.rockpapershotgun.com/marathons-bold-design-and-lore-outshines-even-bungies-legendary-gunplay",
-   "s": "Rock Paper Shotgun",
-   "d": "2026-12-19T12:00:00.000Z",
-   "o": "Marathon's bold design and lore outshines even Bungie's legendary gunplay"
-  },
-  {
-   "t": "RGG Studio'nun patronu, Like a Dragon'ın büyüyen kadın hayran kitlesinin ortadan kalkmasının \"iyi\" olacağını söylüyor",
-   "u": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
-   "s": "Eurogamer",
-   "d": "2026-12-19T11:33:50.000Z",
-   "o": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared"
-  },
-  {
-   "t": "Oynadığımız oyunlar - \"Konuşan kurbağaları sevdim\"",
-   "u": "https://www.eurogamer.net/what-weve-been-playing-i-liked-the-talking-frogs",
-   "s": "Eurogamer",
-   "d": "2026-12-19T10:39:10.000Z",
-   "o": "What we've been playing - \"I liked the talking frogs\""
   }
  ]
 }
