@@ -1,37 +1,19 @@
 {
- "updated": "2026-12-24T00:43:31.477Z",
+ "updated": "2026-12-24T16:14:54.418Z",
  "digest": "2026-12-20",
  "games": [
   {
-   "n": "Fortune Seller",
+   "n": "Sea of Stars: Sunset Edition",
    "s": "epic",
-   "img": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg",
+   "img": "https://cdn1.epicgames.com/spt-assets/97b217e3fcfc497b8b465e415e100e91/sea-of-stars-sunset-edition-e1dt5.jpg",
    "o": 0,
    "p": 0,
    "cur": "TRY",
    "c": [],
-   "d": "Fortune Seller",
-   "e": "Bitiş: 24.12.2026",
-   "x": 1798128000000,
-   "u": "https://store.epicgames.com/tr/p/fortune-seller-218103"
-  },
-  {
-   "n": "ELDEN RING",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1245620/header.jpg",
-   "o": 2062.75,
-   "p": 1340.61,
-   "cur": "TRY",
-   "pu": 25.99,
-   "c": [
-    "coop",
-    "aksiyon",
-    "rpg"
-   ],
-   "d": "YENİ FANTASTİK AKSİYON ROL YAPMA OYUNU. Tarnished, yüksel ve zarafetin seni yönlendirmesine izin ver. Elden Ring'in gücünü kullan ve Lands Between'de bir Elden…",
-   "x": 1799085600000,
-   "e": "Bitiş: 04.01.2027",
-   "u": "https://store.steampowered.com/app/1245620"
+   "d": "Sea of Stars: Sunset Edition",
+   "e": "Bitiş: 25.12.2026",
+   "x": 1798214400000,
+   "u": "https://store.epicgames.com/tr/p/sea-of-stars-sunset-edition-c9cf97"
   },
   {
    "n": "Red Dead Redemption 2",
@@ -53,58 +35,22 @@
    "u": "https://store.steampowered.com/app/1174180"
   },
   {
-   "n": "Football Manager 27",
+   "n": "ELDEN RING",
    "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/4530370/header.jpg",
-   "o": 2578.57,
-   "p": 2062.75,
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1245620/header.jpg",
+   "o": 2062.75,
+   "p": 1340.61,
    "cur": "TRY",
-   "pu": 39.99,
-   "c": [
-    "rpg",
-    "simülasyon",
-    "strateji"
-   ],
-   "d": "Kulübünüzü seçin. Kadronuzu şekillendirin. Dünyanın en iyi futbol kulüplerinin menajeri olarak taktikleri belirleyin. Strateji ile RPG’yi harmanlayan, spor…",
-   "x": 1799085600000,
-   "e": "Bitiş: 04.01.2027",
-   "u": "https://store.steampowered.com/app/4530370"
-  },
-  {
-   "n": "Resident Evil Requiem",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3764200/header.jpg",
-   "o": 2707.53,
-   "p": 1542.81,
-   "cur": "TRY",
-   "pu": 29.91,
-   "c": [
-    "aksiyon",
-    "macera"
-   ],
-   "d": "Ölüler için ağıt, yaşayanlar için kâbus. Tüylerini diken diken edecek, yürekleri hoplatan bir deneyimde ölümden kaçmaya hazırlan.",
-   "x": 1799085600000,
-   "e": "Bitiş: 04.01.2027",
-   "u": "https://store.steampowered.com/app/3764200"
-  },
-  {
-   "n": "Baldur's Gate 3",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1086940/header.jpg",
-   "o": 1804.85,
-   "p": 1172.97,
-   "cur": "TRY",
-   "pu": 22.74,
+   "pu": 25.99,
    "c": [
     "coop",
-    "hayatta kalma",
-    "macera",
-    "strateji"
+    "aksiyon",
+    "rpg"
    ],
-   "d": "Partini topla ve dostluk, ihanet, fedakârlık, hayatta kalma ve mutlak güç arzusuyla dolu bir hikâyede Unutulmuş Diyarlar'a dön.",
+   "d": "YENİ FANTASTİK AKSİYON ROL YAPMA OYUNU. Tarnished, yüksel ve zarafetin seni yönlendirmesine izin ver. Elden Ring'in gücünü kullan ve Lands Between'de bir Elden…",
    "x": 1799085600000,
    "e": "Bitiş: 04.01.2027",
-   "u": "https://store.steampowered.com/app/1086940"
+   "u": "https://store.steampowered.com/app/1245620"
   },
   {
    "n": "Grand Theft Auto V Enhanced",
@@ -143,21 +89,41 @@
    "u": "https://store.steampowered.com/app/2406770"
   },
   {
-   "n": "Cyberpunk 2077",
+   "n": "Football Manager 27",
    "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1091500/header.jpg",
-   "o": 2320.66,
-   "p": 695.84,
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/4530370/header.jpg",
+   "o": 2578.57,
+   "p": 2062.75,
    "cur": "TRY",
-   "pu": 13.49,
+   "pu": 39.99,
    "c": [
-    "aksiyon",
-    "macera"
+    "rpg",
+    "simülasyon",
+    "strateji"
    ],
-   "d": "Cyberpunk 2077, karanlık bir gelecekte güç, gösteriş ve vücut modifikasyonu çılgınlığına kapılmış Night City kümekentinde geçen bir açık dünya aksiyon macera…",
+   "d": "Kulübünüzü seçin. Kadronuzu şekillendirin. Dünyanın en iyi futbol kulüplerinin menajeri olarak taktikleri belirleyin. Strateji ile RPG’yi harmanlayan, spor…",
    "x": 1799085600000,
    "e": "Bitiş: 04.01.2027",
-   "u": "https://store.steampowered.com/app/1091500"
+   "u": "https://store.steampowered.com/app/4530370"
+  },
+  {
+   "n": "Baldur's Gate 3",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1086940/header.jpg",
+   "o": 1804.85,
+   "p": 1172.97,
+   "cur": "TRY",
+   "pu": 22.74,
+   "c": [
+    "coop",
+    "hayatta kalma",
+    "macera",
+    "strateji"
+   ],
+   "d": "Partini topla ve dostluk, ihanet, fedakârlık, hayatta kalma ve mutlak güç arzusuyla dolu bir hikâyede Unutulmuş Diyarlar'a dön.",
+   "x": 1799085600000,
+   "e": "Bitiş: 04.01.2027",
+   "u": "https://store.steampowered.com/app/1086940"
   },
   {
    "n": "Sons Of The Forest",
@@ -177,6 +143,37 @@
    "x": 1799085600000,
    "e": "Bitiş: 04.01.2027",
    "u": "https://store.steampowered.com/app/1326470"
+  },
+  {
+   "n": "Dying Light 2: Reloaded Edition",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/129576/header.jpg",
+   "o": 2062.75,
+   "p": 205.81,
+   "cur": "TRY",
+   "pu": 3.99,
+   "c": [],
+   "d": "",
+   "x": 1799085600000,
+   "e": "Bitiş: 04.01.2027",
+   "u": "https://store.steampowered.com/app/129576"
+  },
+  {
+   "n": "Cyberpunk 2077",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1091500/header.jpg",
+   "o": 2320.66,
+   "p": 695.84,
+   "cur": "TRY",
+   "pu": 13.49,
+   "c": [
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Cyberpunk 2077, karanlık bir gelecekte güç, gösteriş ve vücut modifikasyonu çılgınlığına kapılmış Night City kümekentinde geçen bir açık dünya aksiyon macera…",
+   "x": 1799085600000,
+   "e": "Bitiş: 04.01.2027",
+   "u": "https://store.steampowered.com/app/1091500"
   },
   {
    "n": "Dressmaker",
@@ -954,6 +951,66 @@
  ],
  "news": [
   {
+   "t": "Our GOTY 2026 list is the best one because we included 3 whole strategy games",
+   "u": "https://www.pcgamer.com/games/strategy/our-goty-2026-list-is-the-best-one-because-we-included-3-whole-strategy-games/",
+   "s": "PC Gamer",
+   "d": "2026-12-24T16:00:00.000Z"
+  },
+  {
+   "t": "I foolishly thought Valve's full ecosystem might just complete PC gaming this year",
+   "u": "https://www.pcgamer.com/hardware/i-foolishly-thought-valves-full-ecosystem-might-just-complete-pc-gaming-this-year/",
+   "s": "PC Gamer",
+   "d": "2026-12-24T14:00:00.000Z"
+  },
+  {
+   "t": "What's the secret of Capcom's recent success? Good QA, company says - it's \"a huge factor enabling Capcom to do what it's been able to do\"",
+   "u": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success",
+   "s": "Eurogamer",
+   "d": "2026-12-24T12:41:10.000Z"
+  },
+  {
+   "t": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page",
+   "u": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
+   "s": "Eurogamer",
+   "d": "2026-12-24T12:40:10.000Z"
+  },
+  {
+   "t": "Mortal Shell 2 is a crushing action-RPG triumph, and our favourite game of 2026",
+   "u": "https://www.rockpapershotgun.com/mortal-shell-2-is-a-crushing-action-rpg-triumph-and-our-favourite-game-of-2026",
+   "s": "Rock Paper Shotgun",
+   "d": "2026-12-24T12:00:00.000Z"
+  },
+  {
+   "t": "Valve is terrorising its own MOBA with game-breaking items",
+   "u": "https://www.pcgamer.com/games/moba/valve-is-terrorising-its-own-moba-with-game-breaking-items/",
+   "s": "PC Gamer",
+   "d": "2026-12-24T10:39:11.000Z"
+  },
+  {
+   "t": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\"",
+   "u": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
+   "s": "Eurogamer",
+   "d": "2026-12-24T10:00:50.000Z"
+  },
+  {
+   "t": "With a single line of dialogue, Fire Emblem Fortune's Weave has changed the way I play games for good",
+   "u": "https://www.eurogamer.net/fire-emblem-fortunes-weave-best-of-2026",
+   "s": "Eurogamer",
+   "d": "2026-12-24T10:00:00.000Z"
+  },
+  {
+   "t": "Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle",
+   "u": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns",
+   "s": "Eurogamer",
+   "d": "2026-12-24T09:55:40.000Z"
+  },
+  {
+   "t": "System Shock 2's NPCs had such unusual shooting animations because the developers forgot to record mocap for enemies with guns",
+   "u": "https://www.pcgamer.com/games/fps/system-shock-2s-npcs-had-such-unusual-shooting-animations-because-the-developers-forgot-to-record-mocap-for-enemies-with-guns/",
+   "s": "PC Gamer",
+   "d": "2026-12-24T01:58:48.000Z"
+  },
+  {
    "t": "LEGO İnanılmazlar oyunu, %95 indirimli satışın ortasında Steam'den kaldırıldı",
    "u": "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/",
    "s": "PC Gamer",
@@ -975,48 +1032,6 @@
    "o": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'"
   },
   {
-   "t": "Hollow Knight: Silksong'un ikinci ücretsiz genişletmesi Steelslayer, \"yeni ölümcül boss savaşları, yeni araçlar\" ve çok daha fazlasıyla önümüzdeki yıl geliyor.",
-   "u": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer",
-   "s": "Eurogamer",
-   "d": "2026-12-23T18:53:00.000Z",
-   "o": "Hollow Knight: Silksong's second free expansion, Steelslayer, is coming next year with \"new lethal boss fights, new tools,\" and much more"
-  },
-  {
-   "t": "Team Cherry tatil döneminde müjdeyi veriyor: Gelecek yıl yeni bir Silksong genişlemesi geliyor",
-   "u": "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/",
-   "s": "PC Gamer",
-   "d": "2026-12-23T18:29:09.000Z",
-   "o": "Team Cherry delivers for the holidays: A new Silksong expansion is coming next year"
-  },
-  {
-   "t": "Bir KOTOR remake'i için yıllarca bekledikten sonra Saber CEO'su, bir Star Wars: Knights of the Old Republic 2 yeniden yapımının \"büyük olasılıkla\" yapılacağını söylüyor.",
-   "u": "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely",
-   "s": "Eurogamer",
-   "d": "2026-12-23T18:09:30.000Z",
-   "o": "After waiting years for one KOTOR remake, Saber CEO says a Star Wars: Knights of the Old Republic 2 revival is \"much more likely than not\""
-  },
-  {
-   "t": "Elon Musk, bu yılın sonuna kadar \"yapay zekâ tarafından geliştirilen harika bir oyun\" üreteceğini söylemişti. Nerede o oyun?",
-   "u": "https://www.pcgamer.com/software/ai/elon-musk-said-hed-produce-a-great-ai-generated-game-by-the-end-of-this-year-wheres-it-at/",
-   "s": "PC Gamer",
-   "d": "2026-12-23T17:42:30.000Z",
-   "o": "Elon Musk said he'd produce a 'great AI-generated game' by the end of this year. Where's it at?"
-  },
-  {
-   "t": "PlatinumGames nihayet Hideki Kamiya'nın Project GG'si hakkında resmi bir güncelleme yayınladı ve bu pek iyi değil.",
-   "u": "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good/",
-   "s": "PC Gamer",
-   "d": "2026-12-23T17:23:59.000Z",
-   "o": "PlatinumGames finally gives an official update on Hideki Kamiya's Project GG, and it's not good"
-  },
-  {
-   "t": "Şu anda oyundan çıkarılmış olan ve kazara Final Fantasy 14 kahramanı hâline gelen canavar, yeni fan ürünleriyle anılıyor",
-   "u": "https://www.pcgamer.com/games/final-fantasy/now-deleted-monster-that-became-an-accidental-final-fantasy-14-hero-memorialized-with-new-merch/",
-   "s": "PC Gamer",
-   "d": "2026-12-23T17:14:57.000Z",
-   "o": "Now-deleted monster that became an accidental Final Fantasy 14 hero memorialized with new merch"
-  },
-  {
    "t": "Nvidia'nın siyasi melodramı, son 20 yıldır ekran kartlarını nasıl sattığına baktığınızda daha mantıklı geliyor.",
    "u": "https://www.rockpapershotgun.com/nvidias-political-melodrama-makes-more-sense-when-you-look-at-how-its-sold-graphics-cards-for-the-past-20-years",
    "s": "Rock Paper Shotgun",
@@ -1024,32 +1039,11 @@
    "o": "Nvidia's political melodrama makes more sense when you look at how it's sold graphics cards for the past 20 years"
   },
   {
-   "t": "Popüler yayıncı xQc'nin bağımsız oyunu kamerada canlı olarak yapay zekâ ile klonlaması tepkilere yol açtı",
-   "u": "https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky",
-   "s": "Eurogamer",
-   "d": "2026-12-23T14:10:20.000Z",
-   "o": "Backlash erupts as popular streamer xQc AI-clones indie game live on camera"
-  },
-  {
-   "t": "ABD Federal Ticaret Komisyonu, çocukları çevrim içi cinsel istismar riski altına soktuğu için Roblox'a dava açtı",
-   "u": "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators",
-   "s": "Eurogamer",
-   "d": "2026-12-23T12:21:00.000Z",
-   "o": "US Federal Trade Commission sues Roblox for putting children at risk of online sexual predation"
-  },
-  {
    "t": "Blood of Dawnwalker'ın değişken ve karmaşık vampir dünyası, oyunun 2026'nın en uyumlu RPG'lerinden biri olmasını sağladı.",
    "u": "https://www.rockpapershotgun.com/the-blood-of-dawnwalkers-volatile-intricate-vampire-realm-helped-make-it-one-of-2026s-most-malleable-rpgs",
    "s": "Rock Paper Shotgun",
    "d": "2026-12-23T12:00:30.000Z",
    "o": "The Blood of Dawnwalker's volatile, intricate vampire realm helped make it one of 2026's most malleable RPGs"
-  },
-  {
-   "t": "En acımasız Soulslike oyunlarından biri olan Mortal Shell 2, \"son derece tatmin edici\" bir satış kilometre taşına ulaştı",
-   "u": "https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027",
-   "s": "Eurogamer",
-   "d": "2026-12-23T11:36:40.000Z",
-   "o": "Mortal Shell 2, one of the most brutal Soulslikes, reaches an \"incredibly rewarding\" sales milestone"
   },
   {
    "t": "Hollow Knight: Silksong'un bir sonraki genişletmesi Steelslayer'da Hornet, gizemli suikastçılar tarafından avlanıyor",
@@ -1071,13 +1065,6 @@
    "s": "Rock Paper Shotgun",
    "d": "2026-12-22T21:29:00.000Z",
    "o": "Schnudergoof is a beautifully incomprehensible collage of Y2K notebook drawings and the early internet viewed through the lens of a phone with demonic secrets"
-  },
-  {
-   "t": "Star Citizen'ın Alpha 5.0 güncellemesi, tatil sezonunda arkadaşlarınız ve ailenizle geçirebileceğiniz zamanı değerlendirmek için tam zamanında geldi",
-   "u": "https://www.rockpapershotgun.com/star-citizens-alpha-50-update-is-here-just-in-time-to-suck-up-time-you-could-be-spending-with-friends-and-family-over-the-holiday-season",
-   "s": "Rock Paper Shotgun",
-   "d": "2026-12-22T18:39:50.000Z",
-   "o": "Star Citizen's Alpha 5.0 update is here just in time to suck up time you could be spending with friends and family over the holiday season"
   }
  ]
 }
