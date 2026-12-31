@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-31T00:43:18.313Z",
+ "updated": "2026-12-31T16:17:06.113Z",
  "digest": "2026-12-27",
  "games": [
   {
-   "n": "Another Crab's Treasure",
+   "n": "PAYDAY 3",
    "s": "epic",
-   "img": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg",
+   "img": "https://cdn1.epicgames.com/spt-assets/9e95cc2275034ed6b2e3786f8d50110e/payday-3-xcwwt.jpg",
    "o": 0,
    "p": 0,
    "cur": "TRY",
    "c": [],
-   "d": "Another Crab's Treasure",
-   "e": "Bitiş: 31.12.2026",
-   "x": 1798732800000,
-   "u": "https://store.epicgames.com/tr/p/another-crabs-treasure-643c46"
+   "d": "PAYDAY 3",
+   "e": "Bitiş: 07.01.2027",
+   "x": 1799337600000,
+   "u": "https://store.epicgames.com/tr/p/payday-3"
   },
   {
    "n": "ELDEN RING",
@@ -32,24 +32,6 @@
    "x": 1799085600000,
    "e": "Bitiş: 04.01.2027",
    "u": "https://store.steampowered.com/app/1245620"
-  },
-  {
-   "n": "Bodycam",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2406770/header.jpg",
-   "o": 930.87,
-   "p": 698.03,
-   "cur": "TRY",
-   "pu": 13.49,
-   "c": [
-    "aksiyon",
-    "simülasyon",
-    "strateji"
-   ],
-   "d": "Bodycam, Unreal Engine 5'te gerçek vücut kamerası görüntüsüne sahip ilk taktiksel çok oyunculu FPS'dir. Yakın mesafe dövüşleri sert ve gürültülü hissettirir.…",
-   "x": 1799085600000,
-   "e": "Bitiş: 04.01.2027",
-   "u": "https://store.steampowered.com/app/2406770"
   },
   {
    "n": "Red Dead Redemption 2",
@@ -71,22 +53,23 @@
    "u": "https://store.steampowered.com/app/1174180"
   },
   {
-   "n": "Football Manager 27",
+   "n": "Baldur's Gate 3",
    "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/4530370/header.jpg",
-   "o": 2586.68,
-   "p": 2069.24,
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1086940/header.jpg",
+   "o": 1810.52,
+   "p": 1176.66,
    "cur": "TRY",
-   "pu": 39.99,
+   "pu": 22.74,
    "c": [
-    "rpg",
-    "simülasyon",
+    "coop",
+    "hayatta kalma",
+    "macera",
     "strateji"
    ],
-   "d": "Kulübünüzü seçin. Kadronuzu şekillendirin. Dünyanın en iyi futbol kulüplerinin menajeri olarak taktikleri belirleyin. Strateji ile RPG’yi harmanlayan, spor…",
+   "d": "Partini topla ve dostluk, ihanet, fedakârlık, hayatta kalma ve mutlak güç arzusuyla dolu bir hikâyede Unutulmuş Diyarlar'a dön.",
    "x": 1799085600000,
    "e": "Bitiş: 04.01.2027",
-   "u": "https://store.steampowered.com/app/4530370"
+   "u": "https://store.steampowered.com/app/1086940"
   },
   {
    "n": "Grand Theft Auto V Enhanced",
@@ -107,38 +90,76 @@
    "u": "https://store.steampowered.com/app/3240220"
   },
   {
-   "n": "Cyberpunk 2077",
+   "n": "Football Manager 27",
    "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1091500/header.jpg",
-   "o": 2327.96,
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/4530370/header.jpg",
+   "o": 2586.68,
+   "p": 2069.24,
+   "cur": "TRY",
+   "pu": 39.99,
+   "c": [
+    "rpg",
+    "simülasyon",
+    "strateji"
+   ],
+   "d": "Kulübünüzü seçin. Kadronuzu şekillendirin. Dünyanın en iyi futbol kulüplerinin menajeri olarak taktikleri belirleyin. Strateji ile RPG’yi harmanlayan, spor…",
+   "x": 1799085600000,
+   "e": "Bitiş: 04.01.2027",
+   "u": "https://store.steampowered.com/app/4530370"
+  },
+  {
+   "n": "Bodycam",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2406770/header.jpg",
+   "o": 930.87,
    "p": 698.03,
    "cur": "TRY",
    "pu": 13.49,
    "c": [
     "aksiyon",
-    "macera"
+    "simülasyon",
+    "strateji"
    ],
-   "d": "Cyberpunk 2077, karanlık bir gelecekte güç, gösteriş ve vücut modifikasyonu çılgınlığına kapılmış Night City kümekentinde geçen bir açık dünya aksiyon macera…",
+   "d": "Bodycam, Unreal Engine 5'te gerçek vücut kamerası görüntüsüne sahip ilk taktiksel çok oyunculu FPS'dir. Yakın mesafe dövüşleri sert ve gürültülü hissettirir.…",
    "x": 1799085600000,
    "e": "Bitiş: 04.01.2027",
-   "u": "https://store.steampowered.com/app/1091500"
+   "u": "https://store.steampowered.com/app/2406770"
   },
   {
-   "n": "007 First Light",
+   "n": "Resident Evil Requiem",
    "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3768760/header.jpg",
-   "o": 2069.24,
-   "p": 1034.36,
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3764200/header.jpg",
+   "o": 2716.04,
+   "p": 1547.66,
    "cur": "TRY",
-   "pu": 19.99,
+   "pu": 29.91,
    "c": [
     "aksiyon",
     "macera"
    ],
-   "d": "Kod adını kazan. 007 First Light, IO Interactive tarafından geliştirilmiş heyecan dolu bir casusluk aksiyon-macera oyunudur. MI6 eğitim programına yeni…",
+   "d": "Ölüler için ağıt, yaşayanlar için kâbus. Tüylerini diken diken edecek, yürekleri hoplatan bir deneyimde ölümden kaçmaya hazırlan.",
    "x": 1799085600000,
    "e": "Bitiş: 04.01.2027",
-   "u": "https://store.steampowered.com/app/3768760"
+   "u": "https://store.steampowered.com/app/3764200"
+  },
+  {
+   "n": "Sons Of The Forest",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1326470/header.jpg",
+   "o": 775.64,
+   "p": 209.05,
+   "cur": "TRY",
+   "pu": 4.04,
+   "c": [
+    "coop",
+    "aksiyon",
+    "macera",
+    "simülasyon"
+   ],
+   "d": "Uzak bir adada kayıp bir milyarderi bulmak için gönderildiniz ve kendinizi yamyamlarla dolu cehennem gibi bir yerde buldunuz. Tek başınıza veya başkalarıyla birlikte bir şeyler üretin, inşa edin ve…",
+   "x": 1799085600000,
+   "e": "Bitiş: 04.01.2027",
+   "u": "https://store.steampowered.com/app/1326470"
   },
   {
    "n": "Forza Horizon 6",
@@ -156,24 +177,6 @@
    "x": 1799085600000,
    "e": "Bitiş: 04.01.2027",
    "u": "https://store.steampowered.com/app/2483190"
-  },
-  {
-   "n": "Ghost of Tsushima YÖNETMENİN SÜRÜMÜ",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2215430/header.jpg",
-   "o": 3104.12,
-   "p": 1551.8,
-   "cur": "TRY",
-   "pu": 29.99,
-   "c": [
-    "coop",
-    "aksiyon",
-    "macera"
-   ],
-   "d": "Fırtına yaklaşıyor. Sucker Punch Productions, Nixxes Software ve PlayStation Studios aracılığıyla PC'ye gelen Ghost of Tsushima YÖNETMENİN SÜRÜMÜ'nde eksiksiz…",
-   "x": 1799085600000,
-   "e": "Bitiş: 04.01.2027",
-   "u": "https://store.steampowered.com/app/2215430"
   },
   {
    "n": "A Short Hike",
@@ -420,6 +423,22 @@
    "u": "https://store.steampowered.com/app/3534790"
   },
   {
+   "n": "Milki Delivery",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/4259360/header.jpg",
+   "o": 258.07,
+   "p": 206.46,
+   "cur": "TRY",
+   "pu": 3.99,
+   "c": [
+    "macera",
+    "simülasyon"
+   ],
+   "d": "Evcil ineğin Milki ile küçük bir teslimat macerasında teslim ettiğin her bir şişeyle birlikte topluluğu yeniden inşa et. Kaynakları topla ve ahırını geliştir;…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/4259360"
+  },
+  {
    "n": "Funi Raccoon Game",
    "s": "steam",
    "img": "https://cdn.akamai.steamstatic.com/steam/apps/3599690/header.jpg",
@@ -447,22 +466,6 @@
    "d": "Hiç bir telefonu romantik bir şekilde kovalamak istediniz mi? O zaman tam size göre bir oyunum var.",
    "e": "",
    "u": "https://store.steampowered.com/app/1035990"
-  },
-  {
-   "n": "Milki Delivery",
-   "s": "steam",
-   "img": "https://cdn.akamai.steamstatic.com/steam/apps/4259360/header.jpg",
-   "o": 258.07,
-   "p": 206.46,
-   "cur": "TRY",
-   "pu": 3.99,
-   "c": [
-    "macera",
-    "simülasyon"
-   ],
-   "d": "Evcil ineğin Milki ile küçük bir teslimat macerasında teslim ettiğin her bir şişeyle birlikte topluluğu yeniden inşa et. Kaynakları topla ve ahırını geliştir;…",
-   "e": "",
-   "u": "https://store.steampowered.com/app/4259360"
   },
   {
    "n": "Pronoun Palace",
@@ -949,6 +952,76 @@
  ],
  "news": [
   {
+   "t": "RPS Seçim Kutusu: Edwin'in 2026 yılının bonus oyunları",
+   "u": "https://www.rockpapershotgun.com/the-rps-selection-box-edwins-bonus-games-of-the-year-2026",
+   "s": "Rock Paper Shotgun",
+   "d": "2026-12-31T16:00:00.000Z",
+   "o": "The RPS Selection Box: Edwin's bonus games of the year 2026"
+  },
+  {
+   "t": "Stalker 2'nin bir sonraki bölümü, 2027'yi işaret eden gizemli bir Yılbaşı videosuyla tanıtıldı",
+   "u": "https://www.eurogamer.net/stalker-2-next-chapter-teaser-2027-monolith",
+   "s": "Eurogamer",
+   "d": "2026-12-31T15:41:00.000Z",
+   "o": "Stalker 2's next chapter teased in cryptic New Year video pointing to 2027"
+  },
+  {
+   "t": "Warren Spector'ın Thick as Thieves oyunu, geliştirme süreci sona erdiği için artık açık kaynaklı",
+   "u": "https://www.eurogamer.net/thick-as-thieves-open-source-warren-spector-otherside",
+   "s": "Eurogamer",
+   "d": "2026-12-31T14:57:00.000Z",
+   "o": "Warren Spector's Thick as Thieves goes open source now that development has ended"
+  },
+  {
+   "t": "PC Gamer'dan bağımsız oyun meraklısı Jody Macgregor'un 2026'nın en iyi 10 oyunu",
+   "u": "https://www.pcgamer.com/games/pc-gamer-indie-fanatic-jody-macgregors-top-10-games-of-2026/",
+   "s": "PC Gamer",
+   "d": "2026-12-31T14:55:00.000Z",
+   "o": "PC Gamer indie fanatic Jody Macgregor's top 10 games of 2026"
+  },
+  {
+   "t": "Kingdom Come: Deliverance 2'nin yönetmeni Daniel Vávra, yapay zekâ ile kendi başına bir açık dünya RPG'si geliştiriyor",
+   "u": "https://www.eurogamer.net/kingdom-come-deliverance-2-daniel-vavra-ai-open-world-rpg",
+   "s": "Eurogamer",
+   "d": "2026-12-31T14:13:40.000Z",
+   "o": "Kingdom Come: Deliverance 2 director Daniel Vávra is building an open-world RPG on his own with AI"
+  },
+  {
+   "t": "PC Gamer Donanım Ödülleri 2026: PC oyuncuları için zor geçen bir yılda çıkan en iyi donanımlar",
+   "u": "https://www.pcgamer.com/hardware/pc-gamer-hardware-awards-2026-all-the-best-hardware-from-whats-been-a-tough-year-for-pc-gamers/",
+   "s": "PC Gamer",
+   "d": "2026-12-31T12:00:00.000Z",
+   "o": "PC Gamer Hardware Awards 2026: All the best hardware from what's been a tough year for PC gamers"
+  },
+  {
+   "t": "GTA 6, Eurogamer'ın 2026 yılı oyunu: Sektörün dört bir yanından beş geliştirici bize neden bu kadar özel olduğunu anlatıyor",
+   "u": "https://www.eurogamer.net/gta-6-best-of-2026-developers-why-its-so-special",
+   "s": "Eurogamer",
+   "d": "2026-12-31T11:32:40.000Z",
+   "o": "GTA 6 is Eurogamer's game of the year 2026: Five developers from across the industry tell us why it's so special"
+  },
+  {
+   "t": "Yedinci RPS Noel Çatır Patırı 2026",
+   "u": "https://www.rockpapershotgun.com/the-seventh-rps-christmas-cracker-2026",
+   "s": "Rock Paper Shotgun",
+   "d": "2026-12-31T10:00:00.000Z",
+   "o": "The seventh RPS Christmas Cracker 2026"
+  },
+  {
+   "t": "Grand Theft Auto 6'nın türünün son oyunu olmasına izin veremeyiz.",
+   "u": "https://www.eurogamer.net/gta-6-game-of-the-year-cannot-be-last-game-of-its-kind",
+   "s": "Eurogamer",
+   "d": "2026-12-31T10:00:00.000Z",
+   "o": "We cannot allow Grand Theft Auto 6 to be the last game of its kind"
+  },
+  {
+   "t": "Game UI Database'in yaratıcısı, yapay zekâ tarafından oluşturulan taklit web sitesinin ortaya çıkmasının ardından \"Bu bir silahlanma çağrısıdır\" diyor",
+   "u": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
+   "s": "PC Gamer",
+   "d": "2026-12-31T03:06:04.000Z",
+   "o": "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up"
+  },
+  {
    "t": "WoW: Sürekli Uber tarzı taksi modu, gerçek para harcayanlara avantaj sağlarken yakalandı",
    "u": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/",
    "s": "PC Gamer",
@@ -984,53 +1057,11 @@
    "o": "The definition of a PC is changing, and I don't mind"
   },
   {
-   "t": "PlayStation'ın yeni gizlilik politikası, Sony'nin yapay zekâyı eğitmek için verilerinizi kullanmasına izin veriyor ve bu durumdan özel olarak vazgeçme seçeneği yok",
-   "u": "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data",
-   "s": "Eurogamer",
-   "d": "2026-12-30T16:14:20.000Z",
-   "o": "PlayStation's new privacy policy lets Sony use your data to train AI, and there's no dedicated opt-out"
-  },
-  {
-   "t": "2026'nın en heyecan verici MMO'sunun 22 yıllık bir oyunun yeniden başlatılması olması pek iyi bir işaret değil.",
-   "u": "https://www.pcgamer.com/games/mmo/its-not-a-great-sign-that-the-most-exciting-mmo-of-2026-was-a-restart-of-a-22-year-old-game/",
-   "s": "PC Gamer",
-   "d": "2026-12-30T16:00:00.000Z",
-   "o": "It's not a great sign that the most exciting MMO of 2026 was a restart of a 22 year old game"
-  },
-  {
    "t": "RPS Seçim Kutusu: Jeremy'nin 2026 yılının bonus oyunları",
    "u": "https://www.rockpapershotgun.com/the-rps-selection-box-jeremys-bonus-games-of-the-year-2026",
    "s": "Rock Paper Shotgun",
    "d": "2026-12-30T16:00:00.000Z",
    "o": "The RPS Selection Box: Jeremy's bonus games of the year 2026"
-  },
-  {
-   "t": "Valve'in 2026'nın En İyileri listesi, Steam'de 2026'da en çok oynanan oyunların çoğunlukla eski oyunlar olduğunu doğruluyor",
-   "u": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
-   "s": "Eurogamer",
-   "d": "2026-12-30T15:01:40.000Z",
-   "o": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones"
-  },
-  {
-   "t": "PC Gamer'ın konfor sorumlusu Lauren Morton'ın 2023'ün en iyi 10 oyunu",
-   "u": "https://www.pcgamer.com/games/pc-gamer-chief-cozy-officer-lauren-mortons-top-10-games-of-2026/",
-   "s": "PC Gamer",
-   "d": "2026-12-30T15:00:00.000Z",
-   "o": "PC Gamer chief cozy officer Lauren Morton's top 10 games of 2026"
-  },
-  {
-   "t": "PC Gamer'ın 2026'nın en çok okunan haberleri: Fallout, işten çıkarmalar, suç ve daha fazla Fallout",
-   "u": "https://www.pcgamer.com/games/pc-gamers-most-read-news-stories-of-2026-fallout-layoffs-crime-and-more-fallout/",
-   "s": "PC Gamer",
-   "d": "2026-12-30T14:00:00.000Z",
-   "o": "PC Gamer's most-read news stories of 2026: Fallout, layoffs, crime, and more Fallout"
-  },
-  {
-   "t": "Kraliçe'nin Diyarı, çok büyük bir delik ve her şeyi değiştiren o muhteşem an",
-   "u": "https://www.eurogamer.net/queens-domain-best-of-2026",
-   "s": "Eurogamer",
-   "d": "2026-12-30T10:11:00.000Z",
-   "o": "Queen's Domain, a very big hole, and the brilliant moment that changed everything"
   },
   {
    "t": "Altıncı RPS Noel Şakası 2026",
@@ -1045,34 +1076,6 @@
    "s": "Rock Paper Shotgun",
    "d": "2026-12-29T17:00:00.000Z",
    "o": "Edwin's most anticipated PC games for 2027"
-  },
-  {
-   "t": "RPS Seçim Kutusu: James'in 2026 yılının bonus oyunları",
-   "u": "https://www.rockpapershotgun.com/the-rps-selection-box-james-bonus-games-of-the-year-2026",
-   "s": "Rock Paper Shotgun",
-   "d": "2026-12-29T16:00:00.000Z",
-   "o": "The RPS Selection Box: James' bonus games of the year 2026"
-  },
-  {
-   "t": "Marbles on Stream geliştiricisi, Twitch boykotu ve Steam incelemelerindeki tepkilerin ardından yapay zekâ araçlarını \"terk etmeyeceğini\" söylüyor",
-   "u": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds",
-   "s": "Eurogamer",
-   "d": "2026-12-29T15:52:10.000Z",
-   "o": "Marbles on Stream developer says it won't \"abandon\" AI tools after Twitch boycott and Steam review backlash"
-  },
-  {
-   "t": "GTA 6'da adı geçen Boobie Ike, karakterin başka birine dayandığını iddia eden davaya karşılık verdi",
-   "u": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
-   "s": "Eurogamer",
-   "d": "2026-12-29T15:14:20.000Z",
-   "o": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else"
-  },
-  {
-   "t": "Beşinci RPS Noel Şakası 2026",
-   "u": "https://www.rockpapershotgun.com/the-fifth-rps-christmas-cracker-2026",
-   "s": "Rock Paper Shotgun",
-   "d": "2026-12-29T10:00:00.000Z",
-   "o": "The fifth RPS Christmas Cracker 2026"
   }
  ]
 }
