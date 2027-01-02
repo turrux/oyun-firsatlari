@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:41:42.716Z",
+ "updated": "2027-01-02T05:02:05.904Z",
  "digest": "2026-12-27",
  "games": [
   {
@@ -14,44 +14,1021 @@
    "e": "Bitiş: 07.01.2027",
    "x": 1799337600000,
    "u": "https://store.epicgames.com/tr/p/payday-3"
+  },
+  {
+   "n": "ELDEN RING",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1245620/header.jpg",
+   "o": 2074.18,
+   "p": 1348.04,
+   "cur": "TRY",
+   "pu": 25.99,
+   "c": [
+    "coop",
+    "aksiyon",
+    "rpg"
+   ],
+   "d": "YENİ FANTASTİK AKSİYON ROL YAPMA OYUNU. Tarnished, yüksel ve zarafetin seni yönlendirmesine izin ver. Elden Ring'in gücünü kullan ve Lands Between'de bir Elden…",
+   "x": 1799085600000,
+   "e": "Bitiş: 04.01.2027",
+   "u": "https://store.steampowered.com/app/1245620"
+  },
+  {
+   "n": "Baldur's Gate 3",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1086940/header.jpg",
+   "o": 1814.84,
+   "p": 1179.47,
+   "cur": "TRY",
+   "pu": 22.74,
+   "c": [
+    "coop",
+    "hayatta kalma",
+    "macera",
+    "strateji"
+   ],
+   "d": "Partini topla ve dostluk, ihanet, fedakârlık, hayatta kalma ve mutlak güç arzusuyla dolu bir hikâyede Unutulmuş Diyarlar'a dön.",
+   "x": 1799085600000,
+   "e": "Bitiş: 04.01.2027",
+   "u": "https://store.steampowered.com/app/1086940"
+  },
+  {
+   "n": "Red Dead Redemption 2",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1174180/header.jpg",
+   "o": 3111.53,
+   "p": 777.49,
+   "cur": "TRY",
+   "pu": 14.99,
+   "c": [
+    "coop",
+    "hayatta kalma",
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Arthur Morgan ve Van der Linde çetesi kaçıyor. Federal ajanlar ve ödül avcılarının amansız takibi altında çete üyeleri hayatta kalabilmek için soyguna, yağmaya…",
+   "x": 1799085600000,
+   "e": "Bitiş: 04.01.2027",
+   "u": "https://store.steampowered.com/app/1174180"
+  },
+  {
+   "n": "Grand Theft Auto V Enhanced",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3240220/header.jpg",
+   "o": 1555.51,
+   "p": 777.49,
+   "cur": "TRY",
+   "pu": 14.99,
+   "c": [
+    "coop",
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Eğlence dünyasının gişe canavarları Grand Theft Auto V ve Grand Theft Auto Online'ı deneyimleyin. Şimdi yeni nesil için geliştirildi: Çarpıcı görseller, daha hızlı yükleme...",
+   "x": 1799085600000,
+   "e": "Bitiş: 04.01.2027",
+   "u": "https://store.steampowered.com/app/3240220"
+  },
+  {
+   "n": "Bodycam",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2406770/header.jpg",
+   "o": 933.1,
+   "p": 699.69,
+   "cur": "TRY",
+   "pu": 13.49,
+   "c": [
+    "aksiyon",
+    "simülasyon",
+    "strateji"
+   ],
+   "d": "Bodycam, Unreal Engine 5'te gerçek vücut kamerası görüntüsüne sahip ilk taktiksel çok oyunculu FPS'dir. Yakın mesafe dövüşleri sert ve gürültülü hissettirir.…",
+   "x": 1799085600000,
+   "e": "Bitiş: 04.01.2027",
+   "u": "https://store.steampowered.com/app/2406770"
+  },
+  {
+   "n": "Ghost of Tsushima YÖNETMENİN SÜRÜMÜ",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2215430/header.jpg",
+   "o": 3111.53,
+   "p": 1555.51,
+   "cur": "TRY",
+   "pu": 29.99,
+   "c": [
+    "coop",
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Fırtına yaklaşıyor. Sucker Punch Productions, Nixxes Software ve PlayStation Studios aracılığıyla PC'ye gelen Ghost of Tsushima YÖNETMENİN SÜRÜMÜ'nde eksiksiz…",
+   "x": 1799085600000,
+   "e": "Bitiş: 04.01.2027",
+   "u": "https://store.steampowered.com/app/2215430"
+  },
+  {
+   "n": "Sons Of The Forest",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1326470/header.jpg",
+   "o": 777.49,
+   "p": 209.54,
+   "cur": "TRY",
+   "pu": 4.04,
+   "c": [
+    "coop",
+    "aksiyon",
+    "macera",
+    "simülasyon"
+   ],
+   "d": "Uzak bir adada kayıp bir milyarderi bulmak için gönderildiniz ve kendinizi yamyamlarla dolu cehennem gibi bir yerde buldunuz. Tek başınıza veya başkalarıyla birlikte bir şeyler üretin, inşa edin ve…",
+   "x": 1799085600000,
+   "e": "Bitiş: 04.01.2027",
+   "u": "https://store.steampowered.com/app/1326470"
+  },
+  {
+   "n": "007 First Light",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3768760/header.jpg",
+   "o": 2074.18,
+   "p": 1036.83,
+   "cur": "TRY",
+   "pu": 19.99,
+   "c": [
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Kod adını kazan. 007 First Light, IO Interactive tarafından geliştirilmiş heyecan dolu bir casusluk aksiyon-macera oyunudur. MI6 eğitim programına yeni…",
+   "x": 1799085600000,
+   "e": "Bitiş: 04.01.2027",
+   "u": "https://store.steampowered.com/app/3768760"
+  },
+  {
+   "n": "Football Manager 27",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/4530370/header.jpg",
+   "o": 2592.85,
+   "p": 2074.18,
+   "cur": "TRY",
+   "pu": 39.99,
+   "c": [
+    "rpg",
+    "simülasyon",
+    "strateji"
+   ],
+   "d": "Kulübünüzü seçin. Kadronuzu şekillendirin. Dünyanın en iyi futbol kulüplerinin menajeri olarak taktikleri belirleyin. Strateji ile RPG’yi harmanlayan, spor…",
+   "x": 1799085600000,
+   "e": "Bitiş: 04.01.2027",
+   "u": "https://store.steampowered.com/app/4530370"
+  },
+  {
+   "n": "A Short Hike",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1055540/header.jpg",
+   "o": 231.99,
+   "p": 127.59,
+   "cur": "TRY",
+   "pu": 2.46,
+   "c": [
+    "macera"
+   ],
+   "d": "Zirveye doğru ilerlerken Hawk Peak Eyalet Parkı'nın huzurlu dağ yamacı manzaraları arasında yürüyüş yapın, tırmanın ve süzülün.",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1055540"
+  },
+  {
+   "n": "Papa's Freezeria Deluxe",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2291760/header.jpg",
+   "o": 186.07,
+   "p": 148.86,
+   "cur": "TRY",
+   "pu": 2.87,
+   "c": [
+    "aksiyon",
+    "simülasyon",
+    "strateji"
+   ],
+   "d": "Papa's Freezeria Deluxe'te mevsimlik dondurmalı tatlılar servis etmek için Calypso Adası'na geri dön! Tuhaf müşterilerinizin tümü için Freezeria'da dondurmalı tatlılar hazırlarken para kazanın…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/2291760"
+  },
+  {
+   "n": "Creature Kitchen",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3097300/header.jpg",
+   "o": 232.76,
+   "p": 186.2,
+   "cur": "TRY",
+   "pu": 3.59,
+   "c": [
+    "simülasyon"
+   ],
+   "d": "Yerel yaban hayatıyla arkadaş olup onlara en sevdikleri atıştırmalıkları verdiğiniz ürkütücü ama keyifli bir yemek pişirme simülatörü! Araştırılacak tuhaf bir ev ve keşfedilecek bir ormanla…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/3097300"
+  },
+  {
+   "n": "TOEM: A Photo Adventure",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1307580/header.jpg",
+   "o": 539.42,
+   "p": 53.94,
+   "cur": "TRY",
+   "pu": 1.04,
+   "c": [
+    "macera"
+   ],
+   "d": "Elle çizilmiş bu macera oyununda hoş bir keşif gezisine çık ve fotoğraf gözünü kullanarak büyülü TOEM'in gizemlerini açığa çıkar. Tuhaf karakterlerle sohbet…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1307580"
+  },
+  {
+   "n": "Öoo",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2721890/header.jpg",
+   "o": 300.09,
+   "p": 210.06,
+   "cur": "TRY",
+   "pu": 4.05,
+   "c": [
+    "aksiyon",
+    "macera",
+    "bulmaca"
+   ],
+   "d": "Bomba Tırtılın Büyük Macerası! &quot;Öoo&quot;, sevimli ve biraz gizemli bir dünyada, çeşitli bombaları nasıl kullanacağını keşfeden bir keşif bulmacası…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/2721890"
+  },
+  {
+   "n": "Patrick's Parabox",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1260520/header.jpg",
+   "o": 543.87,
+   "p": 380.71,
+   "cur": "TRY",
+   "pu": 7.34,
+   "c": [
+    "bulmaca",
+    "strateji"
+   ],
+   "d": "Kutuların içinde kutuların içinde kutuların içinde kutular olan, akıllara durgunluk veren, yinelemeli bir bulmaca oyunu. Derin ve... bir dünyayı keşfederken sonsuzluğu kendi yararına kullanmayı öğren.",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1260520"
+  },
+  {
+   "n": "Strange Jigsaws",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2702170/header.jpg",
+   "o": 154.95,
+   "p": 123.96,
+   "cur": "TRY",
+   "pu": 2.39,
+   "c": [
+    "macera"
+   ],
+   "d": "Tuhaf yapbozlarla oynanan bir oyun.",
+   "e": "",
+   "u": "https://store.steampowered.com/app/2702170"
+  },
+  {
+   "n": "Kabuto Park",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3376990/header.jpg",
+   "o": 154.86,
+   "p": 108.4,
+   "cur": "TRY",
+   "pu": 2.09,
+   "c": [
+    "simülasyon",
+    "strateji"
+   ],
+   "d": "Kabuto Parkı'nda yazın tadını çıkarın! Bu minik böcek toplama oyununda en sevimli böcekleri yakalayın, onları eğitin ve Yaz Böceği Savaşları Şampiyonası'nı kazanın! Şunları yükseltin…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/3376990"
+  },
+  {
+   "n": "A Castle Full of Cats",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2070550/header.jpg",
+   "o": 124.48,
+   "p": 62.24,
+   "cur": "TRY",
+   "pu": 1.2,
+   "c": [
+    "macera"
+   ],
+   "d": "A Castle Full of Cats, kaledeki tüm lanetli kedileri bulmanız gereken bir catvania gizli nesne oyunudur. Her bir kediyi kurtararak sevginin gücünü açığa…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/2070550"
+  },
+  {
+   "n": "The Mermaid Mask",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1696770/header.jpg",
+   "o": 569.89,
+   "p": 455.92,
+   "cur": "TRY",
+   "pu": 8.79,
+   "c": [
+    "macera"
+   ],
+   "d": "İmkânsız bir kilitli oda cinayeti: Kaptan Mortuga, şüpheli bir mürettebatın görev yaptığı dünyanın en tuhaf denizaltısında, eski bir kazanın yanında ölü yatıyor. Bir…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1696770"
+  },
+  {
+   "n": "でびるコネクショん",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3054820/header.jpg",
+   "o": 518.1,
+   "p": 466.29,
+   "cur": "TRY",
+   "pu": 8.99,
+   "c": [
+    "macera"
+   ],
+   "d": "Küçük piç iblisi cezalandır ve sen de cezalandırıl! Kemo Çağırma Macera Oyunu",
+   "e": "",
+   "u": "https://store.steampowered.com/app/3054820"
+  },
+  {
+   "n": "Horse Magnifier: The Full Horse",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/4585340/header.jpg",
+   "o": 113.46,
+   "p": 90.77,
+   "cur": "TRY",
+   "pu": 1.75,
+   "c": [],
+   "d": "Bu, atları büyütme oyunu.",
+   "e": "",
+   "u": "https://store.steampowered.com/app/4585340"
+  },
+  {
+   "n": "A Tower Full of Cats",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2179170/header.jpg",
+   "o": 181.54,
+   "p": 108.92,
+   "cur": "TRY",
+   "pu": 2.1,
+   "c": [
+    "macera"
+   ],
+   "d": "A Tower Full of Cats, tüm insanlık tarihi boyunca kedileri sevmeniz gereken bir gizli nesne oyunudur... hatta bu tarihin de ötesinde!",
+   "e": "",
+   "u": "https://store.steampowered.com/app/2179170"
+  },
+  {
+   "n": "Aventura Copilului Albastru și Urât",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1530140/header.jpg",
+   "o": 102.96,
+   "p": 68.98,
+   "cur": "TRY",
+   "pu": 1.33,
+   "c": [
+    "macera"
+   ],
+   "d": "Pornește într-o aventură scurtă de uitat în maxim 30min după ce ai închis jocul! Ce mai aștepți? Aventura îl urmărește pe Copilul Albastru și Urât într-o lume…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1530140"
+  },
+  {
+   "n": "Smushi Come Home",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1740300/header.jpg",
+   "o": 543.31,
+   "p": 217.32,
+   "cur": "TRY",
+   "pu": 4.19,
+   "c": [
+    "macera"
+   ],
+   "d": "Ormanda kaybolmuş ve evine giden yolu bulamayan minicik bir mantar olarak oynayın. Benzersiz alanları kendi hızınızda özgürce keşfedin, dost canlısı…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1740300"
+  },
+  {
+   "n": "Milki Delivery",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/4259360/header.jpg",
+   "o": 258.69,
+   "p": 206.95,
+   "cur": "TRY",
+   "pu": 3.99,
+   "c": [
+    "macera",
+    "simülasyon"
+   ],
+   "d": "Evcil ineğin Milki ile küçük bir teslimat macerasında teslim ettiğin her bir şişeyle birlikte topluluğu yeniden inşa et. Kaynakları topla ve ahırını geliştir;…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/4259360"
+  },
+  {
+   "n": "Mesmalie",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3534790/header.jpg",
+   "o": 300.14,
+   "p": 225.1,
+   "cur": "TRY",
+   "pu": 4.34,
+   "c": [
+    "macera"
+   ],
+   "d": "MESMALIE, okült bir macera oyunudur. Kişisel hayatınızda yaşanan büyülü bir olay sizi dünyanın dört bir yanından uzak, küçük bir cadı meclisine getirir. Burada...",
+   "e": "",
+   "u": "https://store.steampowered.com/app/3534790"
+  },
+  {
+   "n": "Funi Raccoon Game",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3599690/header.jpg",
+   "o": 341.68,
+   "p": 273.34,
+   "cur": "TRY",
+   "pu": 5.27,
+   "c": [
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Sabitlenmemiş her şeyi çalmak için bir dizi tuhaf, birbirine bağlı dünyayı keşfedin. Bir çöp kutusunu çöp evine dönüştürün :)",
+   "e": "",
+   "u": "https://store.steampowered.com/app/3599690"
+  },
+  {
+   "n": "Dialtown: Phone Dating Sim",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1035990/header.jpg",
+   "o": 72.61,
+   "p": 54.46,
+   "cur": "TRY",
+   "pu": 1.05,
+   "c": [],
+   "d": "Hiç bir telefonu romantik bir şekilde kovalamak istemediyseniz, o zaman KAHRETSİN, tam size göre bir oyunum var.",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1035990"
+  },
+  {
+   "n": "Pronoun Palace",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3618850/header.jpg",
+   "o": 569.97,
+   "p": 512.97,
+   "cur": "TRY",
+   "pu": 9.89,
+   "c": [],
+   "d": "Pronoun Palace, hükümetin zamirlerinizi elinden aldığı distopik bir gelecekte geçen, kelime yazma temalı bir roguelike oyunudur. Harf taşlarını yönlendirmek için büyüler kullanın,…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/3618850"
+  },
+  {
+   "n": "Funeral for the Sun",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/4088360/header.jpg",
+   "o": 647.7,
+   "p": 518.16,
+   "cur": "TRY",
+   "pu": 9.99,
+   "c": [
+    "macera"
+   ],
+   "d": "Terk edilmiş bir Latin Amerika kasabasının küllerini araştırın ve 400 yıllık sırları ortaya çıkarın. Zamanda geriye gidip düğümleri çözdüğünüz destansı, doğrusal olmayan bir gizem...",
+   "e": "",
+   "u": "https://store.steampowered.com/app/4088360"
+  },
+  {
+   "n": "MAHOUTEQ!",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3793580/header.jpg",
+   "o": 76.76,
+   "p": 38.38,
+   "cur": "TRY",
+   "pu": 0.74,
+   "c": [
+    "hikaye",
+    "macera"
+   ],
+   "d": "Luna adında işsiz bir kızın hikâyesi. Luna, en sevdiği figürü o kadar çok satın almak istiyormuş ki bir iş bulmak zorunda kalmış.",
+   "e": "",
+   "u": "https://store.steampowered.com/app/3793580"
+  },
+  {
+   "n": "Tukoni: Orman Bakıcıları",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2933200/header.jpg",
+   "o": 258.6,
+   "p": 181.02,
+   "cur": "TRY",
+   "pu": 3.49,
+   "c": [
+    "macera",
+    "bulmaca"
+   ],
+   "d": "Tukoni: Orman Bakıcıları sevimli ve huzurlu bir bulmaca macerasıdır. Özel bir yolculuğa çıkan orman ruhu Gezgin olarak oynayın. Büyülü yerleri keşfedin,…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/2933200"
+  },
+  {
+   "n": "Flowers -Le volume sur ete-",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/858940/header.jpg",
+   "o": 1036.48,
+   "p": 621.89,
+   "cur": "TRY",
+   "pu": 11.99,
+   "c": [
+    "hikaye"
+   ],
+   "d": "Saint Angraecum Akademisi'ne yaz erken geldi ve beraberinde değişim getirdi. Flowers serisinin ikinci oyununda Erika'nın hikâyesini takip edin.",
+   "e": "",
+   "u": "https://store.steampowered.com/app/858940"
+  },
+  {
+   "n": "Chicken Hill",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1422650/header.jpg",
+   "o": 102.58,
+   "p": 46.16,
+   "cur": "TRY",
+   "pu": 0.89,
+   "c": [
+    "macera"
+   ],
+   "d": "KUN kardeş için çeşitli türlerden 250 Genjouin ve yüzlerce eşya bulun. KUN uzayında hayal kırıklığına uğramış ve perişan hâldeki kardeşin KUN'u kurtar. Biz en...",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1422650"
+  },
+  {
+   "n": "Seal World",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1684410/header.jpg",
+   "o": 154.95,
+   "p": 123.96,
+   "cur": "TRY",
+   "pu": 2.39,
+   "c": [],
+   "d": "Komik foklarla tanışın, balık yiyin, yüzün ve dinlenin!",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1684410"
+  },
+  {
+   "n": "永恒与星辰与日常",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/4169820/header.jpg",
+   "o": 170.51,
+   "p": 136.41,
+   "cur": "TRY",
+   "pu": 2.63,
+   "c": [
+    "macera"
+   ],
+   "d": "Our Brief Eternity, Lin Xiaocou karakterini oynadığınız bir görsel romandır. Lin Xiaocou, sakin hayatı…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/4169820"
+  },
+  {
+   "n": "シューターズ レディ！",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3247500/header.jpg",
+   "o": 154.57,
+   "p": 77.28,
+   "cur": "TRY",
+   "pu": 1.49,
+   "c": [
+    "aksiyon"
+   ],
+   "d": "「青春 x スポーツシューティング」がコンセプトの アーケードスタイルFPSゲームです。連続した部屋を素早く駆け抜け 点在するターゲットを倒しましょう。素早く 精密に 連続して倒すことが出来れば より高得点が狙えます。",
+   "e": "",
+   "u": "https://store.steampowered.com/app/3247500"
+  },
+  {
+   "n": "onun gözyaşları benim ışığımdı",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2112520/header.jpg",
+   "o": 103.16,
+   "p": 92.84,
+   "cur": "TRY",
+   "pu": 1.79,
+   "c": [
+    "hikaye",
+    "simülasyon"
+   ],
+   "d": "zaman ve uzay arasındaki bir aşk hikayesi",
+   "e": "",
+   "u": "https://store.steampowered.com/app/2112520"
+  },
+  {
+   "n": "Tall Trails",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2393760/header.jpg",
+   "o": 300.03,
+   "p": 195.02,
+   "cur": "TRY",
+   "pu": 3.76,
+   "c": [
+    "aksiyon",
+    "macera"
+   ],
+   "d": "HER ŞEYİN bagaja atıldığı rahat bir keşif oyunu! Sen Alp'sin, amacını bulmak için yola çıkan küçük bir golemsin. Koş, tırman ve eşyaları şu şeyde yakıt olarak kullan…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/2393760"
+  },
+  {
+   "n": "As Long As You're Here",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3309750/header.jpg",
+   "o": 299.68,
+   "p": 134.86,
+   "cur": "TRY",
+   "pu": 2.6,
+   "c": [
+    "macera"
+   ],
+   "d": "Ya tüm anılarınızı kaybederseniz? Alzheimer hastası bir kadının gözünden izlenen duygusal bir aile dramı. Annie'nin hayatı yavaş yavaş çözülürken...",
+   "e": "",
+   "u": "https://store.steampowered.com/app/3309750"
+  },
+  {
+   "n": "A World of Keflings",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3238580/header.jpg",
+   "o": 341.75,
+   "p": 307.57,
+   "cur": "TRY",
+   "pu": 5.93,
+   "c": [
+    "coop",
+    "macera",
+    "simülasyon"
+   ],
+   "d": "Keflingler küçük olabilir ama krallık kurma maceraları devasa! A World of Keflings'te arkadaşlarınla bir dünya inşa et! Kaynakları topla, inşa et…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/3238580"
+  },
+  {
+   "n": "LOK Digital",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2207440/header.jpg",
+   "o": 414.08,
+   "p": 248.45,
+   "cur": "TRY",
+   "pu": 4.79,
+   "c": [
+    "bulmaca"
+   ],
+   "d": "Dünyayı değiştiren kelimelerden oluşan gizemli bir dili öğrenin ve akıllara durgunluk veren etkilerinde ustalaşın. LOK'a yardım etmek için büyüleyici bulmaca çözme macerana başla…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/2207440"
+  },
+  {
+   "n": "Sam & Max: Beyond Time and Space",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1747050/header.jpg",
+   "o": 569.39,
+   "p": 256.23,
+   "cur": "TRY",
+   "pu": 4.94,
+   "c": [
+    "macera"
+   ],
+   "d": "Serbest Polisler, ikinci sezon bölümlerinin yeni remastered versiyonuyla suçla mücadeleye geri dönüyor. Zombiler dans edecek. Mariachiler şarkı söyleyecek. Dev bir…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1747050"
+  },
+  {
+   "n": "Stardew Valley",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/413150/header.jpg",
+   "o": 310.34,
+   "p": 186.2,
+   "cur": "TRY",
+   "pu": 3.59,
+   "c": [
+    "coop",
+    "simülasyon"
+   ],
+   "d": "Stardew Vadisi'ndeki büyükbabanızın eski tarla arazisini miras aldınız. Eski aletler ve birkaç bozuk parayla donanmış olarak yeni hayatınıza başlamak için yola koyuldunuz. Acaba...",
+   "e": "",
+   "u": "https://store.steampowered.com/app/413150"
+  },
+  {
+   "n": "Portal 2",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/620/header.jpg",
+   "o": 370.85,
+   "p": 74.17,
+   "cur": "TRY",
+   "pu": 1.43,
+   "c": [
+    "coop",
+    "aksiyon",
+    "macera",
+    "bulmaca"
+   ],
+   "d": "&quot;Daimî Test Girişimi&quot; hem size hem de arkadaşlarınıza daha kapsamlı eşli bulmaca tasarlama imkânı sunuyor!",
+   "e": "",
+   "u": "https://store.steampowered.com/app/620"
+  },
+  {
+   "n": "Vampire Survivors",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1794680/header.jpg",
+   "o": 180.5,
+   "p": 135.37,
+   "cur": "TRY",
+   "pu": 2.61,
+   "c": [
+    "coop",
+    "hayatta kalma",
+    "aksiyon"
+   ],
+   "d": "Binlerce gece yaratığını delik deşik et ve şafağa kadar hayatta kal! Vampire Survivors, üzerine gelen yüzlerce canavara karşı seçimlerinin hızlı bir şekilde…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1794680"
+  },
+  {
+   "n": "Portal",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/400/header.jpg",
+   "o": 370.85,
+   "p": 74.17,
+   "cur": "TRY",
+   "pu": 1.43,
+   "c": [
+    "aksiyon"
+   ],
+   "d": "Portal™ Valve'in yeni tek kişilik oyunudur. Oyun gizemli Aperture Bilim Laboratuvarlarında geçmekte, Portal evrendeki en yenilikçi oyunlarından biri olarak…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/400"
+  },
+  {
+   "n": "Slime Rancher",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/433340/header.jpg",
+   "o": 461.62,
+   "p": 46.16,
+   "cur": "TRY",
+   "pu": 0.89,
+   "c": [
+    "aksiyon",
+    "macera",
+    "simülasyon"
+   ],
+   "d": "Slime Rancher, Dünyadan bin ışık yılı uzakta bulunan \"Far, Far Range\"de bir hayata atılan cesur, genç bir çiftçi olan Beatrix LeBeau'nun hikâyesidir…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/433340"
+  },
+  {
+   "n": "DELTARUNE",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1671210/header.jpg",
+   "o": 647.7,
+   "p": 518.16,
+   "cur": "TRY",
+   "pu": 9.99,
+   "c": [
+    "hikaye",
+    "aksiyon"
+   ],
+   "d": "UNDERTALE'in paralel hikâyesine dalın! Sevilen karakterlerle birlikte gizemli bir dünyayı keşfederken aksiyon dolu savaşlarda savaşın veya düşmanlarınızı esir alın…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1671210"
+  },
+  {
+   "n": "Half-Life: Alyx",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/546560/header.jpg",
+   "o": 1657.68,
+   "p": 414.42,
+   "cur": "TRY",
+   "pu": 7.99,
+   "c": [
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Valve, Half-Life serisine VR'a çıkardığı Half-Life: Alyx ile geri dönüyor. Alyx, Half-Life ve Half-Life 2 arasında geçiyor ve İttifak adıyla bilinen acımasız…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/546560"
+  },
+  {
+   "n": "Pizza Tower",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2231450/header.jpg",
+   "o": 543.57,
+   "p": 271.79,
+   "cur": "TRY",
+   "pu": 5.24,
+   "c": [
+    "coop",
+    "aksiyon"
+   ],
+   "d": "Pizza Tower, hareket, keşif ve skor saldırısına odaklanan, hızlı tempolu bir 2D platform oyunudur. ...'dan esinlenen son derece stilize piksel sanatını içerir.",
+   "e": "",
+   "u": "https://store.steampowered.com/app/2231450"
+  },
+  {
+   "n": "OneShot",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/420530/header.jpg",
+   "o": 299.53,
+   "p": 119.81,
+   "cur": "TRY",
+   "pu": 2.31,
+   "c": [
+    "macera",
+    "bulmaca"
+   ],
+   "d": "OneShot, benzersiz oyun özellikleri sunan sürreal bir üstten görünüm bulmaca/macera oyunudur. Bir çocuğu gizemli bir dünyada şu göreve doğru yönlendireceksiniz:…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/420530"
+  },
+  {
+   "n": "The Henry Stickmin Collection",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1089980/header.jpg",
+   "o": 361.78,
+   "p": 144.71,
+   "cur": "TRY",
+   "pu": 2.79,
+   "c": [
+    "macera"
+   ],
+   "d": "Başarısız olmanın başarılı olmaktan daha eğlenceli olduğu bir \"kendi yolunu seç\" oyunu.",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1089980"
+  },
+  {
+   "n": "Dressmaker",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/4019220/header.jpg",
+   "o": 443.47,
+   "p": 354.77,
+   "cur": "TRY",
+   "pu": 6.84,
+   "c": [
+    "simülasyon"
+   ],
+   "d": "Dressmaker olma zamanı! Kumaşını seç, kalıp parçalarını kes ve hepsini özenle dik! Gerçek terzilikten ilham alan bu rahatlatıcı zanaat oyununda hayalindeki…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/4019220"
+  },
+  {
+   "n": "Senren＊Banka",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1144400/header.jpg",
+   "o": 1814.34,
+   "p": 925.32,
+   "cur": "TRY",
+   "pu": 17.84,
+   "c": [
+    "macera"
+   ],
+   "d": "Senren＊Banka, romantik görsel romanlar geliştiren Japon şirketi Yuzusoft tarafından üretilen Japon tarzı bir görsel romandır. Bu oyun, Yuzusoft'un 10. yıl dönümünü kutlamak için yapılmıştır. Oyun…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1144400"
+  },
+  {
+   "n": "Crime Scene Cleaner",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1040200/header.jpg",
+   "o": 861.2,
+   "p": 456.43,
+   "cur": "TRY",
+   "pu": 8.8,
+   "c": [
+    "aksiyon",
+    "simülasyon"
+   ],
+   "d": "Mafyaya bulaştığınızda sonsuza dek mafyanın bir parçası olursunuz. Mafya en azından iyi bir maaş öder ve sizin tek yapmanız gereken mafyanın kirli işlerini…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1040200"
+  },
+  {
+   "n": "Chants of Sennaar",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1931770/header.jpg",
+   "o": 725.11,
+   "p": 362.55,
+   "cur": "TRY",
+   "pu": 6.99,
+   "c": [
+    "macera",
+    "bulmaca"
+   ],
+   "d": "Bu ödüllü bulmaca-macera oyununda, Kule Halklarını yeniden bir araya getirme görevinde olan Gezgin rolünü üstlenin. Gözlemleyin, dinleyin ve kadim sırları çözün…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1931770"
+  },
+  {
+   "n": "东方夜雀食堂 - Touhou Mystia's Izakaya",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1584090/header.jpg",
+   "o": 310.21,
+   "p": 161.31,
+   "cur": "TRY",
+   "pu": 3.11,
+   "c": [
+    "simülasyon"
+   ],
+   "d": "Touhou Project'e dayanan yepyeni bir piksel sanat restoran simülatörü! Küçük bir izakaya'nın sahibi olan Mystia olarak oynayın. Gündüzleri malzemeleri toplayın, akşamları…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1584090"
+  },
+  {
+   "n": "Rhythm Doctor",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/774181/header.jpg",
+   "o": 543.57,
+   "p": 407.68,
+   "cur": "TRY",
+   "pu": 7.86,
+   "c": [
+    "coop",
+    "aksiyon",
+    "strateji"
+   ],
+   "d": "Ritim ustalığınızla hastaları kurtarın! Rhythm Doctor, hastaları kalp atışlarına uygun şekilde defibrilasyon uygulayarak iyileştirdiğiniz bir ritim oyunudur. Her birini öğrenin…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/774181"
   }
  ],
  "news": [
   {
-   "t": "Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown",
-   "u": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
+   "t": "CES 2027'de görmeyi beklediklerimiz: Yeni nesil Intel ve AMD CPU'lardan çarpıcı yeni OLED oyun monitörlerine kadar birçok şeyi kapsamak üzere Vegas'a gidiyorum.",
+   "u": "https://www.pcgamer.com/hardware/what-we-expect-to-see-at-ces-2027-from-next-gen-intel-and-amd-cpus-to-stunning-new-oled-gaming-monitors-im-off-to-vegas-to-cover-the-lot/",
    "s": "PC Gamer",
-   "d": "2026-12-31T22:00:00.000Z"
+   "d": "2027-01-01T18:00:00.000Z",
+   "o": "What we expect to see at CES 2027 – from next-gen Intel and AMD CPUs to stunning new OLED gaming monitors, I'm off to Vegas to cover the lot"
   },
   {
-   "t": "Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next",
-   "u": "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
+   "t": "Gerçek oluyor! Skyblivion'ın nihayet bir çıkış tarihi var",
+   "u": "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/",
    "s": "PC Gamer",
-   "d": "2026-12-31T20:43:37.000Z"
+   "d": "2027-01-01T17:50:25.000Z",
+   "o": "It's happening! Skyblivion finally has a release date"
   },
   {
-   "t": "GTA 6 has sold over 65 million copies, according to new analyst estimates",
+   "t": "PC Gamer'ın huysuz RPG tutkunu Ted Litchfield'ın yılın en iyi 10 oyunu",
+   "u": "https://www.pcgamer.com/games/pc-gamer-crusty-rpg-obsessive-ted-litchfields-top-10-games-of-the-year/",
+   "s": "PC Gamer",
+   "d": "2027-01-01T15:57:33.000Z",
+   "o": "PC Gamer crusty RPG obsessive Ted Litchfield's top 10 games of the year"
+  },
+  {
+   "t": "Ocak ayında piyasaya sürülen keyifli oyunlar, ilahi kehanetlerden hayvan köylerine kadar simülasyonun tüm çeşitlerini sunuyor.",
+   "u": "https://www.pcgamer.com/games/new-cozy-games-january-2027/",
+   "s": "PC Gamer",
+   "d": "2027-01-01T15:00:00.000Z",
+   "o": "The cozy game launches in January are bringing all the flavors of simulation from godly prophecies to animal villages"
+  },
+  {
+   "t": "EverQuest Legends ve WoW: Forever, MUD'lerin en iyi yönlerini hatırlatarak bu MMO karşıtını kazandı",
+   "u": "https://www.pcgamer.com/games/mmo/everquest-legends-and-wow-forever-won-over-this-mmo-hater-by-recalling-the-best-parts-of-muds/",
+   "s": "PC Gamer",
+   "d": "2027-01-01T14:00:00.000Z",
+   "o": "EverQuest Legends and WoW: Forever won over this MMO hater by recalling the best parts of MUDs"
+  },
+  {
+   "t": "Oyun dünyasının sonunda kendi D.B. Cooper'ı mı var? 4 ay ve çok sayıda küstahça sızıntıdan sonra Cyberleek hâlâ kimliğini gizli tutuyor ve yakalanmamış durumda",
+   "u": "https://www.pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large/",
+   "s": "PC Gamer",
+   "d": "2027-01-01T14:00:00.000Z",
+   "o": "Does gaming finally have its own D.B. Cooper? After 4 months and numerous brazen leaks, Cyberleek remains anonymous and at large"
+  },
+  {
+   "t": "Son RPS Noel Patlayanı 2026",
+   "u": "https://www.rockpapershotgun.com/the-final-rps-christmas-cracker-2026",
+   "s": "Rock Paper Shotgun",
+   "d": "2027-01-01T10:00:00.000Z",
+   "o": "The final RPS Christmas Cracker 2026"
+  },
+  {
+   "t": "Eurogamer okuyucularının 2023'ün en iyi 50 oyunu - \"Gerçekten bu kadar sıradan olmak istemiyordum\"",
+   "u": "https://www.eurogamer.net/eurogamer-readers-top-50-best-games-of-2026",
+   "s": "Eurogamer",
+   "d": "2027-01-01T10:00:00.000Z",
+   "o": "Eurogamer readers' top 50 games of 2026 - \"I really didn't want to be this basic\""
+  },
+  {
+   "t": "Yeni analist tahminlerine göre GTA 6, 65 milyondan fazla kopya sattı",
    "u": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
    "s": "Eurogamer",
-   "d": "2026-12-31T17:24:40.000Z"
+   "d": "2026-12-31T17:24:40.000Z",
+   "o": "GTA 6 has sold over 65 million copies, according to new analyst estimates"
   },
   {
-   "t": "2026 was meant to be the year of Linux, but I reckon 2027 will be the year Windows gets its mojo back",
-   "u": "https://www.pcgamer.com/software/operating-systems/2026-was-meant-to-be-the-year-of-linux-but-i-reckon-2027-will-be-the-year-windows-gets-its-mojo-back/",
-   "s": "PC Gamer",
-   "d": "2026-12-31T17:00:00.000Z"
-  },
-  {
-   "t": "Jeremy's most anticipated PC games for 2027",
+   "t": "Jeremy'nin 2027 için en çok beklenen PC oyunları",
    "u": "https://www.rockpapershotgun.com/jeremys-most-anticipated-pc-games-for-2027",
    "s": "Rock Paper Shotgun",
-   "d": "2026-12-31T17:00:00.000Z"
+   "d": "2026-12-31T17:00:00.000Z",
+   "o": "Jeremy's most anticipated PC games for 2027"
   },
   {
-   "t": "Russia declares Metro developer 4A Games \"undesirable\" weeks before Metro 2039's release",
+   "t": "Rusya, Metro 2039'un çıkışına haftalar kala Metro geliştiricisi 4A Games'i \"istenmeyen\" ilan etti",
    "u": "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation",
    "s": "Eurogamer",
-   "d": "2026-12-31T16:57:30.000Z"
+   "d": "2026-12-31T16:57:30.000Z",
+   "o": "Russia declares Metro developer 4A Games \"undesirable\" weeks before Metro 2039's release"
   },
   {
    "t": "RPS Seçim Kutusu: Edwin'in 2026 yılının bonus oyunları",
@@ -75,13 +1052,6 @@
    "o": "Warren Spector's Thick as Thieves goes open source now that development has ended"
   },
   {
-   "t": "PC Gamer'dan bağımsız oyun meraklısı Jody Macgregor'un 2026'nın en iyi 10 oyunu",
-   "u": "https://www.pcgamer.com/games/pc-gamer-indie-fanatic-jody-macgregors-top-10-games-of-2026/",
-   "s": "PC Gamer",
-   "d": "2026-12-31T14:55:00.000Z",
-   "o": "PC Gamer indie fanatic Jody Macgregor's top 10 games of 2026"
-  },
-  {
    "t": "Kingdom Come: Deliverance 2'nin yönetmeni Daniel Vávra, yapay zekâ ile kendi başına bir açık dünya RPG'si geliştiriyor",
    "u": "https://www.eurogamer.net/kingdom-come-deliverance-2-daniel-vavra-ai-open-world-rpg",
    "s": "Eurogamer",
@@ -89,32 +1059,11 @@
    "o": "Kingdom Come: Deliverance 2 director Daniel Vávra is building an open-world RPG on his own with AI"
   },
   {
-   "t": "PC Gamer Donanım Ödülleri 2026: PC oyuncuları için zor geçen bir yılda çıkan en iyi donanımlar",
-   "u": "https://www.pcgamer.com/hardware/pc-gamer-hardware-awards-2026-all-the-best-hardware-from-whats-been-a-tough-year-for-pc-gamers/",
-   "s": "PC Gamer",
-   "d": "2026-12-31T12:00:00.000Z",
-   "o": "PC Gamer Hardware Awards 2026: All the best hardware from what's been a tough year for PC gamers"
-  },
-  {
-   "t": "GTA 6, Eurogamer'ın 2026 yılı oyunu: Sektörün dört bir yanından beş geliştirici bize neden bu kadar özel olduğunu anlatıyor",
-   "u": "https://www.eurogamer.net/gta-6-best-of-2026-developers-why-its-so-special",
-   "s": "Eurogamer",
-   "d": "2026-12-31T11:32:40.000Z",
-   "o": "GTA 6 is Eurogamer's game of the year 2026: Five developers from across the industry tell us why it's so special"
-  },
-  {
    "t": "Yedinci RPS Noel Çatır Patırı 2026",
    "u": "https://www.rockpapershotgun.com/the-seventh-rps-christmas-cracker-2026",
    "s": "Rock Paper Shotgun",
    "d": "2026-12-31T10:00:00.000Z",
    "o": "The seventh RPS Christmas Cracker 2026"
-  },
-  {
-   "t": "Game UI Database'in yaratıcısı, yapay zekâ tarafından oluşturulan taklit web sitesinin ortaya çıkmasının ardından \"Bu bir silahlanma çağrısıdır\" diyor",
-   "u": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
-   "s": "PC Gamer",
-   "d": "2026-12-31T03:06:04.000Z",
-   "o": "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up"
   },
   {
    "t": "Mark'ın 2027 için en çok beklenen PC oyunları",
@@ -129,13 +1078,6 @@
    "s": "Rock Paper Shotgun",
    "d": "2026-12-30T16:00:00.000Z",
    "o": "The RPS Selection Box: Jeremy's bonus games of the year 2026"
-  },
-  {
-   "t": "Altıncı RPS Noel Şakası 2026",
-   "u": "https://www.rockpapershotgun.com/the-sixth-rps-christmas-cracker-2026",
-   "s": "Rock Paper Shotgun",
-   "d": "2026-12-30T10:00:00.000Z",
-   "o": "The sixth RPS Christmas Cracker 2026"
   }
  ]
 }
